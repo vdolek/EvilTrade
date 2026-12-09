@@ -4,7 +4,8 @@ Version 1.0 - 2026-12-09
 Copyright (c) 2026 Martin Volek. All rights reserved.
 
 These terms cover the source code, documentation, research notes, data, build
-outputs and container images of the EvilTrade project (the "Software"), wherever they are published.
+outputs and container images of the EvilTrade project (the "Software"), wherever
+they are published.
 
 
 1. NO LICENSE IS GRANTED
