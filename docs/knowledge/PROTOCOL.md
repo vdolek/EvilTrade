@@ -314,8 +314,6 @@ met.
 
 ### 9.1 Run README (research)
 
-Where a scheduled task prompt says "Summary", it means the TL;DR and the Key findings table.
-
 ```
 # <Title>
 
