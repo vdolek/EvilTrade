@@ -1,18 +1,62 @@
 # Open Questions
 
-Backlog of questions for future research runs. The 00:00 planning run picks from here;
-research and review runs add to it. Mark a question as answered with a link to the run.
+Backlog of research questions. The 00:00 planning run picks from the "Open" table. The 21:00
+review run maintains the tables: it gives new questions an ID, pillar, priority and linked
+decision, and marks answered ones with a link to the run.
+
+**Any run may append new questions to the "Inbox" section at the end of this file** (one line
+each). Nothing else in this file is edited by planning or research runs.
+
+Priority: **P1** blocks a key decision in [DECISIONS.md](DECISIONS.md) · **P2** needed to
+design the bot · **P3** useful later. Decisions D1 to D7 are defined in DECISIONS.md.
+
+_Last updated: 2026-12-09 (initial backlog, written before any research)._
 
 ## Open
 
-- Which trading horizon (intraday, swing, longer) makes sense for a small account
-  (1 000 to 5 000 CZK) after fees, spreads and taxes?
-- Which brokers or exchanges available to a Czech natural person have the lowest total
-  cost for small, frequent trades and a usable API?
-- Pure rule-based algorithm, AI, or a hybrid: what does credible evidence say?
-- How are trading gains taxed for a Czech natural person, and when does the time test apply?
-- Why do most retail algorithmic traders lose money, and how can we avoid those failure modes?
+| ID | P | Pillar | Decision | Question |
+|----|---|--------|----------|----------|
+| Q-001 | P1 | Markets and products | D3 | Which trading horizon (intraday, swing, position, passive) is viable for a 2 000 to 5 000 CZK account, and for 50 000 to 100 000 CZK, after fees, spreads, FX costs and tax? |
+| Q-002 | P1 | Platforms and fees | D4 | Which brokers and exchanges open to a Czech natural person have the lowest all-in cost for small, frequent trades (order fees, spread, FX, custody, inactivity, minimum deposit, minimum order, fractional shares) and an official API? |
+| Q-003 | P1 | CZ regulation and taxes | D7 | How are trading gains taxed for a Czech natural person per product type (shares and ETFs, derivatives and CFDs, FX, crypto): time test, exemption for small yearly sales and what counts towards it, offsetting losses, record keeping? Law valid for tax years 2026 and 2027. |
+| Q-004 | P1 | Strategies | D1 | Base rates: what share of retail day traders, retail algorithmic traders and CFD clients is profitable after costs (academic studies, regulator statistics), and what are the main failure modes? |
+| Q-005 | P1 | Strategies | D5 | Rule-based, statistical, ML, LLM or hybrid: what does credible out-of-sample, net-of-cost evidence say about each for strategies a retail client can actually run? |
+| Q-006 | P1 | Platforms and fees | D1 | Benchmark definition: which specific ETF and broker should BENCHMARK.md use, and what are the verified values of its cost and tax parameters? |
+| Q-007 | P1 | Backtesting and data | D6 | What can a live test with 1 000 to 5 000 CZK actually prove? Sample sizes and statistical power, a validation ladder (backtest, walk-forward, paper trading, micro live), kill criteria fixed in advance. |
+| Q-008 | P1 | Markets and products | D2 | Which products can an EU retail client legally and practically trade (UCITS and non-UCITS ETFs under PRIIPs/KID, shares, CFDs under ESMA measures, futures and micro futures, options, crypto under MiCA), and what are the minimum position sizes relative to a 2 000 CZK account? |
+| Q-009 | P2 | Markets and products | D2, D3 | US pattern day trader rule: current status, and does it affect a Czech retail client at the candidate brokers (cash and margin accounts)? |
+| Q-010 | P2 | Platforms and fees | D4 | Which candidate brokers allow automated trading in their terms, and what are their API limits, order types, and paper-trading or demo environments? |
+| Q-011 | P2 | Strategies | D5 | Trend following and time-series momentum: evidence net of costs, after publication, at retail scale. |
+| Q-012 | P2 | Strategies | D5 | Mean reversion, pairs trading and cross-sectional momentum: evidence net of costs, after publication, at retail scale. |
+| Q-013 | P2 | Strategies | D3, D5 | Intraday strategies (opening-range, intraday momentum and reversal): evidence net of realistic retail costs. |
+| Q-014 | P2 | Strategies | D1, D5 | Low-frequency systematic investing (regular investing, rebalancing, volatility targeting) against plain buy-and-hold: is there a net benefit? |
+| Q-015 | P2 | Markets and products | D2, D4 | Real trading costs of small retail orders: spreads, slippage, order routing and payment for order flow in the EU, order types. How to estimate them realistically before trading? |
+| Q-016 | P2 | Backtesting and data | D6 | Backtesting pitfalls (overfitting, multiple testing, look-ahead, survivorship) and the methods that guard against them. |
+| Q-017 | P2 | Backtesting and data | D2 | Reliable free or cheap historical and live data for the candidate markets: quality, licence terms, survivorship bias. |
+| Q-018 | P2 | Risk management | D6 | Position sizing and risk limits for small accounts: fractional Kelly, volatility-based sizing, drawdown limits, risk of ruin. |
+| Q-019 | P2 | Markets and products | D2 | Crypto as a candidate market: costs on regulated EU venues, 24/7 operation, MiCA, custody and counterparty risk, and evidence on strategy profitability after costs. |
+| Q-020 | P2 | Markets and products | D2 | CFDs and leveraged FX: ESMA restrictions, leverage limits, negative balance protection, published client loss rates. Is anything here compatible with "no gambling"? |
+| Q-021 | P2 | CZ regulation and taxes | D7 | Can systematic trading by a natural person be reclassified as a business activity, with consequences for tax and for social and health insurance? |
+| Q-022 | P2 | Risk management | D4 | Counterparty and platform risk: broker domicile and regulator, segregation of client assets, investor compensation schemes. |
+| Q-023 | P3 | Infrastructure | | Where should the bot run (cloud server or home server): reliability, monitoring, alerting, failure handling, cost relative to the account size? |
+| Q-024 | P3 | Infrastructure | | Security: API keys without withdrawal rights, secret handling given a public repository, two-factor authentication. |
+| Q-025 | P3 | Infrastructure | | Open-source frameworks for backtesting and live execution: maturity, licence, broker connectivity. |
+| Q-026 | P3 | Strategies | D5 | LLMs in the loop (news and sentiment signals): out-of-sample evidence, look-ahead contamination in LLM backtests, cost and latency. |
+| Q-027 | P3 | Strategies | D5 | Which ML approaches have credible evidence in finance, and are they reachable with retail data and capital? |
+| Q-028 | P3 | CZ regulation and taxes | D7 | Regulatory duties relevant to a retail client who trades algorithmically: scope of MiFID II algorithmic-trading rules, market abuse rules, broker restrictions. |
+| Q-029 | P3 | Risk management | D6 | Governance: how to stop the operator from overriding the bot, and the rules for scaling from 5 000 CZK to 50 000 or 100 000 CZK. |
+| Q-030 | P3 | Markets and products | D2, D4 | Currency risk and FX costs for an investor whose base currency is CZK; hedged and unhedged funds. |
 
 ## Answered
 
-_None yet._
+| ID | Question | Answer in run |
+|----|----------|---------------|
+| | _None yet._ | |
+
+## Inbox
+
+New questions from runs, one line each, appended at the end. The review run moves them into
+the tables above. Format:
+
+`- YYYY-MM-DD | <run folder> | <pillar> | <question>`
+

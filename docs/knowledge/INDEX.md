@@ -1,8 +1,13 @@
 # Knowledge Index
 
-Living summary of the current conclusions of the EvilTrade research. The daily review run
-keeps it up to date. Each conclusion links to the runs that support it and states a
-confidence level (high / medium / low).
+Living summary of the reviewed conclusions of the EvilTrade research. Only the 21:00 review
+run edits this file, after verifying the runs it summarises (see [PROTOCOL.md](PROTOCOL.md)).
+Each conclusion is one or two lines, links to the runs that support it and states a
+confidence level (high / medium / low). Detail stays in the runs.
+
+Related: [DECISIONS.md](DECISIONS.md) (key decisions and their status) ·
+[BENCHMARK.md](BENCHMARK.md) (standard benchmark and cost model) ·
+[open-questions.md](open-questions.md) (backlog).
 
 _Last updated: 2026-12-09 (initial skeleton, no research yet)._
 
@@ -14,7 +19,7 @@ _No conclusions yet._
 
 _No conclusions yet._
 
-## Strategies (rule-based, statistical, ML/AI)
+## Strategies (rule-based, statistical, ML, LLM)
 
 _No conclusions yet._
 
@@ -38,7 +43,27 @@ _No conclusions yet._
 
 _No conclusions yet._
 
+## Contradictions and stale items
+
+_None yet._
+
+## Coverage
+
+Research runs per pillar, kept by the review run. The planning run uses it to rotate pillars.
+
+| Pillar | Runs total | Runs in last 3 days | Last covered | Devil's-advocate runs |
+|--------|------------|---------------------|--------------|-----------------------|
+| Platforms and fees | 0 | 0 | | 0 |
+| Markets and products | 0 | 0 | | 0 |
+| Strategies | 0 | 0 | | 0 |
+| Risk management | 0 | 0 | | 0 |
+| Backtesting and data | 0 | 0 | | 0 |
+| CZ regulation and taxes | 0 | 0 | | 0 |
+| Infrastructure | 0 | 0 | | 0 |
+
 ## Runs
 
-| Run | Topic | Key finding |
-|-----|-------|-------------|
+Reviewed runs, newest first.
+
+| Run | Pillar | Questions | Key finding | Confidence |
+|-----|--------|-----------|-------------|------------|
