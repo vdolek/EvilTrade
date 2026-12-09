@@ -147,7 +147,7 @@ profitable.
 - A source that was `not accessible` cannot support a claim. List it under "Leads not
   accessed" so a later run can try again.
 - A claim that rests on `abstract only` sources is at most **medium** confidence.
-- Every claim in the Summary section needs a locator in its source (section, table, page or
+- Every row of the Key findings table needs a locator in its source (section, table, page or
   article number) and, for a number, the figure exactly as the source prints it, with its unit
   and date.
 - Never invent data. Mark estimates and your own calculations as such and put the calculation
@@ -243,8 +243,14 @@ Planning only. Do not research topics in depth.
 4. Where useful, add small reproducible calculations in `data/`. Use `tools/benchmark.py` and
    the account sizes and assumptions of `BENCHMARK.md` for comparisons with the benchmark, and
    state any parameter you override and why.
-5. Write the README using the run template. Keep it focused: roughly 800 to 2 000 words plus
-   tables. Supporting detail belongs in `data/`.
+5. Write the README using the run template in 9.1: a structured research brief, not a
+   scientific article and not loose notes.
+   - Length: about 1 500 to 3 000 words of text. Long tables, raw data and calculations go to
+     `data/`, not into the text.
+   - The upper limit is soft. A run that exceeds it adds one line under the header explaining
+     why the topic was not split into two runs.
+   - Fixed skeleton, in this order: TL;DR, Key findings, Analysis, Implications for EvilTrade,
+     Open questions, Sources.
 6. Append new research questions to the Inbox of `open-questions.md` (one line each, with your
    run folder as origin). Do not edit anything else outside your folder.
 
@@ -308,6 +314,8 @@ met.
 
 ### 9.1 Run README (research)
 
+Where a scheduled task prompt says "Summary", it means the TL;DR and the Key findings table.
+
 ```
 # <Title>
 
@@ -319,32 +327,32 @@ met.
 - Research question: ...
 - Devil's advocate: yes (target: ...) | no
 
-## Summary
-3 to 7 conclusions. Each: claim, source reference with locator, confidence.
+## TL;DR
+3 to 5 sentences with the conclusion. No new claims that are not in Key findings.
 
-## Findings
-Each claim with [n] source reference, locator and (confidence: high/medium/low).
+## Key findings
 
-## Strategy evidence checklist
-Only for runs that assess a strategy: the nine points of PROTOCOL 4.4.
+| # | Claim | Source | Location in source | Confidence |
+|---|-------|--------|--------------------|------------|
+| 1 | ... | [n] | section / table / page | high / medium / low |
 
-## Counter-arguments and limitations
+## Analysis
+Your own reasoning that connects the findings. Includes:
+- Strategy evidence checklist: only for runs that assess a strategy, the nine points of
+  PROTOCOL 4.4.
+- Counter-arguments and limitations: the strongest case against the conclusion.
 
 ## Implications for EvilTrade
 Effect on the key decisions (D1...), and the comparison with the benchmark where relevant.
+Questions for the user: only decisions that the user has to make, otherwise "None".
 
-## Questions for the user
-Only decisions that the user has to make. Otherwise "None".
-
-## New open questions
+## Open questions
 The same lines that were appended to the Inbox of open-questions.md.
 
 ## Sources
 Numbered: title, author or publisher, date, link, date accessed, access status
 (full text / abstract only / official page).
-
-## Leads not accessed
-Sources that could not be opened, for a later run.
+Leads not accessed: sources that could not be opened, for a later run.
 ```
 
 ### 9.2 Daily plan
