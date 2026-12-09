@@ -17,6 +17,7 @@ EvilTrade is a private research project on automated trading.
 ```
 docs/knowledge/
   INDEX.md            Living summary of current conclusions
+  PROTOCOL.md         Rules and schedule for the research runs
   open-questions.md   Backlog of questions for future runs
   runs/               One folder per research run
     YYYYMMDDTHHMM_Name/
