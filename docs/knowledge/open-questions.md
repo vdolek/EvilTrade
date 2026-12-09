@@ -60,3 +60,4 @@ the tables above. Format:
 
 `- YYYY-MM-DD | <run folder> | <pillar> | <question>`
 
+- 2026-12-10 | 20261210T0000_Daily-Plan | CZ regulation and taxes | Does the Czech long-term investment product (DIP, tax deduction for contributions since 2024) change the benchmark for a Czech natural person, which brokers offer it, and does it allow an ETF buy-and-hold strategy within the user's account sizes?
