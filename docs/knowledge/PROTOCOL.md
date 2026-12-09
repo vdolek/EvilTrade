@@ -24,6 +24,26 @@ All times are Europe/Prague.
 Each run is a fresh session with no memory of earlier runs. Everything a later run needs
 must be in the repository.
 
+### Models
+
+Requested by the user (Martin) on 2026-12-09:
+
+| Run | Model |
+|-----|-------|
+| Planning (00:00) and review (21:00) | the latest Claude **Fable** model (on 2026-12-09: `claude-fable-5-2`) |
+| Research (03:00 to 18:00) | the latest Claude **Opus** model (on 2026-12-09: `claude-opus-5-5`) |
+
+"Latest" means the newest model of that family that the session can use, even if it is newer
+than the one named here. Reasons: planning and review set the direction and are the quality
+gate, so they get the strongest model; research is volume work, and a different author and
+reviewer model makes shared mistakes less likely.
+
+The model cannot be fixed on the scheduled task itself, so each run does this as its very
+first step: check which model it runs on; if it is not the model for its run type and a tool
+to switch the session's model is available, switch, then continue. If there is no such tool
+or the switch is refused, continue on the current model. In every case record the model
+actually used in the `Model` line of the README.
+
 ## 2. Files and who edits them
 
 | File | Purpose | Who may edit |
@@ -43,6 +63,7 @@ INDEX.md consistent.
 
 ### 3.1 Setup
 
+0. Model: follow "Models" in section 1 before anything else.
 1. Clone or update `vdolek/EvilTrade`, check out `master`, pull. The user has authorised
    committing and pushing directly to `master`. Do not open pull requests.
 2. Date and slot: `YYYYMMDD` = `TZ=Europe/Prague date +%Y%m%d`. `HHMM` is the scheduled slot
@@ -257,8 +278,8 @@ Scope: **everything not yet reviewed**, not only today.
    answers.
 8. Update `BENCHMARK.md` parameters that a run verified from primary sources.
 9. Write `runs/YYYYMMDDT2100_Daily-Review/README.md` using the review template, including
-   pipeline health (missing, failed and resumed runs, fallback branches) and suggestions for
-   the next plan.
+   pipeline health (missing, failed and resumed runs, fallback branches, the model each run
+   used and whether it was the intended one) and suggestions for the next plan.
 10. Commit, push, re-fetch and confirm.
 11. Send the user the daily summary **in Czech**, 8 to 15 lines: what was researched, the 3 to
     5 most important findings with confidence, what changed in the conclusions and in
@@ -292,6 +313,7 @@ met.
 
 - Run: YYYYMMDDTHHMM_Name
 - Status: in progress | complete | reviewed | failed
+- Model: <model id this run actually used>
 - Pillar: ...
 - Questions: Q-0xx, Q-0yy   Decisions: D1, D3
 - Research question: ...
@@ -332,6 +354,7 @@ Sources that could not be opened, for a later run.
 
 - Run: YYYYMMDDT0000_Daily-Plan
 - Status: in progress | complete
+- Model: <model id this run actually used>
 
 ## Pipeline health
 Yesterday's review present? Missing, failed or stuck runs and what happens to their topics.
@@ -357,10 +380,11 @@ question what is new this time.
 
 - Run: YYYYMMDDT2100_Daily-Review
 - Status: in progress | complete
+- Model: <model id this run actually used>
 
 ## Runs reviewed
 ## Verification log
-| Run | Claim | Source | Result |
+| Run | Model | Claim | Source | Result |
 ## Issues found and fixes made
 ## Contradictions
 ## Changes to INDEX.md, open-questions.md, DECISIONS.md, BENCHMARK.md
