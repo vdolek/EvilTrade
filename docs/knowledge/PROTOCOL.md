@@ -220,8 +220,9 @@ Planning only. Do not research topics in depth.
 1. Read the files in 3.1, the latest Daily-Plan and Daily-Review, and the names and `Status`
    lines of the run folders.
 2. Pipeline health. Record in the plan: whether yesterday's review exists; which of
-   yesterday's planned runs are missing, `failed` or stuck `in progress`. Carry those topics
-   over unless they are no longer worth a slot.
+   yesterday's planned runs are missing, `failed`, stuck `in progress` or set to
+   `needs rework`. Carry those topics over unless they are no longer worth a slot; a
+   `needs rework` run gets a rerun slot when the review proposed one.
 3. Choose 6 topics:
    - Prefer what unblocks an open decision in `DECISIONS.md`, then priority P1 questions,
      then P2, then P3. Reference question IDs (`Q-007`) and decision IDs (`D3`).
@@ -314,6 +315,8 @@ Scope: **everything not yet reviewed**, not only today.
    - check that the run has its pre-registration in the start commit (`git show` of the
      `Start:` commit), a search log with at least one counter-evidence search, a self-check,
      and confidences within the caps of 4.3;
+     runs started before 2026-12-10 12:00 Prague predate these rules and are exempt from this
+     artefact check (not from the claim checks);
    - if 2 or more checked claims of one run are `not confirmed`, or the pre-registration,
      search log or quote archive is missing, set the run to `Status: needs rework` instead of
      `reviewed`, keep its claims out of `INDEX.md`, and propose a rerun in "Suggestions for
