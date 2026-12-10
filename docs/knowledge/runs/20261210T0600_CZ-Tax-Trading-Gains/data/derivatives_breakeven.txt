@@ -1,0 +1,31 @@
+Derivatives strategy (taxed every year) vs ETF benchmark (securities rules); other params = BENCHMARK.md placeholders
+
+years=1
+  account  trips/yr  break-even gross (securities strategy)  break-even gross (derivatives strategy)
+     2000        12       10.07%       11.21%
+     2000        50       21.47%       22.61%
+     2000       250       82.61%       82.61%
+     5000        12       10.07%       11.21%
+     5000        50       22.61%       22.61%
+     5000       250       82.61%       82.61%
+    50000        12       11.21%       11.21%
+    50000        50       22.61%       22.61%
+    50000       250       82.61%       82.61%
+   100000        12       10.11%       10.11%
+   100000        50       21.51%       21.51%
+   100000       250       81.51%       81.51%
+
+years=3
+  account  trips/yr  break-even gross (securities strategy)  break-even gross (derivatives strategy)
+     2000        12       10.28%       11.46%
+     2000        50       22.42%       22.86%
+     2000       250       82.86%       82.86%
+     5000        12       10.28%       11.46%
+     5000        50       22.86%       22.86%
+     5000       250       82.86%       82.86%
+    50000        12       11.46%       11.46%
+    50000        50       22.86%       22.86%
+    50000       250       82.86%       82.86%
+   100000        12       11.46%       11.46%
+   100000        50       22.86%       22.86%
+   100000       250       82.86%       82.86%
