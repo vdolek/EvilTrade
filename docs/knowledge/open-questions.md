@@ -61,3 +61,7 @@ the tables above. Format:
 `- YYYY-MM-DD | <run folder> | <pillar> | <question>`
 
 - 2026-12-10 | 20261210T0000_Daily-Plan | CZ regulation and taxes | Does the Czech long-term investment product (DIP, tax deduction for contributions since 2024) change the benchmark for a Czech natural person, which brokers offer it, and does it allow an ETF buy-and-hold strategy within the user's account sizes?
+- 2026-12-10 | 20261210T0300_Retail-Trader-Base-Rates | Strategies | Is there any peer-reviewed or regulator evidence on the live, net-of-cost results of retail automated traders (broker API accounts, MetaTrader expert advisors, copy-trading), as opposed to backtests?
+- 2026-12-10 | 20261210T0300_Retail-Trader-Base-Rates | Risk management | Which failure modes in the retail base-rate studies does automation remove (attention, overconfidence, persistence after losses) and which remain (no gross edge, costs, overfitting)? Can a pre-registered kill rule address the remaining ones?
+- 2026-12-10 | 20261210T0300_Retail-Trader-Base-Rates | Strategies | Do retail investors who trade at low frequency (monthly or less) also trail the index after costs, and by how much (investor return gap in funds and ETFs, from trusted sources)?
+- 2026-12-10 | 20261210T0300_Retail-Trader-Base-Rates | Platforms and fees | Updated base rates: full SEBI F&O study for FY25, recent ESMA or ČNB CFD loss statistics, and a dated table of the mandatory CFD loss-rate warnings of brokers that serve Czech clients.
