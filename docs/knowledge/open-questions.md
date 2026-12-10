@@ -11,6 +11,7 @@ Priority: **P1** blocks a key decision in [DECISIONS.md](DECISIONS.md) · **P2**
 design the bot · **P3** useful later. Decisions D1 to D7 are defined in DECISIONS.md.
 
 _Last updated: 2026-12-09 (initial backlog, written before any research). 2026-12-10: Q-015 raised to P1 at the user's request (the assumed spread drives every break-even so far)._
+_2026-12-10: Q-031 (return over time) added at the user's request._
 
 ## Open
 
@@ -46,6 +47,7 @@ _Last updated: 2026-12-09 (initial backlog, written before any research). 2026-1
 | Q-028 | P3 | CZ regulation and taxes | D7 | Regulatory duties relevant to a retail client who trades algorithmically: scope of MiFID II algorithmic-trading rules, market abuse rules, broker restrictions. |
 | Q-029 | P3 | Risk management | D6 | Governance: how to stop the operator from overriding the bot, and the rules for scaling from 5 000 CZK to 50 000 or 100 000 CZK. |
 | Q-030 | P3 | Markets and products | D2, D4 | Currency risk and FX costs for an investor whose base currency is CZK; hedged and unhedged funds. |
+| Q-031 | P2 | Strategies | D1, D5 | Return over time: for each strategy class considered, what realistic gross yearly return range (pessimistic, base, optimistic), volatility and drawdown does the evidence support after publication decay, so that `benchmark.py --project` can estimate the result over 1 to 10 years for any starting account size? Also: a realistic forward-looking return range for the benchmark ETF. |
 
 ## Answered
 

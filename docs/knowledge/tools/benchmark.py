@@ -12,6 +12,8 @@ Examples:
     python3 benchmark.py --volatility 0.20         # break-even with volatile yearly returns
     python3 benchmark.py --years 1 --round-trips 12 50 250 --fee-fixed 25 --fee-pct 0
     python3 benchmark.py --json > result.json
+    python3 benchmark.py --project --strategy-returns -0.02 0.03 0.08 --round-trips 50 \
+        --horizons 1 3 5 10 --accounts 3000 20000 --volatility 0.20   # return over time
     python3 benchmark.py --selftest
 """
 
@@ -142,10 +144,66 @@ def break_even_volatile(initial: float, years: int, round_trips: int, p: Params,
     return hi
 
 
-def table(years: int, round_trips_list: list, p: Params, position_fraction: float,
-          volatility: float = 0.0, simulations: int = 1000) -> list:
+def projection(accounts: list, horizons: list, strategy_returns: list, round_trips_list: list,
+               p: Params, position_fraction: float = 1.0, volatility: float = 0.0,
+               simulations: int = 1000, seed: int = 1) -> list:
+    """Return over time: final value of the active strategy and of the benchmark, after all
+    costs and tax, for each starting account size, horizon and assumed gross return.
+
+    `strategy_returns` are assumed gross yearly returns before costs (for example the
+    pessimistic, base and optimistic estimates in BENCHMARK.md), not forecasts. With
+    `volatility` > 0 the yearly returns are normal(mean, volatility) and the rows add the
+    10th, 50th and 90th percentile of the final value and the share of paths that end above
+    the benchmark.
+    """
     rows = []
-    for size in ACCOUNT_SIZES_CZK:
+    for size in accounts:
+        for years in horizons:
+            bh = buy_and_hold(size, years, p)
+            rng = random.Random(seed)
+            shocks = ([[rng.gauss(0.0, 1.0) for _ in range(years)]
+                       for _ in range(simulations)] if volatility > 0 else [])
+            for gr in strategy_returns:
+                for n in round_trips_list:
+                    act = active(size, years, gr, n, p, position_fraction)
+                    row = {
+                        "account_czk": size,
+                        "years": years,
+                        "strategy_gross_return": gr,
+                        "round_trips_per_year": n,
+                        "active_final_czk": round(act["final"], 2),
+                        "active_net_cagr": round(_cagr(act["final"], size, years), 4),
+                        "active_costs_czk": round(act["costs"], 2),
+                        "active_tax_czk": round(act["tax"], 2),
+                        "benchmark_final_czk": round(bh["final"], 2),
+                        "benchmark_net_cagr": round(_cagr(bh["final"], size, years), 4),
+                        "active_minus_benchmark_czk": round(act["final"] - bh["final"], 2),
+                        "volatility": volatility,
+                    }
+                    if volatility > 0:
+                        finals = sorted(
+                            active(size, years, [max(gr + volatility * x, -0.99) for x in z],
+                                   n, p, position_fraction)["final"] for z in shocks)
+                        k = len(finals)
+                        row.update({
+                            "active_final_p10_czk": round(finals[int(0.1 * (k - 1))], 2),
+                            "active_final_p50_czk": round(finals[int(0.5 * (k - 1))], 2),
+                            "active_final_p90_czk": round(finals[int(0.9 * (k - 1))], 2),
+                            "share_paths_above_benchmark": round(
+                                sum(f > bh["final"] for f in finals) / k, 3),
+                        })
+                    rows.append(row)
+    return rows
+
+
+def _cagr(final: float, initial: float, years: int) -> float:
+    return (final / initial) ** (1 / years) - 1 if final > 0 else -1.0
+
+
+def table(years: int, round_trips_list: list, p: Params, position_fraction: float,
+          volatility: float = 0.0, simulations: int = 1000, accounts: list = None) -> list:
+    rows = []
+    for size in accounts or ACCOUNT_SIZES_CZK:
         bh = buy_and_hold(size, years, p)
         for n in round_trips_list:
             be = break_even_gross_return(size, years, n, p, position_fraction)
@@ -200,6 +258,15 @@ def selftest() -> None:
     taxed = Params(small_sales_exemption=0, active_small_sales_exemption=0)
     assert (break_even_volatile(50_000, 3, 12, taxed, 0.2, 300)
             > break_even_gross_return(50_000, 3, 12, taxed))
+    # Projection: a strategy with the break-even gross return ends level with the benchmark,
+    # and a higher return ends above it.
+    be = break_even_gross_return(5_000, 3, 50, p)
+    rows = projection([5_000], [3], [be, be + 0.05], [50], p)
+    assert abs(rows[0]["active_minus_benchmark_czk"]) < 0.05, rows[0]
+    assert rows[1]["active_minus_benchmark_czk"] > 0, rows[1]
+    vol = projection([5_000], [3], [0.05], [12], p, volatility=0.2, simulations=200)[0]
+    assert (vol["active_final_p10_czk"] <= vol["active_final_p50_czk"]
+            <= vol["active_final_p90_czk"]), vol
     print("selftest ok")
 
 
@@ -222,6 +289,15 @@ def main() -> None:
                          "deterministic and volatility %.0f%%" % (
                              ", ".join("%.0f%%" % (r * 100) for r in GRID_BENCHMARK_RETURNS),
                              GRID_VOLATILITY * 100))
+    ap.add_argument("--accounts", type=float, nargs="+", default=ACCOUNT_SIZES_CZK,
+                    help="starting account sizes in CZK (default: the standard sizes)")
+    ap.add_argument("--project", action="store_true",
+                    help="return over time: final value and net CAGR of the strategy and the "
+                         "benchmark for each account size, horizon and --strategy-returns")
+    ap.add_argument("--strategy-returns", type=float, nargs="+", default=[0.0, 0.04, 0.08],
+                    help="assumed gross yearly returns of the strategy for --project")
+    ap.add_argument("--horizons", type=int, nargs="+", default=[1, 3, 5, 10],
+                    help="horizons in years for --project")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--selftest", action="store_true")
     a = ap.parse_args()
@@ -229,16 +305,43 @@ def main() -> None:
         selftest()
         return
     p = Params(**{name: getattr(a, name) for name in asdict(d)})
+    if a.project:
+        rows = projection(a.accounts, a.horizons, a.strategy_returns, a.round_trips, p,
+                          a.position_fraction, a.volatility, a.simulations)
+        if a.json:
+            json.dump({"params": asdict(p), "rows": rows}, sys.stdout, indent=2)
+            print()
+            return
+        print("\nParameters:", asdict(p))
+        head = ("account", "years", "gross/yr", "trips/yr", "active final", "active CAGR",
+                "bench final", "bench CAGR", "active-bench")
+        fmt = "{:>9} {:>6} {:>9} {:>9} {:>13} {:>12} {:>12} {:>11} {:>13}"
+        if a.volatility:
+            head += ("p10", "p50", "p90", "P(>bench)")
+            fmt += " {:>11} {:>11} {:>11} {:>10}"
+        print(fmt.format(*head))
+        for r in rows:
+            vals = ["%.0f" % r["account_czk"], r["years"], "%.1f%%" % (r["strategy_gross_return"] * 100),
+                    r["round_trips_per_year"], "%.0f" % r["active_final_czk"],
+                    "%.2f%%" % (r["active_net_cagr"] * 100), "%.0f" % r["benchmark_final_czk"],
+                    "%.2f%%" % (r["benchmark_net_cagr"] * 100),
+                    "%.0f" % r["active_minus_benchmark_czk"]]
+            if a.volatility:
+                vals += ["%.0f" % r["active_final_p10_czk"], "%.0f" % r["active_final_p50_czk"],
+                         "%.0f" % r["active_final_p90_czk"],
+                         "%.0f%%" % (r["share_paths_above_benchmark"] * 100)]
+            print(fmt.format(*vals))
+        return
     if a.grid:
         runs = []
         for ret in GRID_BENCHMARK_RETURNS:
             for years in (1, 3):
                 q = Params(**{**asdict(p), "benchmark_gross_return": ret})
                 runs.append((q, years, table(years, a.round_trips, q, a.position_fraction,
-                                             GRID_VOLATILITY, a.simulations)))
+                                             GRID_VOLATILITY, a.simulations, a.accounts)))
     else:
         runs = [(p, a.years, table(a.years, a.round_trips, p, a.position_fraction,
-                                   a.volatility, a.simulations))]
+                                   a.volatility, a.simulations, a.accounts))]
     if a.json:
         json.dump([{"params": asdict(q), "years": y, "rows": rows} for q, y, rows in runs],
                   sys.stdout, indent=2)

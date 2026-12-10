@@ -199,6 +199,11 @@ Answer each point in the README. "Not reported" is an acceptable answer and lowe
    short selling or leverage needed, data needed.
 8. Feasible at the standard account sizes in `BENCHMARK.md`?
 9. Net result against the benchmark in `BENCHMARK.md`, with the assumptions stated.
+10. Return over time (see `BENCHMARK.md`, "Return over time"): a realistic gross yearly
+    return range (pessimistic, base, optimistic) with volatility, maximum drawdown, round trips
+    per year and position fraction, and the `--project` output for the standard account sizes
+    and 1, 3, 5 and 10 years. Say how the range was derived from the evidence (haircuts for
+    publication decay, costs already in the source, backtest versus live).
 
 ### 4.5 Realism
 
@@ -280,7 +285,8 @@ Planning only. Do not research topics in depth.
    state any parameter you override and why. Always report the scenario grid of the tool
    (several benchmark returns and the volatile-returns check, see `BENCHMARK.md`), not only
    the single 7 % scenario, and give the break-even also as edge per round trip in basis
-   points so it can be compared with the literature.
+   points so it can be compared with the literature. A run that assesses a strategy also
+   runs `--project` with its pessimistic, base and optimistic gross return (4.4, point 10).
 7. Write the README using the run template in 9.1: a structured research brief, not a
    scientific article and not loose notes.
    - Length: about 1 500 to 3 000 words of text. Long tables, raw data and calculations go to
@@ -339,7 +345,9 @@ Scope: **everything not yet reviewed**, not only today.
 7. Update `DECISIONS.md`: status, leading option, confidence and supporting runs of each key
    decision; add open "Questions for the user" collected from the runs. Do not invent user
    answers.
-8. Update `BENCHMARK.md` parameters that a run verified from primary sources.
+8. Update `BENCHMARK.md` parameters that a run verified from primary sources, and the
+   "Return over time" estimate table from reviewed runs that report point 10 of 4.4 (one row
+   per strategy or class, with confidence, supporting runs and date).
 9. Write `runs/YYYYMMDDT2100_Daily-Review/README.md` using the review template, including
    pipeline health (missing, failed and resumed runs, fallback branches, the model each run
    used) and suggestions for the next plan.
@@ -402,8 +410,8 @@ Every row has its excerpt in `data/sources.md`.
 
 ## Analysis
 Your own reasoning that connects the findings. Includes:
-- Strategy evidence checklist: only for runs that assess a strategy, the nine points of
-  PROTOCOL 4.4.
+- Strategy evidence checklist: only for runs that assess a strategy, the ten points of
+  PROTOCOL 4.4, including the return-over-time estimate and its `--project` output.
 - Counter-arguments and limitations: the strongest case against the conclusion.
 - Deviations from the pre-registration, and whether the prior was confirmed.
 

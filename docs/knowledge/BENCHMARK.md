@@ -3,7 +3,8 @@
 Every strategy is compared with the same benchmark, at the same account sizes, with the same
 cost and tax model. Otherwise results of different runs cannot be compared.
 
-_Last updated: 2026-12-10 (model: separate exemption for strategy and benchmark, scenario grid,
+_Last updated: 2026-12-10 (added "Return over time": estimate table and `--project`, requested
+by the user). Earlier 2026-12-10 (model: separate exemption for strategy and benchmark, scenario grid,
 bps per round trip, volatile check; requested by the user. Parameter values unchanged and
 still placeholders)._
 
@@ -25,7 +26,8 @@ is question Q-006.
 | Scaled | 50 000 CZK | the user's target if the bot earns trust |
 | Scaled max | 100 000 CZK | the user's upper limit |
 
-Report results for all four. A strategy that only works at one size has to say so.
+Report results for all four. A strategy that only works at one size has to say so. Other
+starting sizes can be computed with `--accounts`.
 
 ## Standard horizons
 
@@ -55,6 +57,8 @@ python3 docs/knowledge/tools/benchmark.py --fee-fixed 25 --fee-pct 0 --json
 python3 docs/knowledge/tools/benchmark.py --grid --round-trips 12 50 250      # standard grid
 python3 docs/knowledge/tools/benchmark.py --active-small-sales-exemption 0     # derivatives / CFDs
 python3 docs/knowledge/tools/benchmark.py --years 3 --volatility 0.25          # own volatility
+python3 docs/knowledge/tools/benchmark.py --project --strategy-returns -0.02 0.03 0.08 \
+    --round-trips 50 --horizons 1 3 5 10 --accounts 3000 20000 --volatility 0.20  # over time
 ```
 
 The model, in words:
@@ -86,6 +90,36 @@ losses are not carried forward (this matches s. 10 of the Czech Income Tax Act);
 proceeds; the benchmark is not volatile; no financing costs, leverage, dividends or inactivity fees;
 the tax exemptions are modelled in the simplest possible way. A run that needs more detail
 extends the calculation in its own `data/` folder and says so.
+
+## Return over time
+
+A goal of the research (user, 2026-12-10): the knowledge base must allow an approximate
+estimate of how much money a strategy makes **over time** (1, 3, 5 and 10 years), for
+different strategies and different starting account sizes, after costs and tax, next to the
+benchmark.
+
+Two parts:
+
+1. **Estimates** (table below): for each strategy, or strategy class, that a run has assessed,
+   a realistic range of gross yearly return before costs (pessimistic, base, optimistic), its
+   volatility, maximum drawdown, typical round trips per year and the share of the account
+   traded. Values come from the evidence of the runs (net of publication decay and of the
+   haircuts the run argues for), not from the best backtest. The review run fills the table
+   from reviewed runs only.
+2. **Projection** (`--project` in `tools/benchmark.py`): takes those estimates and computes,
+   for each starting size (`--accounts`, any CZK amount) and horizon (`--horizons`), the final
+   value and net yearly return of the strategy and of the benchmark, and with `--volatility`
+   the 10th, 50th and 90th percentile of the final value and the share of paths that end above
+   the benchmark.
+
+A projection is a rough estimate, not a forecast. It inherits the confidence of the weakest
+input (estimate or cost parameter), and has to be reported with that confidence and with the
+pessimistic case first.
+
+| Strategy (class) | Gross return / yr: pessimistic, base, optimistic | Volatility / yr | Max drawdown | Round trips / yr | Position fraction | Account sizes it works at | Confidence | Supporting runs | Date |
+|------------------|---------------------------------------------------|-----------------|--------------|------------------|-------------------|---------------------------|------------|-----------------|------|
+| Benchmark: global equity index ETF | scenarios 0, 4, 7, 10 % (no forecast yet) | | | 0 | 1 | all | | | |
+| _No strategy estimated yet._ | | | | | | | | | |
 
 ## Parameters
 

@@ -22,6 +22,7 @@ actually said, with the date.
 | 2026-12-09 | The research must give the most realistic answer. It may conclude that active trading does not pay for this user, and may recommend a different strategy, including automated passive or low-frequency investing. |
 | 2026-12-09 | Open goals: pick a platform where fees do not eat the account; decide between a purely analytical algorithm, AI, or a combination. |
 | 2026-12-09 | The repository stays public for now. Nothing secret or personal goes into it. |
+| 2026-12-10 | Among the other goals, the research must give the knowledge to estimate approximately the return over time for different strategies and different starting account sizes (see `BENCHMARK.md`, "Return over time"). |
 
 ## Key decisions
 
@@ -56,5 +57,7 @@ all of these hold:
 2. Every leading option has survived at least one devil's-advocate run.
 3. Two consecutive days of runs did not change any leading option.
 4. No open P1 question remains in `open-questions.md`.
+5. The "Return over time" table in `BENCHMARK.md` has a row, with at least low confidence, for
+   the leading option of D1 and for every strategy still under consideration.
 
 The user decides whether the phase actually ends.
