@@ -1,0 +1,124 @@
+
+## One order (one side), UCITS ETF on Xetra/Tradegate (EUR), regime A: cost as % of order
+broker                      2000 CZK    5000 CZK   50000 CZK  100000 CZK
+IBKR Fixed                     3.70%       1.50%       0.18%       0.10%
+IBKR Tiered*                   1.56%       0.64%       0.09%       0.08%
+Lynx (Tradegate)               1.37%       0.64%       0.20%       0.17%
+Degiro (ETF other)             3.92%       1.72%       0.40%       0.32%
+Degiro (ETF Selection)         1.47%       0.74%       0.30%       0.27%
+Fio e-Broker                   7.81%       4.91%       3.22%       3.15%
+XTB                            0.50%       0.50%       0.50%       0.50%
+Trading 212                    0.15%       0.15%       0.15%       0.15%
+
+## One order (one side), UCITS ETF on Xetra/Tradegate (EUR), regime B: cost as % of order
+broker                      2000 CZK    5000 CZK   50000 CZK  100000 CZK
+IBKR Fixed                     3.67%       1.47%       0.15%       0.07%
+IBKR Tiered*                   1.53%       0.61%       0.06%       0.05%
+Lynx (Tradegate)               1.37%       0.64%       0.20%       0.17%
+Degiro (ETF other)             3.67%       1.47%       0.15%       0.07%
+Degiro (ETF Selection)         1.22%       0.49%       0.05%       0.02%
+Fio e-Broker                   4.83%       1.93%       0.24%       0.17%
+XTB                            0.00%       0.00%       0.00%       0.00%
+Trading 212                    0.00%       0.00%       0.00%       0.00%
+
+## One order (one side), US share at USD 100 (NASDAQ/NYSE), regime A: cost as % of order
+broker                      2000 CZK    5000 CZK   50000 CZK  100000 CZK
+IBKR Fixed                     1.03%       0.48%       0.07%       0.05%
+IBKR Tiered*                   0.42%       0.19%       0.05%       0.04%
+Lynx (Tradegate)               2.00%       2.00%       0.22%       0.11%
+Degiro (ETF other)             2.69%       1.23%       0.35%       0.30%
+Degiro (ETF Selection)         2.69%       1.23%       0.35%       0.30%
+Fio e-Broker                  11.91%       6.55%       3.34%       3.16%
+XTB                            0.50%       0.50%       0.50%       0.50%
+Trading 212                    0.15%       0.15%       0.15%       0.15%
+
+## One order (one side), US share at USD 100 (NASDAQ/NYSE), regime B: cost as % of order
+broker                      2000 CZK    5000 CZK   50000 CZK  100000 CZK
+IBKR Fixed                     1.00%       0.45%       0.04%       0.02%
+IBKR Tiered*                   0.39%       0.16%       0.02%       0.01%
+Lynx (Tradegate)               2.00%       2.00%       0.22%       0.11%
+Degiro (ETF other)             2.44%       0.98%       0.10%       0.05%
+Degiro (ETF Selection)         2.44%       0.98%       0.10%       0.05%
+Fio e-Broker                   8.93%       3.57%       0.36%       0.18%
+XTB                            0.00%       0.00%       0.00%       0.00%
+Trading 212                    0.00%       0.00%       0.00%       0.00%
+
+## Explicit cost drag per year (commission + FX), ETF, whole account per round trip
+
+Regime A
+broker                    trips    2000 CZK    5000 CZK   50000 CZK  100000 CZK
+IBKR Fixed                   12       88.7%       35.9%        4.2%        2.5%
+IBKR Fixed                   50      369.7%      149.7%       17.7%       10.3%
+IBKR Fixed                  250     1848.7%      748.5%       88.3%       51.7%
+IBKR Tiered*                 12       37.4%       15.4%        2.2%        1.9%
+IBKR Tiered*                 50      155.8%       64.1%        9.1%        8.0%
+IBKR Tiered*                250      779.1%      320.6%       45.6%       40.0%
+Lynx (Tradegate)             12       32.9%       15.3%        4.8%        4.2%
+Lynx (Tradegate)             50      137.2%       63.9%       19.9%       17.4%
+Lynx (Tradegate)            250      686.2%      319.5%       99.5%       87.2%
+Degiro (ETF other)           12       94.0%       41.2%        9.5%        7.8%
+Degiro (ETF other)           50      391.8%      171.7%       39.7%       32.3%
+Degiro (ETF other)          250     1958.7%      858.5%      198.3%      161.7%
+Degiro (ETF Selection)       12       35.3%       17.7%        7.2%        6.6%
+Degiro (ETF Selection)       50      147.2%       73.9%       29.9%       27.4%
+Degiro (ETF Selection)      250      736.2%      369.5%      149.4%      137.2%
+Fio e-Broker                 12      187.4%      117.9%       77.3%       75.6%
+Fio e-Broker                 50      780.9%      491.2%      322.2%      315.0%
+Fio e-Broker                250     3904.4%     2455.8%     1611.0%     1575.0%
+XTB                          12       12.0%       12.0%       12.0%       12.0%
+XTB                          50       50.0%       50.0%       50.0%       50.0%
+XTB                         250      250.0%      250.0%      250.0%      250.0%
+Trading 212                  12        3.6%        3.6%        3.6%        3.6%
+Trading 212                  50       15.0%       15.0%       15.0%       15.0%
+Trading 212                 250       75.0%       75.0%       75.0%       75.0%
+
+Regime B
+broker                    trips    2000 CZK    5000 CZK   50000 CZK  100000 CZK
+IBKR Fixed                   12       88.0%       35.2%        3.5%        1.8%
+IBKR Fixed                   50      366.8%      146.7%       14.7%        7.3%
+IBKR Fixed                  250     1833.7%      733.5%       73.3%       36.7%
+IBKR Tiered*                 12       36.7%       14.7%        1.5%        1.2%
+IBKR Tiered*                 50      152.8%       61.1%        6.1%        5.0%
+IBKR Tiered*                250      764.1%      305.6%       30.6%       25.0%
+Lynx (Tradegate)             12       32.9%       15.3%        4.8%        4.2%
+Lynx (Tradegate)             50      137.2%       63.9%       19.9%       17.4%
+Lynx (Tradegate)            250      686.2%      319.5%       99.5%       87.2%
+Degiro (ETF other)           12       88.0%       35.2%        3.5%        1.8%
+Degiro (ETF other)           50      366.8%      146.7%       14.7%        7.3%
+Degiro (ETF other)          250     1833.7%      733.5%       73.3%       36.7%
+Degiro (ETF Selection)       12       29.3%       11.7%        1.2%        0.6%
+Degiro (ETF Selection)       50      122.2%       48.9%        4.9%        2.4%
+Degiro (ETF Selection)      250      611.2%      244.5%       24.4%       12.2%
+Fio e-Broker                 12      115.9%       46.4%        5.8%        4.1%
+Fio e-Broker                 50      482.9%      193.2%       24.2%       17.0%
+Fio e-Broker                250     2414.4%      965.8%      121.0%       85.0%
+XTB                          12        0.0%        0.0%        0.0%        0.0%
+XTB                          50        0.0%        0.0%        0.0%        0.0%
+XTB                         250        0.0%        0.0%        0.0%        0.0%
+Trading 212                  12        0.0%        0.0%        0.0%        0.0%
+Trading 212                  50        0.0%        0.0%        0.0%        0.0%
+Trading 212                 250        0.0%        0.0%        0.0%        0.0%
+
+## Break-even gross return per year vs benchmark (tools/benchmark.py, 1 year)
+Parameters: benchmark gross 7%, TER 0.2%, half spread 0.05%, tax 15%, time test 3 y, exemption 100 000 CZK (all BENCHMARK.md placeholders); fee_fixed=0 and fee_pct=effective side cost of this broker at this size (regime B: commission only, deposit/withdrawal FX via fx_pct).
+broker                    trips    2000 CZK    5000 CZK   50000 CZK  100000 CZK
+IBKR Fixed                   12       88.2%       40.0%       12.2%        9.5%
+IBKR Fixed                   50      370.7%      155.9%       27.2%       18.9%
+IBKR Fixed                  250     1857.7%      762.7%      105.8%       68.2%
+IBKR Tiered*                 12       41.3%       21.2%       10.4%        9.0%
+IBKR Tiered*                 50      161.3%       72.5%       18.8%       16.6%
+IBKR Tiered*                250      793.1%      337.0%       63.3%       56.6%
+Degiro (ETF Selection)       12       34.6%       18.6%       10.1%        8.5%
+Degiro (ETF Selection)       50      131.3%       60.5%       17.6%       14.1%
+Degiro (ETF Selection)      250      641.1%      276.1%       57.2%       43.9%
+Fio e-Broker                 12      113.7%       50.2%       14.3%       12.1%
+Fio e-Broker                 50      484.5%      201.2%       36.5%       28.9%
+Fio e-Broker                250     2436.1%      993.8%      153.3%      116.8%
+XTB                          12        7.9%        7.9%        9.1%        8.0%
+XTB                          50       11.7%       12.9%       12.9%       11.8%
+XTB                         250       32.9%       32.9%       32.9%       31.8%
+Trading 212                  12        7.9%        7.9%        9.1%        7.9%
+Trading 212                  50       11.7%       12.9%       12.9%       11.7%
+Trading 212                 250       32.9%       32.9%       32.9%       31.7%
+
+* IBKR Tiered excludes exchange/clearing pass-through fees, so it is a lower bound.
