@@ -200,6 +200,16 @@ Appended to the Inbox of `open-questions.md`:
 - Do retail investors who trade at low frequency (monthly or less) also trail the index after costs, and by how much (investor return gap in funds and ETFs, from trusted sources)?
 - Updated base rates: the full SEBI F&O study for FY25, recent ESMA or ČNB CFD loss statistics, and a dated table of the mandatory CFD loss-rate warnings of brokers that serve Czech clients.
 
+## Review flags (quote archive backfill, 2026-12-10)
+
+The quote archive `data/sources.md` was backfilled on 2026-12-10 after the run, from sources
+re-opened that afternoon. Findings above were not changed. Flags for the 21:00 review:
+
+- Row 16: "324 traders" is not stated on the abstract page [13], the only part of the source
+  the run opened.
+- Row 11: source [4] says "Individuals and others" and that the ₹61,000 crore loss (like the
+  profits) is "before accounting for transaction costs"; the row's wording is narrower.
+
 ## Sources
 
 1. Barber, B. M., Lee, Y.-T., Liu, Y.-J., Odean, T., Zhang, K., "Do Day Traders Rationally Learn About Their Ability?", working paper, October 2017 (published as "Learning, Fast or Slow", *Review of Asset Pricing Studies* 10(1), 2020, 61–93). https://faculty.haas.berkeley.edu/odean/papers/day%20traders/day%20trading%20and%20learning%20110217.pdf, accessed 2026-12-10, full text.

@@ -196,6 +196,20 @@ recorded as an open question, not yet a user question.)
 - Saxo (CZ): stock and ETF commissions for Xetra and US shares at Classic tier, and whether a retail client may use OpenAPI for automated trading.
 - Which MiCA-authorised crypto venues serve Czech residents with an official API, at what fees for under EUR 10 000 a month in volume, and is Coinmate authorised under MiCA?
 
+## Review flags (quote archive backfill, 2026-12-10)
+
+The quote archive `data/sources.md` was backfilled on 2026-12-10 after the run, from sources
+re-opened that afternoon. Findings above were not changed. Flags for the 21:00 review:
+
+- Rows 9 and 10: the Trading 212 API docs say "Orders can be executed only in the main account
+  currency", so a bot may not be able to use the multi-currency route to avoid the 0.15 % FX fee.
+- Row 10: the cited URL /api/equity-orders now returns 404; orders are documented at /api/orders.
+- Row 13: the Fio 0.35 % rate for the Prague Stock Exchange is promotional; the standard rate
+  is 0.40 %, min. 40 CZK.
+- Rows 11 (PDF part) and 12 have no archived excerpt: the Degiro PDFs [13], [14] returned a
+  "Location warning" page instead of the document during the backfill.
+- Row 17: the backfill read the Coinmate page as raw text and the figures match.
+
 ## Sources
 
 1. Interactive Brokers Ireland, "Commissions: Stocks, ETFs, Warrants" (Americas and Europe tables). https://www.interactivebrokers.ie/en/pricing/commissions-stocks-europe.php, accessed 2026-12-10, official page.

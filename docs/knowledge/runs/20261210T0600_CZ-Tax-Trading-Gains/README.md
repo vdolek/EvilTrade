@@ -189,6 +189,17 @@ review and the user to decide (PROTOCOL 2).
 - 2026-12-10 | 20261210T0600_CZ-Tax-Trading-Gains | CZ regulation and taxes | Do health and social insurance contributions apply to s. 10 trading income of an employee, and at what volume or degree of automation could the tax office treat automated trading as business income (s. 7)?
 - 2026-12-10 | 20261210T0600_CZ-Tax-Trading-Gains | Backtesting and data | Should tools/benchmark.py get separate small-sales exemption parameters for the benchmark and for the active strategy, and model the 100 000 CZK cliff on actual proceeds? (A structure change that needs the user.)
 
+## Review flags (quote archive backfill, 2026-12-10)
+
+The quote archive `data/sources.md` was backfilled on 2026-12-10 after the run, from sources
+re-opened that afternoon. Findings above were not changed. No excerpt contradicted a claim.
+Flags for the 21:00 review:
+
+- Rows 6 and 10 (and the KV part of row 4) have no archived excerpt: sources [5] and [7] on
+  financnisprava.gov.cz returned HTTP 503 during the backfill.
+- Row 17 has no archived excerpt: the full texts of [10] and [11] could not be re-opened
+  (DirectCase reading quota used up); only the case records were confirmed.
+
 ## Sources
 
 1. Act No. 586/1992 Coll., on income taxes, consolidated version 157 (valid 1 Aug 2026 to 31 Dec 2026). zakonyprolidi.cz. https://www.zakonyprolidi.cz/cs/1992-586. Accessed 2026-12-10. Full text (official consolidation by a legal publisher).
