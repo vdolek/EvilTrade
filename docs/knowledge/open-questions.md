@@ -80,3 +80,4 @@ the tables above. Format:
 
 Older lines without decision and priority are valid; the review fills those in. At most 5 lines
 per run, only questions that could change a decision or the bot design (PROTOCOL 6).
+- 2026-12-11 | 20261211T0000_Daily-Plan | Platforms and fees | D1, D4 | P2 | Can the passive default be automated without custom code (e.g. a recurring investment plan or "pie" at Trading 212 or a savings plan at another broker), and what would a bot add over such a built-in plan in cost, control and tax records?
