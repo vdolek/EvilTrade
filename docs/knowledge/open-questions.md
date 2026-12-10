@@ -10,7 +10,7 @@ each). Nothing else in this file is edited by planning or research runs.
 Priority: **P1** blocks a key decision in [DECISIONS.md](DECISIONS.md) · **P2** needed to
 design the bot · **P3** useful later. Decisions D1 to D7 are defined in DECISIONS.md.
 
-_Last updated: 2026-12-09 (initial backlog, written before any research)._
+_Last updated: 2026-12-09 (initial backlog, written before any research). 2026-12-10: Q-015 raised to P1 at the user's request (the assumed spread drives every break-even so far)._
 
 ## Open
 
@@ -30,7 +30,7 @@ _Last updated: 2026-12-09 (initial backlog, written before any research)._
 | Q-012 | P2 | Strategies | D5 | Mean reversion, pairs trading and cross-sectional momentum: evidence net of costs, after publication, at retail scale. |
 | Q-013 | P2 | Strategies | D3, D5 | Intraday strategies (opening-range, intraday momentum and reversal): evidence net of realistic retail costs. |
 | Q-014 | P2 | Strategies | D1, D5 | Low-frequency systematic investing (regular investing, rebalancing, volatility targeting) against plain buy-and-hold: is there a net benefit? |
-| Q-015 | P2 | Markets and products | D2, D4 | Real trading costs of small retail orders: spreads, slippage, order routing and payment for order flow in the EU, order types. How to estimate them realistically before trading? |
+| Q-015 | P1 | Markets and products | D2, D4 | Real trading costs of small retail orders: spreads, slippage, order routing and payment for order flow in the EU, order types. How to estimate them realistically before trading? |
 | Q-016 | P2 | Backtesting and data | D6 | Backtesting pitfalls (overfitting, multiple testing, look-ahead, survivorship) and the methods that guard against them. |
 | Q-017 | P2 | Backtesting and data | D2 | Reliable free or cheap historical and live data for the candidate markets: quality, licence terms, survivorship bias. |
 | Q-018 | P2 | Risk management | D6 | Position sizing and risk limits for small accounts: fractional Kelly, volatility-based sizing, drawdown limits, risk of ruin. |
