@@ -58,7 +58,10 @@ _Last updated: 2026-12-09 (initial backlog, written before any research)._
 New questions from runs, one line each, appended at the end. The review run moves them into
 the tables above. Format:
 
-`- YYYY-MM-DD | <run folder> | <pillar> | <question>`
+`- YYYY-MM-DD | <run folder> | <pillar> | <decision, e.g. D3> | <suggested P1/P2/P3> | <question>`
+
+Older lines without decision and priority are valid; the review fills those in. At most 5 lines
+per run, only questions that could change a decision or the bot design (PROTOCOL 6).
 
 - 2026-12-10 | 20261210T0000_Daily-Plan | CZ regulation and taxes | Does the Czech long-term investment product (DIP, tax deduction for contributions since 2024) change the benchmark for a Czech natural person, which brokers offer it, and does it allow an ETF buy-and-hold strategy within the user's account sizes?
 - 2026-12-10 | 20261210T0300_Retail-Trader-Base-Rates | Strategies | Is there any peer-reviewed or regulator evidence on the live, net-of-cost results of retail automated traders (broker API accounts, MetaTrader expert advisors, copy-trading), as opposed to backtests?

@@ -56,6 +56,7 @@ INDEX.md consistent.
 Look for a folder on `master` whose name starts with `YYYYMMDDTHHMM_` for your date and slot.
 
 - `Status: complete`, `reviewed` or `failed`: stop without changes.
+- `Status: needs rework`: not yours to redo unless today's plan schedules a rerun.
 - `Status: in progress` and its start commit is younger than 150 minutes: another session is
   working. Stop without changes.
 - `Status: in progress` and older than 150 minutes: the earlier attempt died. Take the folder
@@ -64,8 +65,9 @@ Look for a folder on `master` whose name starts with `YYYYMMDDTHHMM_` for your d
 ### 3.3 Start commit
 
 Before doing the real work, create the run folder with a README that contains the header
-block from the template and `Status: in progress`. Commit as `Start: <folder>` and push. This
-reserves the slot and makes a crashed run visible.
+block from the template, `Status: in progress` and, for research runs, the filled-in
+"Pre-registration" section (6.2). Commit as `Start: <folder>` and push. This reserves the slot,
+makes a crashed run visible, and fixes the hypothesis before any evidence is seen.
 
 ### 3.4 Finish commit
 
@@ -125,6 +127,19 @@ profitable.
   `official page` or `not accessible`.
 - A source that was `not accessible` cannot support a claim. List it under "Leads not
   accessed" so a later run can try again.
+- **Copies.** Prefer the publisher, the author's or the institution's own page. A copy hosted
+  by a third party (a forum, a company website, a file-sharing site) may be used only if the
+  original is not reachable, the copy visibly identifies itself as the same document (title,
+  authors, version, publisher footer), and the Sources list marks it `third-party copy` with
+  both links. A claim resting only on a third-party copy is at most **medium**.
+- **Raw text only.** Numbers, quotes and legal wording must be read from the raw page, PDF or
+  file text, not from a summary produced by a fetch tool, search engine or another model. If
+  only a summary was available, the source counts as `not accessible` for numbers and quotes.
+- **Quote archive.** For every row of Key findings, store the exact excerpt that supports it
+  (one to three sentences, or the table row) in `data/sources.md` with the source number, the
+  URL, the locator and the date accessed. Pages and price lists change; the archive lets the
+  review and later runs check what the source said on that day. Keep excerpts short (fair
+  quotation, the repository is public).
 - A claim that rests on `abstract only` sources is at most **medium** confidence.
 - Every row of the Key findings table needs a locator in its source (section, table, page or
   article number) and, for a number, the figure exactly as the source prints it, with its unit
@@ -152,6 +167,23 @@ lose):
 - **medium**: one strong peer-reviewed study, or several consistent working papers.
 - **low**: a single working paper, a backtest without costs, a non-peer-reviewed ML paper,
   vendor or broker material, or your own inference.
+
+**Confidence follows from the evidence type, not from judgement.** Every row of Key findings
+states its evidence type, and the confidence is the maximum the table below allows (lower it
+when there are reasons; raising it above the cap is not allowed):
+
+| Evidence type | Code | Cap (fact of record) | Cap (empirical claim) |
+|---------------|------|----------------------|-----------------------|
+| Law text, regulator decision or statistics, official price list or terms, read in full, dated within 12 months | `primary` | high | high only together with other independent `primary` or `peer-reviewed` rows; alone medium |
+| Same, but older than 12 months | `primary-old` | medium | medium |
+| Peer-reviewed journal article (published version or the author's accepted manuscript) | `peer-reviewed` | n/a | medium alone; high with independent agreement incl. out-of-sample evidence |
+| Working paper, preprint, industry study | `working-paper` | n/a | low alone; medium if several consistent |
+| Reputable secondary source (professional journal, official guidance Q&A) | `secondary` | medium | low |
+| Abstract only, or third-party copy | `abstract` / `copy` | medium | medium at most, and never above the cap of the underlying type |
+| Own calculation or inference | `own` | low (unless it only recomputes `primary` inputs) | low |
+
+"Together with" a row means a different source that independently supports the same
+statement; name those rows in the Confidence cell, e.g. `high (with #5, #10)`.
 
 ### 4.4 Checklist for any claim that a strategy is profitable
 
@@ -202,6 +234,14 @@ Planning only. Do not research topics in depth.
      optimistic assumption (for example "a retail algo bot can beat a buy-and-hold index ETF
      after costs").
    - Each topic is one concrete, answerable question that fits a single deep-research run.
+   - **Value of information.** For each slot state which leading option in `DECISIONS.md` the
+     answer could change, and how. Do not schedule detail work on an option that a leading
+     option has already made unlikely (for example intraday execution details while D1 leans
+     towards passive investing), unless a devil's-advocate run is challenging that lean.
+   - **Devil's advocate in both directions.** Alternate the target: one day a positive lean
+     (for example "this strategy or broker works"), the next day a negative one (for example
+     "active trading cannot beat the benchmark for this user"), so that the research does not
+     drift towards either answer.
 4. Write `runs/YYYYMMDDT0000_Daily-Plan/README.md` using the plan template.
 5. New questions that came up while planning go to the Inbox of `open-questions.md`.
 
@@ -214,24 +254,45 @@ Planning only. Do not research topics in depth.
      N is your slot's position in the day (03:00 = 1, 06:00 = 2, ... 18:00 = 6). Name the
      folder `YYYYMMDDTHH00_Short-Name` and say in the README that the plan was missing.
 2. Read earlier runs on the topic, including today's runs that are `complete` but not yet
-   reviewed, so that you build on them instead of repeating them.
-3. Research in depth under the rules in section 4. Aim for at least 8 sources opened, at least
+   reviewed, so that you build on them instead of repeating them. A claim taken from an
+   unreviewed run is marked `(unreviewed, run <folder>)` and cannot raise the confidence of
+   your own findings; re-open its source if your conclusion depends on it.
+3. **Pre-registration** (part of the start commit, 3.3). Before searching, write in the README:
+   the hypothesis or expected answer, the reason for that prior, what evidence would refute or
+   change it, and the planned search strategy (kinds of sources, key terms, at least one search
+   aimed at the opposite answer). Do not edit this section later; deviations go into the
+   Analysis.
+4. Research in depth under the rules in section 4. Aim for at least 8 sources opened, at least
    3 of them primary, and actively search for evidence against the emerging conclusion. In a
    devil's-advocate run your job is to find the strongest credible evidence against the
    target, and to say clearly whether the target survives.
-4. Where useful, add small reproducible calculations in `data/`. Use `tools/benchmark.py` and
+   - Keep `data/search_log.md`: one line per search or lookup (query or URL tried, what it
+     returned, used / rejected and why). Include the searches for counter-evidence. Rejected
+     sources stay in the log, so that a reader can see what was left out and why.
+5. **Check before finishing.** After drafting, run a second pass: re-open the sources of the
+   3 claims that matter most for the conclusion and compare word for word with the quote
+   archive; run at least one more search specifically for evidence against the conclusion;
+   check each confidence against the cap in 4.3. Record the result in the README under
+   "Self-check" (claim, result, changes made).
+6. Where useful, add small reproducible calculations in `data/`. Use `tools/benchmark.py` and
    the account sizes and assumptions of `BENCHMARK.md` for comparisons with the benchmark, and
-   state any parameter you override and why.
-5. Write the README using the run template in 9.1: a structured research brief, not a
+   state any parameter you override and why. Always report the scenario grid of the tool
+   (several benchmark returns and the volatile-returns check, see `BENCHMARK.md`), not only
+   the single 7 % scenario, and give the break-even also as edge per round trip in basis
+   points so it can be compared with the literature.
+7. Write the README using the run template in 9.1: a structured research brief, not a
    scientific article and not loose notes.
    - Length: about 1 500 to 3 000 words of text. Long tables, raw data and calculations go to
      `data/`, not into the text.
    - The upper limit is soft. A run that exceeds it adds one line under the header explaining
      why the topic was not split into two runs.
-   - Fixed skeleton, in this order: TL;DR, Key findings, Analysis, Implications for EvilTrade,
-     Open questions, Sources.
-6. Append new research questions to the Inbox of `open-questions.md` (one line each, with your
-   run folder as origin). Do not edit anything else outside your folder.
+   - Fixed skeleton, in this order: Pre-registration, TL;DR, Key findings, Analysis,
+     Self-check, Implications for EvilTrade, Open questions, Sources. The search log and quote
+     archive are in `data/` and are not counted in the length.
+8. Append new research questions to the Inbox of `open-questions.md` (one line each, with your
+   run folder as origin, the decision it could change and a suggested priority). Add only
+   questions whose answer could change a decision in `DECISIONS.md` or the design of the bot;
+   at most 5 per run, the most important first. Do not edit anything else outside your folder.
 
 ## 7. Review run (21:00)
 
@@ -244,20 +305,34 @@ Scope: **everything not yet reviewed**, not only today.
    - check for untrusted sources, claims without link, locator or confidence, wrong
      calculations, outdated fees or law, missing answers to the checklist in 4.4, and
      contradictions with other runs, `INDEX.md` and `DECISIONS.md`;
-   - re-open the sources of the 2 or 3 most important claims and compare. Record each check in
-     the review README: run, claim, source, result (confirmed / partly / not confirmed / source
-     not accessible).
+   - re-open sources and compare. Per run, check (a) every claim that changes the status or
+     leading option of a key decision, and (b) 2 further Key findings rows chosen at random
+     (state how: for example `python3 -c "import random; random.seed('<folder>'); ..."` or
+     the last digits of the commit hash), not chosen by judgement. Use the quote archive
+     `data/sources.md` and the live source. Record each check in the review README: run,
+     claim, source, result (confirmed / partly / not confirmed / source not accessible);
+   - check that the run has its pre-registration in the start commit (`git show` of the
+     `Start:` commit), a search log with at least one counter-evidence search, a self-check,
+     and confidences within the caps of 4.3;
+   - if 2 or more checked claims of one run are `not confirmed`, or the pre-registration,
+     search log or quote archive is missing, set the run to `Status: needs rework` instead of
+     `reviewed`, keep its claims out of `INDEX.md`, and propose a rerun in "Suggestions for
+     the next plan".
 3. Fix only important issues (wrong conclusions, wrong numbers, bad sources, contradictions
    that change a conclusion). Lower the confidence of claims you could not confirm. Add a
    dated "Review note" to every run you change. Ignore cosmetic issues.
-4. Set `Status: reviewed` in each reviewed run.
+4. Set `Status: reviewed` (or `needs rework`, see step 2) in each reviewed run. Report the
+   share of checked claims confirmed today and in total in the review README; it is the
+   pipeline's main quality metric.
 5. Update `INDEX.md`: conclusions per pillar with confidence and links to runs, flagged
    contradictions, benchmark section, coverage table, table of runs, "Last updated". Keep it a
    summary: one or two lines per conclusion, detail stays in the runs. Mark conclusions whose
    fee or law evidence is older than 90 days as "stale, re-verify".
 6. Update `open-questions.md`: move Inbox lines into the table (deduplicate, give an ID,
    pillar, priority and linked decision), mark answered questions with a link to the run,
-   re-prioritise.
+   re-prioritise. Drop or park as P3 questions that can no longer change a leading option.
+   Report the number of open P1 and P2 questions; if they grow for 3 days in a row, say so in
+   the daily summary and propose narrowing the scope.
 7. Update `DECISIONS.md`: status, leading option, confidence and supporting runs of each key
    decision; add open "Questions for the user" collected from the runs. Do not invent user
    answers.
@@ -297,27 +372,41 @@ met.
 # <Title>
 
 - Run: YYYYMMDDTHHMM_Name
-- Status: in progress | complete | reviewed | failed
+- Status: in progress | complete | reviewed | needs rework | failed
 - Model: <model id this run actually used>
 - Pillar: ...
 - Questions: Q-0xx, Q-0yy   Decisions: D1, D3
 - Research question: ...
 - Devil's advocate: yes (target: ...) | no
 
+## Pre-registration
+Written before the research, in the start commit, and not edited later.
+- Hypothesis / expected answer: ...
+- Why this prior: ...
+- What would refute or change it: ...
+- Search plan: kinds of sources, key terms, at least one search for the opposite answer.
+
 ## TL;DR
 3 to 5 sentences with the conclusion. No new claims that are not in Key findings.
 
 ## Key findings
 
-| # | Claim | Source | Location in source | Confidence |
-|---|-------|--------|--------------------|------------|
-| 1 | ... | [n] | section / table / page | high / medium / low |
+| # | Claim | Source | Location in source | Evidence type | Confidence |
+|---|-------|--------|--------------------|---------------|------------|
+| 1 | ... | [n] | section / table / page | primary / peer-reviewed / working-paper / ... (4.3) | high / medium / low |
+
+Every row has its excerpt in `data/sources.md`.
 
 ## Analysis
 Your own reasoning that connects the findings. Includes:
 - Strategy evidence checklist: only for runs that assess a strategy, the nine points of
   PROTOCOL 4.4.
 - Counter-arguments and limitations: the strongest case against the conclusion.
+- Deviations from the pre-registration, and whether the prior was confirmed.
+
+## Self-check
+| Claim | Re-opened source | Result | Change made |
+Plus the extra counter-evidence search and its result.
 
 ## Implications for EvilTrade
 Effect on the key decisions (D1...), and the comparison with the benchmark where relevant.
@@ -328,7 +417,7 @@ The same lines that were appended to the Inbox of open-questions.md.
 
 ## Sources
 Numbered: title, author or publisher, date, link, date accessed, access status
-(full text / abstract only / official page).
+(full text / abstract only / official page / third-party copy, with the original link).
 Leads not accessed: sources that could not be opened, for a later run.
 ```
 
@@ -368,7 +457,9 @@ question what is new this time.
 - Model: <model id this run actually used>
 
 ## Runs reviewed
+Status given to each run (reviewed / needs rework) and why.
 ## Verification log
+How the random rows were chosen. Confirmed share today and in total.
 | Run | Model | Claim | Source | Result |
 ## Issues found and fixes made
 ## Contradictions
