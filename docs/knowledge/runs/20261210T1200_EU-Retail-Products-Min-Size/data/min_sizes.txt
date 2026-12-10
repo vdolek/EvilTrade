@@ -1,0 +1,19 @@
+FX: EUR 24.450, USD 22.460 CZK (CNB 9 Dec 2026)
+
+Product                                           notional CZK   cash CZK  x/2k  x/5k  x/50k  x/100k
+Fractional UCITS ETF / share (Trading 212)                  24         24    0.01    0.00    0.00    0.00   about EUR 1; no leverage
+Crypto spot, Kraken Buy Crypto                              24         24    0.01    0.00    0.00    0.00   minimum 1 EUR; no leverage
+Micro-DAX future FDXS, 1 contract                      636,409          -  318.20  127.28   12.73    6.36   margin not verified in this run
+Micro-DAX call 25850 Dec-26, buy 1                       5,575      5,575    2.79    1.11    0.11    0.06   premium at ask; bid-ask = 2.0 % of mid
+Micro-DAX call 26200 Dec-26, buy 1                       2,262      2,262    1.13    0.45    0.05    0.02   premium at ask; bid-ask = 3.9 % of mid
+E-nano S&P 500 future (assumed index 6000)              67,380          -   33.69   13.48    1.35    0.67   assumptions, see docstring
+E-nano S&P 500 future (assumed index 7000)              78,610          -   39.30   15.72    1.57    0.79   assumptions, see docstring
+
+Columns x/2k ... x/100k: notional of ONE minimum unit divided by the account size (1.00 = whole account unleveraged; >1 = leverage needed for a single unit).
+
+CFD: notional that a given cash margin opens (max leverage under CNB Annex I)
+  major FX 3.33 %                2 000 CZK margin opens    60,060 CZK notional (x30); close-out when equity < 1,000 CZK of that margin
+  major index / gold 5 %         2 000 CZK margin opens    40,000 CZK notional (x20); close-out when equity < 1,000 CZK of that margin
+  other index / commodity 10 %   2 000 CZK margin opens    20,000 CZK notional (x10); close-out when equity < 1,000 CZK of that margin
+  single share 20 %              2 000 CZK margin opens    10,000 CZK notional (x5); close-out when equity < 1,000 CZK of that margin
+  crypto 50 %                    2 000 CZK margin opens     4,000 CZK notional (x2); close-out when equity < 1,000 CZK of that margin
