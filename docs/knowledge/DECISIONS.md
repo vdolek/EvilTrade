@@ -4,7 +4,7 @@ What the research has to decide, what the user has already decided, and what is 
 for the user. The 21:00 review run keeps this file up to date. The 00:00 planning run uses it
 to choose topics.
 
-_Last updated: 2026-12-09 (initial version, no research yet)._
+_Last updated: 2026-12-10 (daily review 20261210T2100: first leading options for D1 to D4 and D7)._
 
 ## User constraints
 
@@ -31,13 +31,13 @@ Status: `open` (no leading option), `tentative` (leading option, evidence still 
 
 | ID | Decision | Status | Leading option | Confidence | Supporting runs |
 |----|----------|--------|----------------|------------|-----------------|
-| D1 | Go / no-go: active trading bot, or automated passive / low-frequency investing, or nothing | open | | | |
-| D2 | Market and product (shares, ETFs, futures, CFDs, FX, crypto, ...) | open | | | |
-| D3 | Horizon (intraday, swing, position, passive) | open | | | |
-| D4 | Platform / broker, for the test account and for the scaled account | open | | | |
-| D5 | Strategy type: rule-based, statistical, ML, LLM, or a hybrid | open | | | |
-| D6 | Validation protocol: what the 1 000 to 5 000 CZK test has to show, kill criteria, when to scale | open | | | |
-| D7 | Tax and legal setup for a Czech natural person | open | | | |
+| D1 | Go / no-go: active trading bot, or automated passive / low-frequency investing, or nothing | tentative | Automated passive investing in the benchmark ETF as the default; an active bot only at position frequency (12 or fewer round trips a year) and only for a strategy with documented post-publication, net-of-cost edge, framed as a capped experiment | medium | [0300](runs/20261210T0300_Retail-Trader-Base-Rates/README.md), [0900](runs/20261210T0900_Broker-Costs-API/README.md), [1800](runs/20261210T1800_Horizon-Viability-Small-Account/README.md) |
+| D2 | Market and product (shares, ETFs, futures, CFDs, FX, crypto, ...) | tentative | Unleveraged fractional UCITS ETFs and shares; spot crypto at a MiCA-authorised provider only as an optional second market; no CFDs, futures or options in the test phase | medium | [1200](runs/20261210T1200_EU-Retail-Products-Min-Size/README.md), [0300](runs/20261210T0300_Retail-Trader-Base-Rates/README.md) |
+| D3 | Horizon (intraday, swing, position, passive) | tentative | Passive or position (12 or fewer round trips a year); intraday ruled out at all four account sizes, swing unless an edge of 5+ points a year is found. Not yet challenged by a devil's-advocate run | medium for "intraday not viable", low for "position beats passive" | [1800](runs/20261210T1800_Horizon-Viability-Small-Account/README.md), [0300](runs/20261210T0300_Retail-Trader-Base-Rates/README.md), [0900](runs/20261210T0900_Broker-Costs-API/README.md) |
+| D4 | Platform / broker, for the test account and for the scaled account | tentative | Test account: Trading 212 Invest (no minimum fee, official API; but the API is beta and trades only in the account's primary currency). Scaled account (from about 50 000 CZK): Interactive Brokers. Not for a bot: XTB (no API), Degiro (terms forbid automation), Fio (cost) | medium for costs, low for API stability | [0900](runs/20261210T0900_Broker-Costs-API/README.md), [1500](runs/20261210T1500_Benchmark-ETF-Definition/README.md), [1800](runs/20261210T1800_Horizon-Viability-Small-Account/README.md) |
+| D5 | Strategy type: rule-based, statistical, ML, LLM, or a hybrid | open | (Being algorithmic is not an edge in itself; backtest Sharpe ratios barely predict live results, run 0300 #14) | | [0300](runs/20261210T0300_Retail-Trader-Base-Rates/README.md) |
+| D6 | Validation protocol: what the 1 000 to 5 000 CZK test has to show, kill criteria, when to scale | open | (Constraint found: fixed costs of a server and real-time data exceed a 2 000 CZK account, so the test can check the mechanics of a low-frequency bot, not an intraday edge) | | [1800](runs/20261210T1800_Horizon-Viability-Small-Account/README.md) |
+| D7 | Tax and legal setup for a Czech natural person | tentative | Trade as a non-business natural person (s. 10 ITA), no trade licence; per-lot records with one CZK conversion method per year; securities exempt after more than 3 years or under 100 000 CZK gross proceeds a year; derivatives and CFDs never exempt; no loss carry-forward | high for securities and crypto, medium for derivatives | [0600](runs/20261210T0600_CZ-Tax-Trading-Gains/README.md) |
 
 ## Questions for the user
 
@@ -46,7 +46,9 @@ the daily summary. Answers are recorded with their date.
 
 | ID | Asked | Question | Answer |
 |----|-------|----------|--------|
-| | | _None yet._ | |
+| U-1 | 2026-12-10 | May money in the project be locked up until age 60 (DIP, long-term investment product, 15 % tax deduction on contributions), or must it stay liquid? This decides whether a DIP variant of the benchmark is relevant (run 1500). | |
+| U-2 | 2026-12-10 | Do you have taxable income in the Czech Republic against which a DIP deduction could be claimed? (Yes / no is enough; nothing personal goes into the repository.) | |
+| U-3 | 2026-12-10 | May `tools/benchmark.py` get two structure changes: (a) separate spread and fee parameters for the benchmark and for the active strategy, (b) a fixed yearly cost parameter (server, market data)? Runs 1500 and 1800 found that without them the tool either overstates the benchmark's cost or ignores costs that exceed a 2 000 CZK account. | |
 
 ## End-of-research criteria
 

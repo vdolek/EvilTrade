@@ -3,7 +3,7 @@
 Every strategy is compared with the same benchmark, at the same account sizes, with the same
 cost and tax model. Otherwise results of different runs cannot be compared.
 
-_Last updated: 2026-12-10 (added "Return over time": estimate table and `--project`, requested
+_Last updated: 2026-12-10 21:00 (daily review: benchmark fund chosen, verified parameter values adopted, first "Return over time" rows). Earlier 2026-12-10 (added "Return over time": estimate table and `--project`, requested
 by the user). Earlier 2026-12-10 (model: separate exemption for strategy and benchmark, scenario grid,
 bps per round trip, volatile check; requested by the user. Parameter values unchanged and
 still placeholders)._
@@ -14,8 +14,12 @@ still placeholders)._
 and left alone. A second variant, monthly investing of equal amounts, is used when a strategy
 also adds money over time.
 
-The specific fund (ISIN), the broker used to hold it and their costs are not chosen yet. That
-is question Q-006.
+Fund (Q-006, run [20261210T1500](runs/20261210T1500_Benchmark-ETF-Definition/README.md),
+reviewed 2026-12-10): **Vanguard FTSE All-World UCITS ETF (USD) Accumulating, ISIN
+IE00BK5BQT80, Xetra ticker VWCE, traded in EUR**, ongoing charge 0.14 %, tracking difference
+about 0 over 3 and 5 years. Fallback: iShares Core MSCI World (IE00B4L5Y983, EUNL, TER 0.20 %).
+Broker: Trading 212 Invest, CZK deposited by bank transfer and converted once to EUR
+(0.15 % FX in and out, no commission, no custody fee).
 
 ## Standard account sizes
 
@@ -118,28 +122,39 @@ pessimistic case first.
 
 | Strategy (class) | Gross return / yr: pessimistic, base, optimistic | Volatility / yr | Max drawdown | Round trips / yr | Position fraction | Account sizes it works at | Confidence | Supporting runs | Date |
 |------------------|---------------------------------------------------|-----------------|--------------|------------------|-------------------|---------------------------|------------|-----------------|------|
-| Benchmark: global equity index ETF | scenarios 0, 4, 7, 10 % (no forecast yet) | | | 0 | 1 | all | | | |
-| _No strategy estimated yet._ | | | | | | | | | |
+| Benchmark: VWCE (global equity index ETF) | scenarios 0, 4, 7, 10 % (no forecast). History, USD: MSCI ACWI 11.95 % (10 y), 7.16 % (since 2000); in CZK about 10.5 % and 5.0 % (CZK appreciation) | about 15 % (ACWI 10-y std dev 14.78 %) | about 58 % (2007 to 2009) | 0 | 1 | all | high for history (primary), low for the CZK conversion | [1500](runs/20261210T1500_Benchmark-ETF-Definition/README.md) | 2026-12-10 |
+| Intraday class (about 250 round trips) | -17.6 %, 0 %, 4.2 % (pessimistic from day traders' 7 bps a day loss before costs; optimistic from market intraday momentum before costs, in futures) | about 4 % | not reported | 250 | 1 | none of the four sizes | low | [1800](runs/20261210T1800_Horizon-Viability-Small-Account/README.md) | 2026-12-10 |
+| Swing class (about 50 round trips), no documented edge | 4 %, 7 %, 9.4 % (market exposure; optimistic adds the top post-publication anomaly edge of 20 bps a month) | 20 % (assumed) | not reported | 50 | 1 | not viable at any size without a 5+ point edge | low | [1800](runs/20261210T1800_Horizon-Viability-Small-Account/README.md) | 2026-12-10 |
+| Position class (12 or fewer round trips), no documented edge | 4 %, 7 %, 9.4 % (as above) | 20 % (assumed) | not reported | 12 | 1 | cost-feasible at all sizes at Trading 212, at IBKR from about 50 000 CZK; trails the benchmark without a 1 to 5 point edge | low | [1800](runs/20261210T1800_Horizon-Viability-Small-Account/README.md) | 2026-12-10 |
+
+Illustrative projection (run 1800, `data/projection_setB.txt`, Trading 212 without per-trade
+FX, 10 years, pessimistic / base / optimistic, low confidence): 2 000 CZK becomes 8 to 194 CZK
+intraday, 1 803 / 2 367 / 2 897 CZK swing and 2 628 / 3 504 / 4 385 CZK position, against
+3 864 CZK for the benchmark. 100 000 CZK in the position class becomes 126 138 / 161 322 /
+195 576 CZK against 193 204 CZK, because the active account is taxed every year. These rows
+describe horizon classes without a documented edge; a specific strategy gets its own row
+once a run assesses it (Q-011, Q-014, Q-048).
 
 ## Parameters
 
-**Status of every value below: placeholder.** They come from general knowledge, not from a
-research run, and no conclusion may rely on them until a run has verified them from primary
-sources. The review run then updates the value, the status, the source link and the date.
+Values marked **verified** were checked from primary sources by a reviewed run; the others
+are still placeholders, and no conclusion may rely on them. The defaults of
+`tools/benchmark.py` match this table (updated by the review of 2026-12-10).
 
 | Parameter | Script option | Value | Status | Source, date checked |
 |-----------|---------------|-------|--------|----------------------|
-| Benchmark gross return per year | `--benchmark-gross-return` | 7 % | scenario, not a forecast; report sensitivity | |
-| Fund cost per year (TER) | `--ter` | 0.2 % | placeholder (Q-006) | |
-| Fixed fee per order | `--fee-fixed` | 0 CZK | placeholder (Q-002) | |
-| Percentage fee per order | `--fee-pct` | 0.1 % | placeholder (Q-002) | |
-| Half bid-ask spread | `--half-spread-pct` | 0.05 % | placeholder (Q-015) | |
-| FX cost per trade side | `--trade-fx-pct` | 0 % | placeholder (Q-002, Q-030) | |
-| FX cost on deposit and withdrawal | `--fx-pct` | 0.25 % | placeholder (Q-002, Q-030) | |
-| Income tax rate on gains | `--tax-rate` | 15 % | placeholder (Q-003) | |
-| Time test: holding period for exemption | `--time-test-years` | 3 years | placeholder (Q-003) | |
-| Exempt gross sale proceeds per year, strategy | `--active-small-sales-exemption` | 100 000 CZK (0 for derivatives and CFDs) | placeholder (Q-003) | |
-| Exempt gross sale proceeds per year, benchmark | `--small-sales-exemption` | 100 000 CZK | placeholder (Q-003); whether and how it applies per product is unverified | |
+| Benchmark gross return per year | `--benchmark-gross-return` | 7 % | scenario, not a forecast; report sensitivity | history in "Return over time" |
+| Fund cost per year (TER) | `--ter` | 0.14 % | verified (VWCE OCF; tracking difference about 0, so conservative) | [VWCE factsheet 31 Oct 2026](https://fund-docs.vanguard.com/FTSE_All-World_UCITS_ETF_USD_Accumulating_9679_EU_INT_UK_EN.pdf), 2026-12-10, run 1500 |
+| Fixed fee per order | `--fee-fixed` | 0 CZK | verified for Trading 212 (IBKR Tiered: EUR 1.25 minimum, i.e. about 30.6 CZK) | [Trading 212 fees](https://helpcentre.trading212.com/hc/en-us/articles/11471996799517-What-are-the-fees-in-the-Invest-and-ISAs), 2026-12-10, runs 0900, 1500 |
+| Percentage fee per order | `--fee-pct` | 0 % | verified for Trading 212 (IBKR Tiered 0.05 % plus exchange fees) | as above |
+| Half bid-ask spread | `--half-spread-pct` | 0.05 % | placeholder for the active side (Q-015). Benchmark side verified lower: Xetra average for the 20 most liquid ETFs 3.9 bps per round trip (about 0.02 % per side) for EUR 100k orders | [Deutsche Börse ETF Facts and Figures 2025](https://www.cashmarket.deutsche-boerse.com/resource/blob/4932298/70ee82844334678ac28f7e292854e05a/data/ETF-Facts-and-Figures-2025_en.pdf), 2026-12-10, run 1500. One parameter serves both sides (question U-3 in DECISIONS.md) |
+| FX cost per trade side | `--trade-fx-pct` | 0 % | verified when the instrument's currency equals the account's primary currency. **A Trading 212 API bot on a CZK account trading EUR or USD instruments pays 0.15 % per side: use 0.0015** | [Trading 212 API](https://docs.trading212.com/api), 2026-12-10, run 1800 |
+| FX cost on deposit and withdrawal | `--fx-pct` | 0.15 % | verified (Trading 212: spot + 0.15 %) | [Trading 212 FX fee](https://helpcentre.trading212.com/hc/en-us/articles/360018909758-What-is-the-FX-Fee-Invest-ISA), 2026-12-10, runs 0900, 1500 |
+| Income tax rate on gains | `--tax-rate` | 15 % | verified (23 % only on the part of the tax base above 36 times the average wage) | [Act 586/1992 s. 16(1)](https://www.zakonyprolidi.cz/cs/1992-586), version 157, tax years 2026 and 2027, run 0600 |
+| Time test: holding period for exemption | `--time-test-years` | 3 years | verified (law says "exceeds 3 years": sell at least one day after the third anniversary; crypto the same) | s. 4(1)(u), (zk), run 0600 |
+| Exempt gross sale proceeds per year, strategy | `--active-small-sales-exemption` | 100 000 CZK (0 for derivatives and CFDs) | verified: cliff on the sum of gross proceeds, securities and crypto counted separately | s. 4(1)(t), (zj); derivatives: dauc.cz Q&A 2017 (medium), run 0600 |
+| Exempt gross sale proceeds per year, benchmark | `--small-sales-exemption` | 100 000 CZK | verified (the ETF is a security) | s. 4(1)(t), run 0600 |
 
-Tax treatment differs by product (shares and ETFs, derivatives, crypto). Until Q-003 is
-answered, runs must state which treatment they assumed.
+Tax treatment differs by product: see run
+[20261210T0600](runs/20261210T0600_CZ-Tax-Trading-Gains/README.md). Losses net only within
+the same kind of income in the same year and are never carried forward.

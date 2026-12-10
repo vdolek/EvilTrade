@@ -1,7 +1,7 @@
 # EU retail products and minimum position sizes
 
 - Run: 20261210T1200_EU-Retail-Products-Min-Size
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Markets and products
 - Questions: Q-008   Decisions: D2 (also touches D3, D4)
@@ -225,6 +225,14 @@ inputs (#10, #16) are low. #8 and #12 only recompute primary inputs and keep hig
 - 2026-12-10 | 20261210T1200_EU-Retail-Products-Min-Size | Platforms and fees | D2 | P2 | What is the overnight financing cost of index and share CFDs at XTB and IBKR for a Czech retail client, and how does a 1-year CFD position compare with holding the UCITS ETF after financing and tax?
 - 2026-12-10 | 20261210T1200_EU-Retail-Products-Min-Size | Infrastructure | D4 | P2 | Does the Trading 212 Public API accept fractional quantities (market and limit orders) for UCITS ETFs and shares, and with what minimum order value?
 - 2026-12-10 | 20261210T1200_EU-Retail-Products-Min-Size | Markets and products | D2 | P3 | Has the EU Retail Investment Strategy amended PRIIPs or MiFID II in a way that changes retail access (KID format, US ETFs, execution-only) from 2027?
+
+## Review note (2026-12-10, 20261210T2100_Daily-Review)
+
+- Artefacts complete: pre-registration identical to the start commit, search log with
+  opposite-answer searches, quote archive, self-check.
+- Verified (seed = folder name): #2, #5, #14 (D2) and random #6, #9: all confirmed live
+  (IBKR page rendered with a browser).
+- The `benchmark.py --help` crash noted here was fixed by the review.
 
 ## Sources
 

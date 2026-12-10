@@ -1,7 +1,7 @@
 # Czech tax on trading gains of a natural person (tax years 2026 and 2027)
 
 - Run: 20261210T0600_CZ-Tax-Trading-Gains
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: CZ regulation and taxes
 - Questions: Q-003   Decisions: D7
@@ -199,6 +199,18 @@ Flags for the 21:00 review:
   financnisprava.gov.cz returned HTTP 503 during the backfill.
 - Row 17 has no archived excerpt: the full texts of [10] and [11] could not be re-opened
   (DirectCase reading quota used up); only the case records were confirmed.
+
+## Review note (2026-12-10, 20261210T2100_Daily-Review)
+
+- Verified (seed = folder name): #2, #3, #7, #9, #12 (D7) and random #14, #17. #2, #3, #9,
+  #12 confirmed in the live consolidated text on zakonyprolidi.cz; #7 confirmed (dauc.cz,
+  2017, secondary); #14 confirmed (NSS headnote). #17 partly: the case record and outcome
+  (cassation complaint dismissed, 5 Dec 2013) are confirmed, the passage on broker reports
+  was not re-read.
+- No changes. Rows 6 and 10 still have no archived excerpt (financnisprava.gov.cz 503 during
+  the backfill); not checked tonight.
+- The structure change proposed in Open questions (separate exemption per side) was made on
+  2026-12-10 (`--active-small-sales-exemption`).
 
 ## Sources
 

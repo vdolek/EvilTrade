@@ -1,7 +1,7 @@
 # Daily plan 2026-12-10
 
 - Run: 20261210T0000_Daily-Plan
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5 (intended: latest Fable, `claude-fable-5-2`. A model-switch tool was
   present, but it may only be used when the user asks for a switch in that session's own
   conversation, so this run did not switch and continued on Opus.)

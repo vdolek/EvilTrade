@@ -1,7 +1,7 @@
 # Retail trader base rates: does a retail algo bot beat an index ETF?
 
 - Run: 20261210T0300_Retail-Trader-Base-Rates
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Strategies
 - Questions: Q-004   Decisions: D1
@@ -29,16 +29,16 @@ against active short-term trading.
 | # | Claim | Source | Location in source | Confidence |
 |---|-------|--------|--------------------|------------|
 | 1 | Taiwan, complete market data 1992 to 2006: "the aggregate performance of day traders net of fees is negative in each of the 15 years that we study". | [1] | Introduction, p. 2 | high (together with [2], [4], [5], [7]) |
-| 2 | Taiwan: day traders "lose 7 basis points on their day trading before costs"; trading costs raise the loss "to 23.9 basis points per day". They lose before costs as well, so cheaper fees alone do not create an edge. | [1] | Section III.A.1, p. 12 (Table 1) | high |
-| 3 | Taiwan: among experienced day traders "the fraction of profitable day traders is consistently about 5%"; "less than 1% of the day trading population" predictably earns profits (citing Barber, Lee, Liu, Odean 2010). | [1] | Section III.A.2, p. 15; Section II.A, p. 5 | high |
+| 2 | Taiwan: day traders "lose 7 basis points on their day trading before costs"; trading costs raise the loss "to 23.9 basis points per day". They lose before costs as well, so cheaper fees alone do not create an edge. | [1] | Section III.A.1, p. 12 (Table 1) | low (working paper alone; lowered by review) |
+| 3 | Taiwan: among experienced day traders "the fraction of profitable day traders is consistently about 5%"; "less than 1% of the day trading population" predictably earns profits (citing Barber, Lee, Liu, Odean 2010). | [1] | Section III.A.2, p. 15; Section II.A, p. 5 | medium (working paper; consistent with #5, #10; lowered by review) |
 | 4 | Losing is no reason to quit: previously unprofitable day traders with 50+ days of experience have a "95.3% probability" of trading again within 12 months, profitable ones "96.4%". | [1] | Introduction, p. 2 | medium (one study; matches [4]) |
-| 5 | Brazil, all who started day trading mini-index futures 2013 to 2015 (19,646 people): of the 1,551 who persisted more than 300 days, "97%" lost money net of exchange and brokerage fees. "Only 1.1%" earned more than the minimum wage (US$ 16 per day) and "only 0.5%" more than a bank teller's starting salary (US$ 54 per day). Income tax was not deducted, so the true results are worse. | [2] | Abstract; Section 2, pp. 3 and 6 | high (together with [1], [4]) |
+| 5 | Brazil, all who started day trading mini-index futures 2013 to 2015 (19,646 people): of the 1,551 who persisted more than 300 days, "97%" lost money net of exchange and brokerage fees. "Only 1.1%" earned more than the minimum wage (US$ 16 per day) and "only 0.5%" more than a bank teller's starting salary (US$ 54 per day). Income tax was not deducted, so the true results are worse. | [2] | Abstract; Section 2, pp. 3 and 6 | medium (third-party copy cap; lowered by review) |
 | 6 | Brazil: panel regressions over the trading days of the 1,551 persistent traders find "no evidence of learning", for gross or net profit. | [2] | Section 2, pp. 4 to 5, Table 1 | medium (one study) |
 | 7 | EU CFDs: national regulators found that "74-89% of retail accounts typically lose money", with "average losses per client ranging from €1,600 to €29,000". ESMA then imposed leverage limits from 30:1 to 2:1, a margin close-out rule, negative balance protection and a standard loss-rate warning (27 March 2018). | [3] | Press release, 27/03/2018 | high (regulator) |
 | 8 | Czech National Bank: "Při obchodování s CFD dochází u 74–89 % účtů retailových investorů ke vzniku ztráty". The ČNB measure of 25 July 2019 keeps the ESMA restrictions in force in the Czech Republic. | [9] | ČNB notice of 9. 3. 2020, first section | high (regulator) |
 | 9 | Mandatory broker warnings checked on 2026-12-10: XTB (CZ site) "79 % retailových účtů CFD je ztrátových"; Interactive Brokers (IE) "58.9% of retail investor accounts lose money when trading CFDs with IBKR"; IG "80% of retail client account[s] lose money". | [10], [11], [12] | Site-wide risk warning on each page | high (fact of record, dated) |
 | 10 | India equity F&O FY22 to FY24: "93% of over 1 crore individual F&O traders incurred average losses of around ₹2 lakh per trader (inclusive of transaction costs)"; "Only 1%" earned profits above ₹1 lakh; "more than 75% of loss-making traders continued trading". | [4] | SEBI PR No. 22/2024, 23 Sep 2024, findings 1 and 6 | high (regulator, full market) |
-| 11 | India FY24: proprietary traders and FPIs booked gross profits of ₹33,000 crore and ₹28,000 crore, while individuals "incurred a loss of over ₹61,000 crore"; "97% of FPI profits and 96% of proprietary trader profits" came from algorithmic trading. | [4] | Finding 2 | high (regulator) |
+| 11 | India FY24: proprietary traders and FPIs booked gross profits of ₹33,000 crore and ₹28,000 crore, while "individuals and others" "incurred a loss of over ₹61,000 crore" (all figures before transaction costs); "97% of FPI profits and 96% of proprietary trader profits" came from algorithmic trading. | [4] | Finding 2 | high (regulator) |
 | 12 | India intraday cash equities FY 2022-23: "7 out of 10 individual intraday traders (71%)" made a net loss; "80%" of those with more than 500 trades a year; loss makers paid "an additional 57% of their trading losses as trading costs". | [5] | SEBI PR No. 13/2024, 24 Jul 2024, bullet list | high (regulator; covers 86 % of clients) |
 | 13 | US discount-broker households 1991 to 1996: the most active quintile earned "11.4 percent" a year against "17.9 percent" for the market; the average household earned "16.4 percent" with "75 percent" annual turnover. | [7] | Abstract, p. 773 | high (JF; consistent with [1], [5]) |
 | 14 | 888 algorithms with at least 6 months out of sample (Quantopian): backtest Sharpe ratios "offer little value in predicting out of sample performance (R² < 0.025)". The more backtesting a strategy received, the larger the gap between backtest and out-of-sample performance. | [6] | Abstract; Results, Pearson R² = 0.02 for Sharpe IS vs OOS | medium (one industry working paper, large sample) |
@@ -209,6 +209,20 @@ re-opened that afternoon. Findings above were not changed. Flags for the 21:00 r
   the run opened.
 - Row 11: source [4] says "Individuals and others" and that the ₹61,000 crore loss (like the
   profits) is "before accounting for transaction costs"; the row's wording is narrower.
+
+## Review note (2026-12-10, 20261210T2100_Daily-Review)
+
+- Verified (seed = folder name): #1, #5, #10 (decision-relevant for D1) and random #3, #14:
+  all confirmed against the live sources. Exempt from the artefact check (started before
+  2026-12-10 12:00).
+- Confidence caps of PROTOCOL 4.3 applied: #2 lowered to low and #3 to medium (working-paper
+  version opened), #5 to medium (third-party copy). The headline conclusion (most retail
+  short-term traders lose; about 1 % persistently profitable) stays high through the
+  regulator rows #7, #8, #10, #12.
+- #11 reworded: SEBI says "individuals and others" and the FY24 figures are before
+  transaction costs (flag from the quote-archive backfill).
+- #16: "324 traders" is not on the abstract page that was opened; treat the sample size as
+  unverified.
 
 ## Sources
 

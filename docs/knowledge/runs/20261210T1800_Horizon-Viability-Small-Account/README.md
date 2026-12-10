@@ -1,7 +1,7 @@
 # Which trading horizon is viable for a 2 000 to 100 000 CZK account?
 
 - Run: 20261210T1800_Horizon-Viability-Small-Account
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Markets and products
 - Questions: Q-001 (touches Q-013, Q-015, Q-031)   Decisions: D3 (also D1, D4)
@@ -275,6 +275,17 @@ Appended to the Inbox of `open-questions.md`:
 - Devil's advocate on "intraday is unviable": does the opening-range-breakout result of
   Zarattini, Barbon and Aziz (2024) survive realistic EU retail costs (Trading 212 spread and FX)
   and out-of-sample data after 2023? (D3, P2)
+
+## Review note (2026-12-10, 20261210T2100_Daily-Review)
+
+- Artefacts complete. Verified (seed = folder name): #2, #5, #10 (D3, D4) and random #7, #15:
+  all confirmed live; #7 recomputed (1 951 CZK, 4 772 CZK, 11 273 CZK).
+- Nuance not in the run: the same page of [9] also says that exploiting market intraday
+  momentum in S&P 500 futures "yields a positive net Sharpe ratio when we assume transaction
+  cost equal to a tick (a cost level faced commonly by advanced investors ...)". This concerns
+  institutional-size futures trading, not the user's accounts, so the conclusion stands.
+- The `--project` rows are illustrative (low) and were copied to the "Return over time" table
+  of BENCHMARK.md as class estimates.
 
 ## Sources
 

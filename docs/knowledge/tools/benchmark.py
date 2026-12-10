@@ -32,14 +32,14 @@ GRID_VOLATILITY = 0.20  # yearly volatility of the active strategy in the grid's
 class Params:
     # Market scenario (not a forecast).
     benchmark_gross_return: float = 0.07  # per year, before fund costs
-    ter: float = 0.002                    # fund cost per year (benchmark only)
+    ter: float = 0.0014                   # fund cost per year (benchmark only)
     # Costs per trade side (one buy or one sell).
     fee_fixed: float = 0.0                # CZK per order
-    fee_pct: float = 0.001                # share of order value
+    fee_pct: float = 0.0                  # share of order value
     half_spread_pct: float = 0.0005       # half of the bid-ask spread, share of order value
     trade_fx_pct: float = 0.0             # FX cost per trade side, if every trade converts
     # FX cost when money enters and leaves the account currency.
-    fx_pct: float = 0.0025
+    fx_pct: float = 0.0015
     # Czech personal income tax (provisional, see BENCHMARK.md).
     tax_rate: float = 0.15
     time_test_years: float = 3.0          # holding period after which a gain is exempt
@@ -285,10 +285,10 @@ def main() -> None:
                          "Monte Carlo break-even column (tax without loss carry-forward)")
     ap.add_argument("--simulations", type=int, default=1000)
     ap.add_argument("--grid", action="store_true",
-                    help="standard scenario grid: benchmark returns %s, 1 and 3 years, "
+                    help=("standard scenario grid: benchmark returns %s, 1 and 3 years, "
                          "deterministic and volatility %.0f%%" % (
                              ", ".join("%.0f%%" % (r * 100) for r in GRID_BENCHMARK_RETURNS),
-                             GRID_VOLATILITY * 100))
+                             GRID_VOLATILITY * 100)).replace("%", "%%"))
     ap.add_argument("--accounts", type=float, nargs="+", default=ACCOUNT_SIZES_CZK,
                     help="starting account sizes in CZK (default: the standard sizes)")
     ap.add_argument("--project", action="store_true",

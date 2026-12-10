@@ -1,7 +1,7 @@
 # Benchmark ETF definition: fund, broker and verified cost and tax parameters
 
 - Run: 20261210T1500_Benchmark-ETF-Definition
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Platforms and fees
 - Questions: Q-006 (also touches Q-030, Q-031 and the DIP Inbox line)   Decisions: D1
@@ -275,6 +275,17 @@ could be claimed? (Recorded here for the review; nothing personal goes into the 
 - 2026-12-10 | 20261210T1500_Benchmark-ETF-Definition | Backtesting and data | D1, D5 | P2 | Should `tools/benchmark.py` get a separate half-spread (and fee) parameter for the benchmark ETF and for the active strategy, so that verified low benchmark costs are not applied to strategy trades? (Structure change, needs the user.)
 - 2026-12-10 | 20261210T1500_Benchmark-ETF-Definition | CZ regulation and taxes | D1, D7 | P2 | DIP providers that offer cheap UCITS ETF purchases (VWCE or similar) for small monthly contributions: fees, minimums, FX cost; is a DIP with a global ETF the best passive option for this user?
 - 2026-12-10 | 20261210T1500_Benchmark-ETF-Definition | Markets and products | D1, D2 | P3 | Verify that VWCE (or the fallback EUNL) is available at Trading 212 and through its API, and the cheapest all-world alternative (Amundi Prime All Country World, IE0003XJA0J9) from its official KID.
+
+## Review note (2026-12-10, 20261210T2100_Daily-Review)
+
+- Artefacts complete. Verified (seed = folder name): #1, #7, #10 (benchmark parameters) and
+  random #3, #4: all confirmed live (VWCE factsheet, Deutsche Börse PDF, Trading 212 help
+  centre, iShares page; the +0.08 pp a year average recomputed).
+- Adopted into BENCHMARK.md and `benchmark.py` defaults: TER 0.14 %, fee 0 %, FX on deposit
+  and withdrawal 0.15 %. Not adopted: the 0.02 % half-spread, because the tool applies one
+  spread to both sides and the strategy-side spread is unverified (Q-015); the default stays
+  0.05 %, which overstates the benchmark's cost slightly in favour of the active side.
+- The two questions for the user (DIP lock-up, taxable income) were moved to DECISIONS.md.
 
 ## Sources
 

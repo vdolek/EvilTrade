@@ -1,7 +1,7 @@
 # Broker costs and API access for a Czech natural person
 
 - Run: 20261210T0900_Broker-Costs-API
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Platforms and fees
 - Questions: Q-002, Q-010 (only "API yes / no, terms allow automation")   Decisions: D4
@@ -209,6 +209,22 @@ re-opened that afternoon. Findings above were not changed. Flags for the 21:00 r
 - Rows 11 (PDF part) and 12 have no archived excerpt: the Degiro PDFs [13], [14] returned a
   "Location warning" page instead of the document during the backfill.
 - Row 17: the backfill read the Coinmate page as raw text and the figures match.
+
+## Review note (2026-12-10, 20261210T2100_Daily-Review)
+
+- Verified (seed = folder name): #7, #8, #10, #12 (D4) and random #5, #2. #2, #5, #7, #8,
+  #10 confirmed. #12 (Degiro client agreement) source not accessible tonight (site under
+  maintenance; the PDF also failed during the backfill), so it stays medium and rests only on
+  this run. It does not change D4: Degiro is ruled out for a small bot by cost as well.
+- **Correction to "Implications", D4:** the advice to "convert once to EUR and trade
+  EUR-listed instruments in EUR so that the FX fee is paid once" does not hold for a bot.
+  The Trading 212 Public API "Orders can be executed only in the primary account currency"
+  and does not support multi-currency accounts (confirmed live tonight; run
+  20261210T1800_Horizon-Viability-Small-Account, #2). A bot on a CZK account pays 0.15 % FX on
+  every buy and sell, i.e. 0.30 % per round trip (set A of the 18:00 run). The Trading 212
+  break-evens in Analysis 5 hold only for an account whose primary currency equals the
+  instrument currency (open question Q-039).
+- #13: the Fio 0.35 % Prague rate is promotional (standard 0.40 %); no effect on conclusions.
 
 ## Sources
 
