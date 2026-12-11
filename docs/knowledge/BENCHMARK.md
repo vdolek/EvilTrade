@@ -3,7 +3,7 @@
 Every strategy is compared with the same benchmark, at the same account sizes, with the same
 cost and tax model. Otherwise results of different runs cannot be compared.
 
-_Last updated: 2026-12-11 (separate benchmark costs and fixed yearly costs, approved by the user). Earlier 2026-12-10 21:00 (daily review: benchmark fund chosen, verified parameter values adopted, first "Return over time" rows). Earlier 2026-12-10 (added "Return over time": estimate table and `--project`, requested
+_Last updated: 2026-12-11 21:00 (daily review: verified spread values from run 20261211T1500 adopted as defaults, strategy 0.05 % → 0.02 %, benchmark 0.02 % → 0.01 %; two new "Return over time" rows from runs 20261211T0300 and T0600). Earlier 2026-12-11 (separate benchmark costs and fixed yearly costs, approved by the user). Earlier 2026-12-10 21:00 (daily review: benchmark fund chosen, verified parameter values adopted, first "Return over time" rows). Earlier 2026-12-10 (added "Return over time": estimate table and `--project`, requested
 by the user). Earlier 2026-12-10 (model: separate exemption for strategy and benchmark, scenario grid,
 bps per round trip, volatile check; requested by the user. Parameter values unchanged and
 still placeholders)._
@@ -139,6 +139,8 @@ pessimistic case first.
 | Intraday class (about 250 round trips) | -17.6 %, 0 %, 4.2 % (pessimistic from day traders' 7 bps a day loss before costs; optimistic from market intraday momentum before costs, in futures) | about 4 % | not reported | 250 | 1 | none of the four sizes | low | [1800](runs/20261210T1800_Horizon-Viability-Small-Account/README.md) | 2026-12-10 |
 | Swing class (about 50 round trips), no documented edge | 4 %, 7 %, 9.4 % (market exposure; optimistic adds the top post-publication anomaly edge of 20 bps a month) | 20 % (assumed) | not reported | 50 | 1 | not viable at any size without a 5+ point edge | low | [1800](runs/20261210T1800_Horizon-Viability-Small-Account/README.md) | 2026-12-10 |
 | Position class (12 or fewer round trips), no documented edge | 4 %, 7 %, 9.4 % (as above) | 20 % (assumed) | not reported | 12 | 1 | cost-feasible at all sizes at Trading 212, at IBKR from about 50 000 CZK; trails the benchmark without a 1 to 5 point edge | low | [1800](runs/20261210T1800_Horizon-Viability-Small-Account/README.md) | 2026-12-10 |
+| Trend-timing overlay on the benchmark ETF (10-month SMA or 12-month momentum, long/cash) | 5.0 %, 6.4 %, 7.5 % against the 7 % scenario (post-publication shortfall about 2 points; century shortfall about 0.6 points; optimistic +0.5 not seen in data) | about 11 % (two thirds of the market's) | about half of the index's (US backtests 18 % to 43 % against 50 % to 84 %) | 1 to 2 | 1 | all four sizes at Trading 212; at 100 000 CZK any exit after a gain hits the 100 000 CZK gross-proceeds cliff; forfeits the 3-year exemption | low (return), medium (drawdown benefit) | [20261211T0300](runs/20261211T0300_Low-Turnover-Rule-vs-BuyHold/README.md) | 2026-12-11 |
+| Long-only factor or ML stock-selection tilt | 6.0 %, 7.0 %, 8.8 % (market minus 1 point after listing; net anomaly edge about 0; optimistic adds the strongest post-publication anomaly) | about 20 % (assumed) | ML portfolios 31 % to 70 % (long-short, gross) | about 6 | 1 | trails the benchmark in the pessimistic and base case at every size | low | [20261211T0600](runs/20261211T0600_Strategy-Types-OOS-Evidence/README.md) | 2026-12-11 |
 
 Illustrative projection (run 1800, `data/projection_setB.txt`, Trading 212 without per-trade
 FX, 10 years, pessimistic / base / optimistic, low confidence): 2 000 CZK becomes 8 to 194 CZK
@@ -148,11 +150,20 @@ intraday, 1 803 / 2 367 / 2 897 CZK swing and 2 628 / 3 504 / 4 385 CZK position
 describe horizon classes without a documented edge; a specific strategy gets its own row
 once a run assesses it (Q-011, Q-014, Q-048).
 
+Illustrative projection for the two strategy rows of 2026-12-11 (review re-run with the new spread
+defaults, [`benchmark_rerun.txt`](runs/20261211T2100_Daily-Review/data/benchmark_rerun.txt),
+10 years, pessimistic / base / optimistic, low confidence): trend overlay 2 000 CZK becomes
+3 236 / 3 694 / 4 094 CZK and 100 000 CZK becomes 151 750 / 170 319 / 186 316 CZK; factor or ML
+tilt 2 000 CZK becomes 3 491 / 3 835 / 4 533 CZK; benchmark 3 867 and 193 358 CZK. Share of
+simulated paths above the benchmark: trend overlay 26 % / 41 % / 53 % (16 % / 28 % / 40 % at
+100 000 CZK), tilt 35 % / 42 % / 52 %. The tool treats the benchmark as riskless, so the trend
+overlay's one real benefit (about half the drawdown) does not show here.
+
 ## Parameters
 
 Values marked **verified** were checked from primary sources by a reviewed run; the others
 are still placeholders, and no conclusion may rely on them. The defaults of
-`tools/benchmark.py` match this table (updated by the review of 2026-12-10).
+`tools/benchmark.py` match this table (updated by the review of 2026-12-11: spread defaults).
 
 | Parameter | Script option | Value | Status | Source, date checked |
 |-----------|---------------|-------|--------|----------------------|
@@ -160,8 +171,8 @@ are still placeholders, and no conclusion may rely on them. The defaults of
 | Fund cost per year (TER) | `--ter` | 0.14 % | verified (VWCE OCF; tracking difference about 0, so conservative) | [VWCE factsheet 31 Oct 2026](https://fund-docs.vanguard.com/FTSE_All-World_UCITS_ETF_USD_Accumulating_9679_EU_INT_UK_EN.pdf), 2026-12-10, run 1500 |
 | Fixed fee per order | `--fee-fixed` | 0 CZK | verified for Trading 212 (IBKR Tiered: EUR 1.25 minimum, i.e. about 30.6 CZK) | [Trading 212 fees](https://helpcentre.trading212.com/hc/en-us/articles/11471996799517-What-are-the-fees-in-the-Invest-and-ISAs), 2026-12-10, runs 0900, 1500 |
 | Percentage fee per order | `--fee-pct` | 0 % | verified for Trading 212 (IBKR Tiered 0.05 % plus exchange fees) | as above |
-| Half bid-ask spread, strategy | `--half-spread-pct` | 0.05 % | placeholder (Q-015) | |
-| Half bid-ask spread, benchmark | `--bench-half-spread-pct` | 0.02 % | verified as a lower bound: Xetra average for the 20 most liquid ETFs 3.9 bps per round trip for EUR 100k orders; the Trading 212 fill is unmeasured | [Deutsche Börse ETF Facts and Figures 2025](https://www.cashmarket.deutsche-boerse.com/resource/blob/4932298/70ee82844334678ac28f7e292854e05a/data/ETF-Facts-and-Figures-2025_en.pdf), 2026-12-10, run 1500 |
+| Half bid-ask spread, strategy | `--half-spread-pct` | 0.02 % (base); 0.05 % pessimistic, 0.01 % optimistic | verified for VWCE / EUNL-class ETFs during Xetra hours: Xetra Liquidity Measure for VWCE 2.14 to 3.58 bps per round trip (EUR 100 000) in Jan to Oct 2026; Trading 212's internaliser fills "no worse than" the reference best bid/ask and adds no spread. Use 0.05 % for smaller ETFs, single shares, the first minutes of trading or unmeasured fills. Replace with measured fills from the live test (Q-015) | [Deutsche Börse ETF & ETP monthly report Oct 2026](https://www.cashmarket.deutsche-boerse.com/cash-en/Data-Tech/statistics/etf-etp-statistics), [Trading 212 Order Execution Policy 08.10.2026](https://www.trading212.com/legal-documentation/cy/common/Order-Execution-Policy_EN.pdf) cl. 10.3, 17.3; 2026-12-11, run 1500 |
+| Half bid-ask spread, benchmark | `--bench-half-spread-pct` | 0.01 % | verified: VWCE Xetra Liquidity Measure 2.18 bps per round trip in October 2026 (range 2.14 to 3.58 in 2026), i.e. about 0.011 % to 0.018 % per side; one purchase, so the value hardly matters | as above, run 1500 (earlier 0.02 % from the 2025 average of the 20 most liquid ETFs, run 20261210T1500) |
 | Fee and FX per benchmark order | `--bench-fee-fixed`, `--bench-fee-pct`, `--bench-trade-fx-pct` | 0, 0 %, 0 % | verified (Trading 212, VWCE bought in EUR) | runs 0900, 1500 |
 | Fixed yearly costs, strategy | `--fixed-cost-yearly` | 0 CZK | default 0; set per design (see the model above) | run 1800 |
 | FX cost per trade side | `--trade-fx-pct` | 0 % | verified when the instrument's currency equals the account's primary currency. **A Trading 212 API bot on a CZK account trading EUR or USD instruments pays 0.15 % per side: use 0.0015** | [Trading 212 API](https://docs.trading212.com/api), 2026-12-10, run 1800 |

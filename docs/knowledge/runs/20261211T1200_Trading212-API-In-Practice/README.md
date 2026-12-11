@@ -1,7 +1,7 @@
 # Trading 212 Public API in practice for a Czech resident
 
 - Run: 20261211T1200_Trading212-API-In-Practice
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Platforms and fees
 - Questions: Q-038, Q-010   Decisions: D4, D1
@@ -279,3 +279,7 @@ Leads not accessed:
 - Directive 2014/65/EU (MiFID II), Art. 4(1)(39), on EUR-Lex: challenge page (HTTP 202, empty body), three attempts.
 - Trading 212 website pages "Terms & Fees" and "Transaction minimums" (www.trading212.com/terms...): HTTP 403.
 - GitHub repository trading212-labs/agent-skills: README read through the jsDelivr CDN; ownership not verifiable (GitHub API access refused in this session). Used only as a counter-argument, not as evidence.
+
+## Review note 2026-12-11
+
+Daily review [20261211T2100](../20261211T2100_Daily-Review/README.md): Verified #1, #3, #6, #7, #15 and, at random, #9 and #11: all confirmed. Trading 212 published a new version of the Invest Terms on 11.12.2026 (after this run read the 07.08.2026 version); the review re-read it: cl. 5.1 still prohibits use of the Share Dealing Services "for Algorithmic Trading purposes" and keeps the right to close the account, and the definition is unchanged. The user's answers to both questions (2026-12-11) are recorded in DECISIONS.md (U-4, U-5); D4 changed as this run proposed.

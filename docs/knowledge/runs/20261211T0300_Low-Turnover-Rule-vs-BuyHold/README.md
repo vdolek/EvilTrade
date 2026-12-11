@@ -1,7 +1,7 @@
 # Does a low-turnover rule beat buy and hold of a global equity ETF? (devil's advocate)
 
 - Run: 20261211T0300_Low-Turnover-Rule-vs-BuyHold
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Strategies
 - Questions: Q-046, Q-011, Q-014, Q-031   Decisions: D1, D3, D5
@@ -257,3 +257,7 @@ a sensible "bot"; if no, plain buy and hold remains the default.
 18. Trading 212, "What are the fees in the Invest, ISAs, and SIPP?", https://helpcentre.trading212.com/hc/en-us/articles/11471996799517-What-are-the-fees-in-the-Invest-and-ISAs, accessed 2026-12-11, official page.
 
 Leads not accessed: Rink, K. et al. (2023), Financial Markets and Portfolio Management, https://link.springer.com/article/10.1007/s11408-023-00433-2 (JavaScript challenge); Moreira, A., Muir, T., "Volatility-Managed Portfolios", Journal of Finance 72(4) 2017; Sullivan, Timmermann, White, Journal of Finance 54(5) 1999; Zakamulin, SSRN 2677212 (403); core.ac.uk copy of [4] (403); SG Trend Index history (multi-asset futures, not accessible to the user).
+
+## Review note 2026-12-11
+
+Daily review [20261211T2100](../20261211T2100_Daily-Review/README.md): Verified #2, #13, #16 (backtest re-run on the same Ken French file: identical output) and, at random, #12 and #19: four confirmed, #19 partly. The fee facts of #19 are confirmed, but its break-even figures (6.84 %, 6.91 %, 7.77 %) come from `tools/benchmark.py` before the benchmark/strategy cost split of 2026-12-11; with the tool as of this review's start they are 6.91 % (1 year), 6.94 % (3 years) and 7.80 % (2 round trips, 50 000 CZK, 3 years), and with the verified spreads adopted tonight 6.87 % at 1 round trip (`../20261211T2100_Daily-Review/data/benchmark_rerun.txt`). No conclusion changes. The question for the user is carried into DECISIONS.md as U-6.

@@ -1,7 +1,7 @@
 # What can a small live test prove? Validation protocol for EvilTrade
 
 - Run: 20261211T0900_Validation-Protocol-Small-Live-Test
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Backtesting and data
 - Questions: Q-007, Q-016   Decisions: D6, D1
@@ -292,3 +292,7 @@ Leads not accessed:
 - EUR-Lex original of Regulation 2017/589 (HTTP 202, empty) and eScholarship copy of [3] (HTTP 202, empty).
 - Wiecki et al. 2016 (Quantopian, 888 algorithms): used in run 20261210T0300; only forum and file-sharing copies found.
 - arXiv 1905.08042 "Testing Sharpe ratio: luck or skill?" (not opened, time).
+
+## Review note 2026-12-11
+
+Daily review [20261211T2100](../20261211T2100_Daily-Review/README.md): Verified #2, #4 (power_analysis.py re-run: identical), #12 and, at random, #5 (tracking_error.py re-run: identical) and #13: all confirmed. Contradiction with run 20261211T1200 (reviewed the same day): the Trading 212 API and Invest Terms prohibit algorithmic trading, so the live micro stage of the ladder must be human-confirmed at Trading 212 or run at a broker that permits automation; the demo API for the paper stage is unaffected. The question for the user is carried into DECISIONS.md as U-7.

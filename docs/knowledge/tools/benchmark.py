@@ -36,13 +36,16 @@ class Params:
     # Costs per trade side (one buy or one sell).
     fee_fixed: float = 0.0                # CZK per order
     fee_pct: float = 0.0                  # share of order value
-    half_spread_pct: float = 0.0005       # half of the bid-ask spread, share of order value
+    half_spread_pct: float = 0.0002       # half of the bid-ask spread, share of order value
+                                          # (review 2026-12-11, run 20261211T1500: base 0.02 %,
+                                          # pessimistic 0.05 % for smaller ETFs or open/close)
     trade_fx_pct: float = 0.0             # FX cost per trade side, if every trade converts
     # Costs per trade side of the benchmark ETF (separate from the strategy's, user decision
-    # 2026-12-11). Verified: VWCE at Trading 212 in EUR, Xetra spread about 0.02 % per side.
+    # 2026-12-11). Verified: VWCE at Trading 212 in EUR; Xetra Liquidity Measure for VWCE
+    # 2.14 to 3.58 bps per round trip in 2026, i.e. about 0.01 % per side (run 20261211T1500).
     bench_fee_fixed: float = 0.0          # CZK per order
     bench_fee_pct: float = 0.0            # share of order value
-    bench_half_spread_pct: float = 0.0002 # half of the bid-ask spread
+    bench_half_spread_pct: float = 0.0001 # half of the bid-ask spread
     bench_trade_fx_pct: float = 0.0       # FX cost per trade side
     # Fixed yearly costs of running the active strategy (server, market data, subscriptions),
     # in CZK, charged at the end of each year. 0 = none; see BENCHMARK.md for typical values.

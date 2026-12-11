@@ -1,7 +1,7 @@
 # Strategy types: what out-of-sample, net-of-cost evidence says about rule-based, statistical, ML and LLM approaches
 
 - Run: 20261211T0600_Strategy-Types-OOS-Evidence
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Strategies
 - Questions: Q-005, Q-026, Q-027   Decisions: D5, D1
@@ -254,3 +254,7 @@ blocked); Avramov-Cheng-Metzker full text (SSRN and core.ac.uk 403); Jensen-Kell
 full text (SSRN); Azevedo, Hoegner, Velikov on deep-learning anomaly strategies net of costs;
 the Springer Journal of Asset Management long-only European ML study
 (https://link.springer.com/10.1057/s41260-023-00318-z); Chen-Velikov JFQA 2023 published version.
+
+## Review note 2026-12-11
+
+Daily review [20261211T2100](../20261211T2100_Daily-Review/README.md): Verified #5, #12 and, at random, #9 and #10: all confirmed. The grids and projection were computed before the benchmark/strategy cost split and the verified spreads of 2026-12-11; the review re-ran the projection with the new defaults (`../20261211T2100_Daily-Review/data/benchmark_rerun.txt`): 2 000 CZK after 10 years 3 491 / 3 835 / 4 533 CZK against 3 867 CZK for the benchmark (run: 3 708 base against 3 864); the base case moves closer to the benchmark because the verified spread is lower, but still trails it. No conclusion changes.

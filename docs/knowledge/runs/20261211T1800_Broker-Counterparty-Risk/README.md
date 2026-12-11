@@ -1,7 +1,7 @@
 # Broker counterparty risk: Trading 212, XTB and Interactive Brokers for a Czech client
 
 - Run: 20261211T1800_Broker-Counterparty-Risk
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Risk management
 - Questions: Q-022   Decisions: D4, D1
@@ -277,3 +277,7 @@ Leads not accessed:
 - Trading 212 Disclosure Notice (share lending and QMMF risks); trading212.com/en/about-us (403).
 - Size of the Cyprus ICF (no primary source found).
 - CNB EUR/CZK fixing (error 503).
+
+## Review note 2026-12-11
+
+Daily review [20261211T2100](../20261211T2100_Daily-Review/README.md): Verified #2, #8, #11 and, at random, #9 and #16: all confirmed (Invest Terms 11.12.2026 cl. 16.7, 16.8; ICF document; XTB SK declaration cl. 4.7, 4.8; KDPW page; Directive 97/9/EC Art. 4(4), 9(2)). No changes.

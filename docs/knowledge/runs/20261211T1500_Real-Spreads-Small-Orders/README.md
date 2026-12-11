@@ -1,7 +1,7 @@
 # Real spreads and execution cost of small ETF orders at Trading 212, XTB and IBKR
 
 - Run: 20261211T1500_Real-Spreads-Small-Orders
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Markets and products
 - Questions: Q-015, Q-030   Decisions: D4, D2, D1
@@ -292,3 +292,7 @@ the ESMA rulebook copy [7] was used); BaFin 2022 PFOF study (old URL 404); CNMV 
 quality (not found in full text); Trading 212 help-centre pages on market hours and reference
 exchanges (not opened, help centre returned 403 in earlier runs); full text of [12] and [14];
 CNB daily FX fixing (no response today).
+
+## Review note 2026-12-11
+
+Daily review [20261211T2100](../20261211T2100_Daily-Review/README.md): Verified #1, #2, #11 (October 2026 xlsx re-downloaded: VWCE 2.178 bps, EUNL 2.065 bps) and, at random, #8 and #17: all confirmed. #18 reproduced exactly with `tools/benchmark.py` (7.31 %, 10.91 %). The recommended parameters (#19) were adopted in BENCHMARK.md and as tool defaults: strategy half-spread 0.02 % (pessimistic 0.05 %), benchmark 0.01 %.
