@@ -3,7 +3,7 @@
 Every strategy is compared with the same benchmark, at the same account sizes, with the same
 cost and tax model. Otherwise results of different runs cannot be compared.
 
-_Last updated: 2026-12-10 21:00 (daily review: benchmark fund chosen, verified parameter values adopted, first "Return over time" rows). Earlier 2026-12-10 (added "Return over time": estimate table and `--project`, requested
+_Last updated: 2026-12-11 (separate benchmark costs and fixed yearly costs, approved by the user). Earlier 2026-12-10 21:00 (daily review: benchmark fund chosen, verified parameter values adopted, first "Return over time" rows). Earlier 2026-12-10 (added "Return over time": estimate table and `--project`, requested
 by the user). Earlier 2026-12-10 (model: separate exemption for strategy and benchmark, scenario grid,
 bps per round trip, volatile check; requested by the user. Parameter values unchanged and
 still placeholders)._
@@ -84,6 +84,16 @@ The model, in words:
   cannot be carried forward, a taxed strategy needs more than in the deterministic case; the
   difference is the cost of volatility under tax. Differences below about 0.2 percentage
   points are simulation noise.
+- **Separate benchmark costs** (user decision 2026-12-11): the benchmark's orders use
+  `--bench-fee-fixed`, `--bench-fee-pct`, `--bench-half-spread-pct` and `--bench-trade-fx-pct`;
+  the strategy's orders use `--fee-fixed`, `--fee-pct`, `--half-spread-pct` and
+  `--trade-fx-pct`. Verified low ETF costs therefore no longer make strategy trades look cheap.
+- **Fixed yearly costs** (user decision 2026-12-11): `--fixed-cost-yearly` (CZK a year: server,
+  market data, subscriptions) is charged to the active strategy at the end of each year and
+  is part of the cost drag. Typical values found so far (run 20261210T1800): small cloud
+  server about 1 950 CZK a year incl. VAT, real-time Xetra L1 data at IBKR about 4 770 CZK a
+  year. A position-level bot with end-of-day data on a scheduled job may need neither.
+  Runs report results with 0 and with the fixed costs their design actually needs.
 - **Tax exemption per side**: `--small-sales-exemption` applies to the benchmark (a security),
   `--active-small-sales-exemption` to the strategy (0 for derivatives and CFDs). Before
   2026-12-10 one parameter applied to both.
@@ -147,7 +157,10 @@ are still placeholders, and no conclusion may rely on them. The defaults of
 | Fund cost per year (TER) | `--ter` | 0.14 % | verified (VWCE OCF; tracking difference about 0, so conservative) | [VWCE factsheet 31 Oct 2026](https://fund-docs.vanguard.com/FTSE_All-World_UCITS_ETF_USD_Accumulating_9679_EU_INT_UK_EN.pdf), 2026-12-10, run 1500 |
 | Fixed fee per order | `--fee-fixed` | 0 CZK | verified for Trading 212 (IBKR Tiered: EUR 1.25 minimum, i.e. about 30.6 CZK) | [Trading 212 fees](https://helpcentre.trading212.com/hc/en-us/articles/11471996799517-What-are-the-fees-in-the-Invest-and-ISAs), 2026-12-10, runs 0900, 1500 |
 | Percentage fee per order | `--fee-pct` | 0 % | verified for Trading 212 (IBKR Tiered 0.05 % plus exchange fees) | as above |
-| Half bid-ask spread | `--half-spread-pct` | 0.05 % | placeholder for the active side (Q-015). Benchmark side verified lower: Xetra average for the 20 most liquid ETFs 3.9 bps per round trip (about 0.02 % per side) for EUR 100k orders | [Deutsche Börse ETF Facts and Figures 2025](https://www.cashmarket.deutsche-boerse.com/resource/blob/4932298/70ee82844334678ac28f7e292854e05a/data/ETF-Facts-and-Figures-2025_en.pdf), 2026-12-10, run 1500. One parameter serves both sides (question U-3 in DECISIONS.md) |
+| Half bid-ask spread, strategy | `--half-spread-pct` | 0.05 % | placeholder (Q-015) | |
+| Half bid-ask spread, benchmark | `--bench-half-spread-pct` | 0.02 % | verified as a lower bound: Xetra average for the 20 most liquid ETFs 3.9 bps per round trip for EUR 100k orders; the Trading 212 fill is unmeasured | [Deutsche Börse ETF Facts and Figures 2025](https://www.cashmarket.deutsche-boerse.com/resource/blob/4932298/70ee82844334678ac28f7e292854e05a/data/ETF-Facts-and-Figures-2025_en.pdf), 2026-12-10, run 1500 |
+| Fee and FX per benchmark order | `--bench-fee-fixed`, `--bench-fee-pct`, `--bench-trade-fx-pct` | 0, 0 %, 0 % | verified (Trading 212, VWCE bought in EUR) | runs 0900, 1500 |
+| Fixed yearly costs, strategy | `--fixed-cost-yearly` | 0 CZK | default 0; set per design (see the model above) | run 1800 |
 | FX cost per trade side | `--trade-fx-pct` | 0 % | verified when the instrument's currency equals the account's primary currency. **A Trading 212 API bot on a CZK account trading EUR or USD instruments pays 0.15 % per side: use 0.0015** | [Trading 212 API](https://docs.trading212.com/api), 2026-12-10, run 1800 |
 | FX cost on deposit and withdrawal | `--fx-pct` | 0.15 % | verified (Trading 212: spot + 0.15 %) | [Trading 212 FX fee](https://helpcentre.trading212.com/hc/en-us/articles/360018909758-What-is-the-FX-Fee-Invest-ISA), 2026-12-10, runs 0900, 1500 |
 | Income tax rate on gains | `--tax-rate` | 15 % | verified (23 % only on the part of the tax base above 36 times the average wage) | [Act 586/1992 s. 16(1)](https://www.zakonyprolidi.cz/cs/1992-586), version 157, tax years 2026 and 2027, run 0600 |

@@ -38,6 +38,15 @@ class Params:
     fee_pct: float = 0.0                  # share of order value
     half_spread_pct: float = 0.0005       # half of the bid-ask spread, share of order value
     trade_fx_pct: float = 0.0             # FX cost per trade side, if every trade converts
+    # Costs per trade side of the benchmark ETF (separate from the strategy's, user decision
+    # 2026-12-11). Verified: VWCE at Trading 212 in EUR, Xetra spread about 0.02 % per side.
+    bench_fee_fixed: float = 0.0          # CZK per order
+    bench_fee_pct: float = 0.0            # share of order value
+    bench_half_spread_pct: float = 0.0002 # half of the bid-ask spread
+    bench_trade_fx_pct: float = 0.0       # FX cost per trade side
+    # Fixed yearly costs of running the active strategy (server, market data, subscriptions),
+    # in CZK, charged at the end of each year. 0 = none; see BENCHMARK.md for typical values.
+    fixed_cost_yearly: float = 0.0
     # FX cost when money enters and leaves the account currency.
     fx_pct: float = 0.0015
     # Czech personal income tax (provisional, see BENCHMARK.md).
@@ -54,13 +63,19 @@ def _side_cost(value: float, p: Params) -> float:
     return p.fee_fixed + value * (p.fee_pct + p.half_spread_pct + p.trade_fx_pct)
 
 
+def _bench_side_cost(value: float, p: Params) -> float:
+    """Cost of one benchmark order of the given value."""
+    return p.bench_fee_fixed + value * (p.bench_fee_pct + p.bench_half_spread_pct
+                                        + p.bench_trade_fx_pct)
+
+
 def buy_and_hold(initial: float, years: int, p: Params) -> dict:
     """Buy once, hold, sell everything at the end, convert back."""
     invested = initial * (1 - p.fx_pct)
-    value = invested - _side_cost(invested, p)
+    value = invested - _bench_side_cost(invested, p)
     for _ in range(years):
         value *= (1 + p.benchmark_gross_return) * (1 - p.ter)
-    proceeds = value - _side_cost(value, p)
+    proceeds = value - _bench_side_cost(value, p)
     gain = proceeds - initial
     exempt = years >= p.time_test_years or proceeds <= p.small_sales_exemption
     tax = 0.0 if exempt else p.tax_rate * max(gain, 0.0)
@@ -85,6 +100,7 @@ def active(initial: float, years: int, gross_return, round_trips: int, p: Params
         start = value
         position = start * position_fraction
         costs = round_trips * 2 * _side_cost(position, p)
+        costs += p.fixed_cost_yearly
         value = start * (1 + r) - costs
         gross_sales = round_trips * position
         exempt = gross_sales <= p.active_small_sales_exemption
@@ -207,7 +223,8 @@ def table(years: int, round_trips_list: list, p: Params, position_fraction: floa
         bh = buy_and_hold(size, years, p)
         for n in round_trips_list:
             be = break_even_gross_return(size, years, n, p, position_fraction)
-            cost_drag = n * 2 * _side_cost(size * position_fraction, p) / size
+            cost_drag = (n * 2 * _side_cost(size * position_fraction, p)
+                         + p.fixed_cost_yearly) / size
             be_vol = (break_even_volatile(size, years, n, p, volatility, simulations,
                                           position_fraction=position_fraction)
                       if volatility > 0 else None)
@@ -232,7 +249,7 @@ def table(years: int, round_trips_list: list, p: Params, position_fraction: floa
 
 def selftest() -> None:
     free = Params(ter=0, fee_fixed=0, fee_pct=0, half_spread_pct=0, trade_fx_pct=0, fx_pct=0,
-                  tax_rate=0)
+                  tax_rate=0, bench_half_spread_pct=0)
     bh = buy_and_hold(1000, 2, free)
     assert abs(bh["final"] - 1000 * 1.07 ** 2) < 1e-6, bh
     # Without costs and tax the break-even return equals the benchmark return.
@@ -267,6 +284,13 @@ def selftest() -> None:
     vol = projection([5_000], [3], [0.05], [12], p, volatility=0.2, simulations=200)[0]
     assert (vol["active_final_p10_czk"] <= vol["active_final_p50_czk"]
             <= vol["active_final_p90_czk"]), vol
+    # Strategy costs do not change the benchmark; fixed yearly costs hurt small accounts more.
+    assert (buy_and_hold(5_000, 1, Params(half_spread_pct=0.01))["final"]
+            == buy_and_hold(5_000, 1, p)["final"])
+    fc = Params(fixed_cost_yearly=1_000)
+    assert (break_even_gross_return(2_000, 1, 12, fc) - break_even_gross_return(2_000, 1, 12, p)
+            > break_even_gross_return(100_000, 1, 12, fc)
+            - break_even_gross_return(100_000, 1, 12, p))
     print("selftest ok")
 
 

@@ -4,7 +4,7 @@ What the research has to decide, what the user has already decided, and what is 
 for the user. The 21:00 review run keeps this file up to date. The 00:00 planning run uses it
 to choose topics.
 
-_Last updated: 2026-12-10 (daily review 20261210T2100: first leading options for D1 to D4 and D7)._
+_Last updated: 2026-12-11 (user answers to U-1 to U-3). Earlier 2026-12-10 (daily review 20261210T2100: first leading options for D1 to D4 and D7)._
 
 ## User constraints
 
@@ -22,6 +22,7 @@ actually said, with the date.
 | 2026-12-09 | The research must give the most realistic answer. It may conclude that active trading does not pay for this user, and may recommend a different strategy, including automated passive or low-frequency investing. |
 | 2026-12-09 | Open goals: pick a platform where fees do not eat the account; decide between a purely analytical algorithm, AI, or a combination. |
 | 2026-12-09 | The repository stays public for now. Nothing secret or personal goes into it. |
+| 2026-12-11 | The user already has a DIP (long-term investment product). Money in this project must stay liquid (no lock-up until 60). A DIP variant of the benchmark is not needed. |
 | 2026-12-10 | Among the other goals, the research must give the knowledge to estimate approximately the return over time for different strategies and different starting account sizes (see `BENCHMARK.md`, "Return over time"). |
 
 ## Key decisions
@@ -46,9 +47,9 @@ the daily summary. Answers are recorded with their date.
 
 | ID | Asked | Question | Answer |
 |----|-------|----------|--------|
-| U-1 | 2026-12-10 | May money in the project be locked up until age 60 (DIP, long-term investment product, 15 % tax deduction on contributions), or must it stay liquid? This decides whether a DIP variant of the benchmark is relevant (run 1500). | |
-| U-2 | 2026-12-10 | Do you have taxable income in the Czech Republic against which a DIP deduction could be claimed? (Yes / no is enough; nothing personal goes into the repository.) | |
-| U-3 | 2026-12-10 | May `tools/benchmark.py` get two structure changes: (a) separate spread and fee parameters for the benchmark and for the active strategy, (b) a fixed yearly cost parameter (server, market data)? Runs 1500 and 1800 found that without them the tool either overstates the benchmark's cost or ignores costs that exceed a 2 000 CZK account. | |
+| U-1 | 2026-12-10 | May money in the project be locked up until age 60 (DIP, long-term investment product, 15 % tax deduction on contributions), or must it stay liquid? This decides whether a DIP variant of the benchmark is relevant (run 1500). | 2026-12-11: No. The user already has a DIP; project money stays liquid. |
+| U-2 | 2026-12-10 | Do you have taxable income in the Czech Republic against which a DIP deduction could be claimed? (Yes / no is enough; nothing personal goes into the repository.) | 2026-12-11: Not relevant (the user already has a DIP). |
+| U-3 | 2026-12-10 | May `tools/benchmark.py` get two structure changes: (a) separate spread and fee parameters for the benchmark and for the active strategy, (b) a fixed yearly cost parameter (server, market data)? Runs 1500 and 1800 found that without them the tool either overstates the benchmark's cost or ignores costs that exceed a 2 000 CZK account. | 2026-12-11: Yes. Implemented the same day (`--bench-*` options, `--fixed-cost-yearly`). |
 
 ## End-of-research criteria
 
