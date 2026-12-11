@@ -1,0 +1,27 @@
+Xetra Liquidity Measure (XLM) and Xetra order book turnover, Deutsche Boerse ETF & ETP monthly statistics 2026.
+XLM = 'average implicit transaction costs (bid-ask spread and market impact) in basis points for a given order size (EUR 100,000 roundtrip)'.
+Source files: https://www.cashmarket.deutsche-boerse.com/cash-en/Data-Tech/statistics/etf-etp-statistics (YYYYMMDD-ETF-ETP-Statistic.xlsx), accessed 2026-12-11.
+Own derived column: implied half-spread per side for a small order = XLM / 2 (upper bound: small orders have no market impact).
+month    ticker XLM bps rt  half % turnover EUR m
+202601   EUNL         2.68  0.0134          896.4
+202601   VWCE         3.21  0.0160          829.3
+202602   EUNL         2.73  0.0137          802.7
+202602   VWCE         3.29  0.0164          717.2
+202603   EUNL         3.19  0.0159         1049.2
+202603   VWCE         3.58  0.0179          995.2
+202604   EUNL         2.68  0.0134          739.1
+202604   VWCE         3.14  0.0157          676.0
+202605   VWCE         2.61  0.0131         1065.0
+202605   EUNL         2.48  0.0124          871.7
+202606   VWCE         2.68  0.0134          899.9
+202606   EUNL         2.48  0.0124          833.4
+202607   VWCE         2.39  0.0120          960.5
+202607   EUNL         2.03  0.0102          816.4
+202608   VWCE         2.14  0.0107          885.6
+202608   EUNL         1.68  0.0084          683.5
+202609   VWCE         2.18  0.0109          941.2
+202609   EUNL         1.93  0.0097          819.4
+202610   VWCE         2.18  0.0109         1121.7
+202610   EUNL         2.06  0.0103          935.1
+VWCE 2026 Jan-Oct: min 2.14, max 3.58, mean 2.74 bps round trip
+VWCE iXLM Oct 2026 by half hour 09:00-17:30 (bps rt): [2.37, 2.07, 2.09, 2.01, 2.08, 2.06, 2.09, 2.02, 2.11, 2.09, 2.11, 2.38, 2.27, 2.38, 2.21, 2.14, 2.21]
