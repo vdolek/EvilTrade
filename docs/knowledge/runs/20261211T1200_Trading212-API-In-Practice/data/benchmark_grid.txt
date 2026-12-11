@@ -1,0 +1,179 @@
+### A: EUR primary account, no per-trade FX (defaults)
+
+Parameters: {'benchmark_gross_return': 0.0, 'ter': 0.0014, 'fee_fixed': 0.0, 'fee_pct': 0.0, 'half_spread_pct': 0.0005, 'trade_fx_pct': 0.0, 'bench_fee_fixed': 0.0, 'bench_fee_pct': 0.0, 'bench_half_spread_pct': 0.0002, 'bench_trade_fx_pct': 0.0, 'fixed_cost_yearly': 0.0, 'fx_pct': 0.0015, 'tax_rate': 0.15, 'time_test_years': 3.0, 'small_sales_exemption': 100000.0, 'active_small_sales_exemption': 100000.0} | years: 1
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 20%
+     2000         2      1990.42     -0.48%      0.20%             0.02%             1.0               0.28%
+     2000        12      1990.42     -0.48%      1.20%             1.02%             8.5               1.28%
+     5000         2      4976.04     -0.48%      0.20%             0.02%             1.0               0.28%
+     5000        12      4976.04     -0.48%      1.20%             1.02%             8.5               1.28%
+    50000         2     49760.41     -0.48%      0.20%             0.02%             1.0               0.28%
+    50000        12     49760.41     -0.48%      1.20%             1.02%             8.5               2.58%
+   100000         2     99520.82     -0.48%      0.20%             0.02%             1.0               1.58%
+   100000        12     99520.82     -0.48%      1.20%             1.02%             8.5               2.58%
+
+Parameters: {'benchmark_gross_return': 0.0, 'ter': 0.0014, 'fee_fixed': 0.0, 'fee_pct': 0.0, 'half_spread_pct': 0.0005, 'trade_fx_pct': 0.0, 'bench_fee_fixed': 0.0, 'bench_fee_pct': 0.0, 'bench_half_spread_pct': 0.0002, 'bench_trade_fx_pct': 0.0, 'fixed_cost_yearly': 0.0, 'fx_pct': 0.0015, 'tax_rate': 0.15, 'time_test_years': 3.0, 'small_sales_exemption': 100000.0, 'active_small_sales_exemption': 100000.0} | years: 3
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 20%
+     2000         2      1984.85     -0.25%      0.20%             0.05%             2.3              -0.21%
+     2000        12      1984.85     -0.25%      1.20%             1.05%             8.7               0.79%
+     5000         2      4962.12     -0.25%      0.20%             0.05%             2.3              -0.21%
+     5000        12      4962.12     -0.25%      1.20%             1.05%             8.7               0.80%
+    50000         2     49621.18     -0.25%      0.20%             0.05%             2.3               0.28%
+    50000        12     49621.18     -0.25%      1.20%             1.05%             8.7               2.08%
+   100000         2     99242.36     -0.25%      0.20%             0.05%             2.3               1.07%
+   100000        12     99242.36     -0.25%      1.20%             1.05%             8.7               2.08%
+
+Parameters: {'benchmark_gross_return': 0.04, 'ter': 0.0014, 'fee_fixed': 0.0, 'fee_pct': 0.0, 'half_spread_pct': 0.0005, 'trade_fx_pct': 0.0, 'bench_fee_fixed': 0.0, 'bench_fee_pct': 0.0, 'bench_half_spread_pct': 0.0002, 'bench_trade_fx_pct': 0.0, 'fixed_cost_yearly': 0.0, 'fx_pct': 0.0015, 'tax_rate': 0.15, 'time_test_years': 3.0, 'small_sales_exemption': 100000.0, 'active_small_sales_exemption': 100000.0} | years: 1
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 20%
+     2000         2      2070.03      3.50%      0.20%             4.01%           200.6               4.28%
+     2000        12      2070.03      3.50%      1.20%             5.01%            41.8               5.28%
+     5000         2      5175.08      3.50%      0.20%             4.01%           200.6               4.28%
+     5000        12      5175.08      3.50%      1.20%             5.01%            41.8               5.28%
+    50000         2     51750.83      3.50%      0.20%             4.01%           200.6               4.28%
+    50000        12     51750.83      3.50%      1.20%             5.69%            47.4               6.94%
+   100000         2    102953.91      2.95%      0.20%             4.04%           202.0               5.34%
+   100000        12    102953.91      2.95%      1.20%             5.04%            42.0               6.34%
+
+Parameters: {'benchmark_gross_return': 0.04, 'ter': 0.0014, 'fee_fixed': 0.0, 'fee_pct': 0.0, 'half_spread_pct': 0.0005, 'trade_fx_pct': 0.0, 'bench_fee_fixed': 0.0, 'bench_fee_pct': 0.0, 'bench_half_spread_pct': 0.0002, 'bench_trade_fx_pct': 0.0, 'fixed_cost_yearly': 0.0, 'fx_pct': 0.0015, 'tax_rate': 0.15, 'time_test_years': 3.0, 'small_sales_exemption': 100000.0, 'active_small_sales_exemption': 100000.0} | years: 3
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 20%
+     2000         2      2232.68      3.74%      0.20%             4.04%           202.0               3.79%
+     2000        12      2232.68      3.74%      1.20%             5.04%            42.0               4.79%
+     5000         2      5581.71      3.74%      0.20%             4.04%           202.0               3.79%
+     5000        12      5581.71      3.74%      1.20%             5.04%            42.0               4.82%
+    50000         2     55817.08      3.74%      0.20%             4.47%           223.4               4.50%
+    50000        12     55817.08      3.74%      1.20%             5.72%            47.7               6.45%
+   100000         2    111634.16      3.74%      0.20%             4.72%           235.9               5.45%
+   100000        12    111634.16      3.74%      1.20%             5.72%            47.7               6.45%
+
+Parameters: {'benchmark_gross_return': 0.07, 'ter': 0.0014, 'fee_fixed': 0.0, 'fee_pct': 0.0, 'half_spread_pct': 0.0005, 'trade_fx_pct': 0.0, 'bench_fee_fixed': 0.0, 'bench_fee_pct': 0.0, 'bench_half_spread_pct': 0.0002, 'bench_trade_fx_pct': 0.0, 'fixed_cost_yearly': 0.0, 'fx_pct': 0.0015, 'tax_rate': 0.15, 'time_test_years': 3.0, 'small_sales_exemption': 100000.0, 'active_small_sales_exemption': 100000.0} | years: 1
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 20%
+     2000         2      2129.75      6.49%      0.20%             7.01%           350.4               7.27%
+     2000        12      2129.75      6.49%      1.20%             8.01%            66.7               8.27%
+     5000         2      5324.36      6.49%      0.20%             7.01%           350.4               7.27%
+     5000        12      5324.36      6.49%      1.20%             8.01%            66.7               8.27%
+    50000         2     53243.64      6.49%      0.20%             7.01%           350.4               7.27%
+    50000        12     53243.64      6.49%      1.20%             9.21%            76.7              10.26%
+   100000         2    105491.69      5.49%      0.20%             7.03%           351.7               8.15%
+   100000        12    105491.69      5.49%      1.20%             8.03%            66.9               9.15%
+
+Parameters: {'benchmark_gross_return': 0.07, 'ter': 0.0014, 'fee_fixed': 0.0, 'fee_pct': 0.0, 'half_spread_pct': 0.0005, 'trade_fx_pct': 0.0, 'bench_fee_fixed': 0.0, 'bench_fee_pct': 0.0, 'bench_half_spread_pct': 0.0002, 'bench_trade_fx_pct': 0.0, 'fixed_cost_yearly': 0.0, 'fx_pct': 0.0015, 'tax_rate': 0.15, 'time_test_years': 3.0, 'small_sales_exemption': 100000.0, 'active_small_sales_exemption': 100000.0} | years: 3
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 20%
+     2000         2      2431.52      6.73%      0.20%             7.04%           351.8               6.78%
+     2000        12      2431.52      6.73%      1.20%             8.04%            67.0               7.78%
+     5000         2      6078.81      6.73%      0.20%             7.04%           351.8               6.78%
+     5000        12      6078.81      6.73%      1.20%             8.04%            67.0               7.84%
+    50000         2     60788.08      6.73%      0.20%             7.80%           389.9               7.72%
+    50000        12     60788.08      6.73%      1.20%             9.24%            77.0               9.77%
+   100000         2    121576.16      6.73%      0.20%             8.24%           412.1               8.77%
+   100000        12    121576.16      6.73%      1.20%             9.24%            77.0               9.77%
+
+Parameters: {'benchmark_gross_return': 0.1, 'ter': 0.0014, 'fee_fixed': 0.0, 'fee_pct': 0.0, 'half_spread_pct': 0.0005, 'trade_fx_pct': 0.0, 'bench_fee_fixed': 0.0, 'bench_fee_pct': 0.0, 'bench_half_spread_pct': 0.0002, 'bench_trade_fx_pct': 0.0, 'fixed_cost_yearly': 0.0, 'fx_pct': 0.0015, 'tax_rate': 0.15, 'time_test_years': 3.0, 'small_sales_exemption': 100000.0, 'active_small_sales_exemption': 100000.0} | years: 1
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 20%
+     2000         2      2189.46      9.47%      0.20%            10.00%           500.1              10.27%
+     2000        12      2189.46      9.47%      1.20%            11.00%            91.7              11.27%
+     5000         2      5473.65      9.47%      0.20%            10.00%           500.1              10.27%
+     5000        12      5473.65      9.47%      1.20%            11.00%            91.7              11.27%
+    50000         2     54736.45      9.47%      0.20%            10.00%           500.1              10.27%
+    50000        12     54736.45      9.47%      1.20%            12.73%           106.1              13.61%
+   100000         2    108029.47      8.03%      0.20%            10.03%           501.4              10.99%
+   100000        12    108029.47      8.03%      1.20%            11.03%            91.9              11.99%
+
+Parameters: {'benchmark_gross_return': 0.1, 'ter': 0.0014, 'fee_fixed': 0.0, 'fee_pct': 0.0, 'half_spread_pct': 0.0005, 'trade_fx_pct': 0.0, 'bench_fee_fixed': 0.0, 'bench_fee_pct': 0.0, 'bench_half_spread_pct': 0.0002, 'bench_trade_fx_pct': 0.0, 'fixed_cost_yearly': 0.0, 'fx_pct': 0.0015, 'tax_rate': 0.15, 'time_test_years': 3.0, 'small_sales_exemption': 100000.0, 'active_small_sales_exemption': 100000.0} | years: 3
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 20%
+     2000         2      2641.83      9.72%      0.20%            10.03%           501.6               9.78%
+     2000        12      2641.83      9.72%      1.20%            11.03%            91.9              10.78%
+     5000         2      6604.58      9.72%      0.20%            10.03%           501.6               9.78%
+     5000        12      6604.58      9.72%      1.20%            11.03%            91.9              10.88%
+    50000         2     66045.79      9.72%      0.20%            11.13%           556.3              10.97%
+    50000        12     66045.79      9.72%      1.20%            12.77%           106.4              13.12%
+   100000         2    132091.58      9.72%      0.20%            11.77%           588.3              12.12%
+   100000        12    132091.58      9.72%      1.20%            12.77%           106.4              13.12%
+
+### B: CZK primary account via API, per-trade FX 0.15 % each side
+
+Parameters: {'benchmark_gross_return': 0.0, 'ter': 0.0014, 'fee_fixed': 0.0, 'fee_pct': 0.0, 'half_spread_pct': 0.0005, 'trade_fx_pct': 0.0015, 'bench_fee_fixed': 0.0, 'bench_fee_pct': 0.0, 'bench_half_spread_pct': 0.0002, 'bench_trade_fx_pct': 0.0, 'fixed_cost_yearly': 0.0, 'fx_pct': 0.0015, 'tax_rate': 0.15, 'time_test_years': 3.0, 'small_sales_exemption': 100000.0, 'active_small_sales_exemption': 100000.0} | years: 1
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 20%
+     2000         2      1990.42     -0.48%      0.80%             0.62%            31.0               0.88%
+     2000        12      1990.42     -0.48%      4.80%             4.62%            38.5               4.88%
+     5000         2      4976.04     -0.48%      0.80%             0.62%            31.0               0.88%
+     5000        12      4976.04     -0.48%      4.80%             4.62%            38.5               4.88%
+    50000         2     49760.41     -0.48%      0.80%             0.62%            31.0               0.88%
+    50000        12     49760.41     -0.48%      4.80%             4.62%            38.5               6.18%
+   100000         2     99520.82     -0.48%      0.80%             0.62%            31.0               2.18%
+   100000        12     99520.82     -0.48%      4.80%             4.62%            38.5               6.18%
+
+Parameters: {'benchmark_gross_return': 0.0, 'ter': 0.0014, 'fee_fixed': 0.0, 'fee_pct': 0.0, 'half_spread_pct': 0.0005, 'trade_fx_pct': 0.0015, 'bench_fee_fixed': 0.0, 'bench_fee_pct': 0.0, 'bench_half_spread_pct': 0.0002, 'bench_trade_fx_pct': 0.0, 'fixed_cost_yearly': 0.0, 'fx_pct': 0.0015, 'tax_rate': 0.15, 'time_test_years': 3.0, 'small_sales_exemption': 100000.0, 'active_small_sales_exemption': 100000.0} | years: 3
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 20%
+     2000         2      1984.85     -0.25%      0.80%             0.65%            32.3               0.39%
+     2000        12      1984.85     -0.25%      4.80%             4.65%            38.7               4.39%
+     5000         2      4962.12     -0.25%      0.80%             0.65%            32.3               0.39%
+     5000        12      4962.12     -0.25%      4.80%             4.65%            38.7               4.40%
+    50000         2     49621.18     -0.25%      0.80%             0.65%            32.3               0.88%
+    50000        12     49621.18     -0.25%      4.80%             4.65%            38.7               5.68%
+   100000         2     99242.36     -0.25%      0.80%             0.65%            32.3               1.67%
+   100000        12     99242.36     -0.25%      4.80%             4.65%            38.7               5.68%
+
+Parameters: {'benchmark_gross_return': 0.04, 'ter': 0.0014, 'fee_fixed': 0.0, 'fee_pct': 0.0, 'half_spread_pct': 0.0005, 'trade_fx_pct': 0.0015, 'bench_fee_fixed': 0.0, 'bench_fee_pct': 0.0, 'bench_half_spread_pct': 0.0002, 'bench_trade_fx_pct': 0.0, 'fixed_cost_yearly': 0.0, 'fx_pct': 0.0015, 'tax_rate': 0.15, 'time_test_years': 3.0, 'small_sales_exemption': 100000.0, 'active_small_sales_exemption': 100000.0} | years: 1
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 20%
+     2000         2      2070.03      3.50%      0.80%             4.61%           230.6               4.88%
+     2000        12      2070.03      3.50%      4.80%             8.61%            71.8               8.88%
+     5000         2      5175.08      3.50%      0.80%             4.61%           230.6               4.88%
+     5000        12      5175.08      3.50%      4.80%             8.61%            71.8               8.88%
+    50000         2     51750.83      3.50%      0.80%             4.61%           230.6               4.88%
+    50000        12     51750.83      3.50%      4.80%             9.29%            77.4              10.54%
+   100000         2    102953.91      2.95%      0.80%             4.64%           232.0               5.94%
+   100000        12    102953.91      2.95%      4.80%             8.64%            72.0               9.94%
+
+Parameters: {'benchmark_gross_return': 0.04, 'ter': 0.0014, 'fee_fixed': 0.0, 'fee_pct': 0.0, 'half_spread_pct': 0.0005, 'trade_fx_pct': 0.0015, 'bench_fee_fixed': 0.0, 'bench_fee_pct': 0.0, 'bench_half_spread_pct': 0.0002, 'bench_trade_fx_pct': 0.0, 'fixed_cost_yearly': 0.0, 'fx_pct': 0.0015, 'tax_rate': 0.15, 'time_test_years': 3.0, 'small_sales_exemption': 100000.0, 'active_small_sales_exemption': 100000.0} | years: 3
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 20%
+     2000         2      2232.68      3.74%      0.80%             4.64%           232.0               4.39%
+     2000        12      2232.68      3.74%      4.80%             8.64%            72.0               8.39%
+     5000         2      5581.71      3.74%      0.80%             4.64%           232.0               4.39%
+     5000        12      5581.71      3.74%      4.80%             8.64%            72.0               8.42%
+    50000         2     55817.08      3.74%      0.80%             5.07%           253.4               5.10%
+    50000        12     55817.08      3.74%      4.80%             9.32%            77.7              10.05%
+   100000         2    111634.16      3.74%      0.80%             5.32%           265.9               6.05%
+   100000        12    111634.16      3.74%      4.80%             9.32%            77.7              10.05%
+
+Parameters: {'benchmark_gross_return': 0.07, 'ter': 0.0014, 'fee_fixed': 0.0, 'fee_pct': 0.0, 'half_spread_pct': 0.0005, 'trade_fx_pct': 0.0015, 'bench_fee_fixed': 0.0, 'bench_fee_pct': 0.0, 'bench_half_spread_pct': 0.0002, 'bench_trade_fx_pct': 0.0, 'fixed_cost_yearly': 0.0, 'fx_pct': 0.0015, 'tax_rate': 0.15, 'time_test_years': 3.0, 'small_sales_exemption': 100000.0, 'active_small_sales_exemption': 100000.0} | years: 1
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 20%
+     2000         2      2129.75      6.49%      0.80%             7.61%           380.4               7.87%
+     2000        12      2129.75      6.49%      4.80%            11.61%            96.7              11.87%
+     5000         2      5324.36      6.49%      0.80%             7.61%           380.4               7.87%
+     5000        12      5324.36      6.49%      4.80%            11.61%            96.7              11.87%
+    50000         2     53243.64      6.49%      0.80%             7.61%           380.4               7.87%
+    50000        12     53243.64      6.49%      4.80%            12.81%           106.7              13.86%
+   100000         2    105491.69      5.49%      0.80%             7.63%           381.7               8.75%
+   100000        12    105491.69      5.49%      4.80%            11.63%            96.9              12.75%
+
+Parameters: {'benchmark_gross_return': 0.07, 'ter': 0.0014, 'fee_fixed': 0.0, 'fee_pct': 0.0, 'half_spread_pct': 0.0005, 'trade_fx_pct': 0.0015, 'bench_fee_fixed': 0.0, 'bench_fee_pct': 0.0, 'bench_half_spread_pct': 0.0002, 'bench_trade_fx_pct': 0.0, 'fixed_cost_yearly': 0.0, 'fx_pct': 0.0015, 'tax_rate': 0.15, 'time_test_years': 3.0, 'small_sales_exemption': 100000.0, 'active_small_sales_exemption': 100000.0} | years: 3
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 20%
+     2000         2      2431.52      6.73%      0.80%             7.64%           381.8               7.38%
+     2000        12      2431.52      6.73%      4.80%            11.64%            97.0              11.38%
+     5000         2      6078.81      6.73%      0.80%             7.64%           381.8               7.38%
+     5000        12      6078.81      6.73%      4.80%            11.64%            97.0              11.44%
+    50000         2     60788.08      6.73%      0.80%             8.40%           419.9               8.32%
+    50000        12     60788.08      6.73%      4.80%            12.84%           107.0              13.37%
+   100000         2    121576.16      6.73%      0.80%             8.84%           442.1               9.37%
+   100000        12    121576.16      6.73%      4.80%            12.84%           107.0              13.37%
+
+Parameters: {'benchmark_gross_return': 0.1, 'ter': 0.0014, 'fee_fixed': 0.0, 'fee_pct': 0.0, 'half_spread_pct': 0.0005, 'trade_fx_pct': 0.0015, 'bench_fee_fixed': 0.0, 'bench_fee_pct': 0.0, 'bench_half_spread_pct': 0.0002, 'bench_trade_fx_pct': 0.0, 'fixed_cost_yearly': 0.0, 'fx_pct': 0.0015, 'tax_rate': 0.15, 'time_test_years': 3.0, 'small_sales_exemption': 100000.0, 'active_small_sales_exemption': 100000.0} | years: 1
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 20%
+     2000         2      2189.46      9.47%      0.80%            10.60%           530.1              10.87%
+     2000        12      2189.46      9.47%      4.80%            14.60%           121.7              14.87%
+     5000         2      5473.65      9.47%      0.80%            10.60%           530.1              10.87%
+     5000        12      5473.65      9.47%      4.80%            14.60%           121.7              14.87%
+    50000         2     54736.45      9.47%      0.80%            10.60%           530.1              10.87%
+    50000        12     54736.45      9.47%      4.80%            16.33%           136.1              17.21%
+   100000         2    108029.47      8.03%      0.80%            10.63%           531.4              11.59%
+   100000        12    108029.47      8.03%      4.80%            14.63%           121.9              15.59%
+
+Parameters: {'benchmark_gross_return': 0.1, 'ter': 0.0014, 'fee_fixed': 0.0, 'fee_pct': 0.0, 'half_spread_pct': 0.0005, 'trade_fx_pct': 0.0015, 'bench_fee_fixed': 0.0, 'bench_fee_pct': 0.0, 'bench_half_spread_pct': 0.0002, 'bench_trade_fx_pct': 0.0, 'fixed_cost_yearly': 0.0, 'fx_pct': 0.0015, 'tax_rate': 0.15, 'time_test_years': 3.0, 'small_sales_exemption': 100000.0, 'active_small_sales_exemption': 100000.0} | years: 3
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 20%
+     2000         2      2641.83      9.72%      0.80%            10.63%           531.6              10.38%
+     2000        12      2641.83      9.72%      4.80%            14.63%           121.9              14.38%
+     5000         2      6604.58      9.72%      0.80%            10.63%           531.6              10.38%
+     5000        12      6604.58      9.72%      4.80%            14.63%           121.9              14.48%
+    50000         2     66045.79      9.72%      0.80%            11.73%           586.3              11.57%
+    50000        12     66045.79      9.72%      4.80%            16.37%           136.4              16.72%
+   100000         2    132091.58      9.72%      0.80%            12.37%           618.3              12.72%
+   100000        12    132091.58      9.72%      4.80%            16.37%           136.4              16.72%
