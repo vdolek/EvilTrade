@@ -93,6 +93,9 @@ The model, in words:
   is part of the cost drag. Typical values found so far (run 20261210T1800): small cloud
   server about 1 950 CZK a year incl. VAT, real-time Xetra L1 data at IBKR about 4 770 CZK a
   year. A position-level bot with end-of-day data on a scheduled job may need neither.
+  **User decision 2026-12-11: the user runs the bot on own infrastructure at about zero
+  cost, so server costs are 0.** Only paid market data or other subscriptions that a
+  design really needs go into `--fixed-cost-yearly`.
   Runs report results with 0 and with the fixed costs their design actually needs.
 - **Tax exemption per side**: `--small-sales-exemption` applies to the benchmark (a security),
   `--active-small-sales-exemption` to the strategy (0 for derivatives and CFDs). Before

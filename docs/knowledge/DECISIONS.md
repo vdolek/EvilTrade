@@ -23,6 +23,7 @@ actually said, with the date.
 | 2026-12-09 | Open goals: pick a platform where fees do not eat the account; decide between a purely analytical algorithm, AI, or a combination. |
 | 2026-12-09 | The repository stays public for now. Nothing secret or personal goes into it. |
 | 2026-12-11 | The user already has a DIP (long-term investment product). Money in this project must stay liquid (no lock-up until 60). A DIP variant of the benchmark is not needed. |
+| 2026-12-11 | The user has own infrastructure that can run the bot at about zero cost. Server or hosting costs are not counted (fixed yearly cost for a server = 0). Market-data subscriptions still count if a design needs them. |
 | 2026-12-10 | Among the other goals, the research must give the knowledge to estimate approximately the return over time for different strategies and different starting account sizes (see `BENCHMARK.md`, "Return over time"). |
 
 ## Key decisions
