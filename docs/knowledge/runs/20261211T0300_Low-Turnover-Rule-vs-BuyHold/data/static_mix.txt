@@ -1,0 +1,3 @@
+Full 1927-01..2026-10: SMA10 CAGR 9.60% vol 12.5% maxDD 43.1% | static 0.68 equity: CAGR 8.37% vol 12.5% maxDD 68.6% Sharpe 0.45
+Post-publication 2007-01..2026-10: SMA10 CAGR 9.18% vol 10.8% maxDD 18.1% | static 0.68 equity: CAGR 8.15% vol 10.8% maxDD 36.8% Sharpe 0.64
+Post-2009 2009-07..2026-10: SMA10 CAGR 10.10% vol 11.3% maxDD 18.1% | static 0.76 equity: CAGR 11.77% vol 11.3% maxDD 19.1% Sharpe 0.92

@@ -1,0 +1,2 @@
+SMA10: years with 0/1/2/3+ exits, all years: [51, 29, 16, 4]; 2007+: [8, 9, 3, 0]; holding periods (months) median 8, share > 36 months 7% of 73 positions
+TSMOM12: years with 0/1/2/3+ exits, all years: [65, 28, 6, 1]; 2007+: [13, 6, 1, 0]; holding periods (months) median 16, share > 36 months 19% of 43 positions
