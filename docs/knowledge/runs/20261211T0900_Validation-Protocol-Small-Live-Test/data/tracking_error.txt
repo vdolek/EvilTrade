@@ -1,0 +1,9 @@
+1927-2025: 99 calendar years; mean yearly excess -1.35 pp; tracking error 12.1 pp; IR -0.11; share of years rule trails 47 %; t-stat -1.11
+1927-2006: 80 calendar years; mean yearly excess -1.13 pp; tracking error 12.2 pp; IR -0.09; share of years rule trails 45 %; t-stat -0.83
+2007-2025: 19 calendar years; mean yearly excess -2.29 pp; tracking error 12.3 pp; IR -0.19; share of years rule trails 58 %; t-stat -0.81
+2009-2025: 17 calendar years; mean yearly excess -4.80 pp; tracking error 7.8 pp; IR -0.62; share of years rule trails 65 %; t-stat -2.55
+Observed mean excess needed for significance after T years, TE of 1927-2025 (one-sided 5 %):
+   T= 1: observed mean excess must exceed 20.0 pp/yr
+   T= 3: observed mean excess must exceed 11.5 pp/yr
+   T= 5: observed mean excess must exceed 8.9 pp/yr
+   T=10: observed mean excess must exceed 6.3 pp/yr

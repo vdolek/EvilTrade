@@ -1,0 +1,61 @@
+Check against Bailey & Lopez de Prado (2012) Figure 10 (monthly IID normal):
+  observed SR 0.5, threshold 0: 11.02 y (paper 11.02)
+  observed SR 1.0, threshold 0: 2.90 y (paper 2.9)
+  observed SR 2.0, threshold 1.0: 3.24 y (paper 3.24)
+
+Years of live record needed to detect an edge over the benchmark
+(one-sided alpha 5 %; columns: power 50 % = 'expected t-stat reaches 1.645', power 80 %)
+edge pp/yr   TE %    IR   T @50%   T @80%
+         1      4  0.25     43.3     98.9
+         2      4  0.50     10.8     24.7
+         3      4  0.75      4.8     11.0
+         5      4  1.25      1.7      4.0
+         1      8  0.12    173.2    395.7
+         2      8  0.25     43.3     98.9
+         3      8  0.38     19.2     44.0
+         5      8  0.62      6.9     15.8
+         1     12  0.08    389.6    890.3
+         2     12  0.17     97.4    222.6
+         3     12  0.25     43.3     98.9
+         5     12  0.42     15.6     35.6
+         1     15  0.07    608.7   1391.1
+         2     15  0.13    152.2    347.8
+         3     15  0.20     67.6    154.6
+         5     15  0.33     24.3     55.6
+
+Probability that a strategy with ZERO edge shows a positive excess return after T years
+(always 50 %), and probability that it beats the benchmark by >= 2 pp/yr on average:
+  TE 8 %, T 1 y: P(mean excess >= 2 pp | edge 0) = 40 %
+  TE 8 %, T 2 y: P(mean excess >= 2 pp | edge 0) = 36 %
+  TE 8 %, T 3 y: P(mean excess >= 2 pp | edge 0) = 33 %
+  TE 8 %, T 5 y: P(mean excess >= 2 pp | edge 0) = 29 %
+  TE 12 %, T 1 y: P(mean excess >= 2 pp | edge 0) = 43 %
+  TE 12 %, T 2 y: P(mean excess >= 2 pp | edge 0) = 41 %
+  TE 12 %, T 3 y: P(mean excess >= 2 pp | edge 0) = 39 %
+  TE 12 %, T 5 y: P(mean excess >= 2 pp | edge 0) = 35 %
+
+Probability that a strategy with a TRUE +2 pp edge trails the benchmark after T years:
+  TE 8 %, T 1 y: P(mean excess < 0 | edge +2 pp) = 40 %
+  TE 8 %, T 3 y: P(mean excess < 0 | edge +2 pp) = 33 %
+  TE 8 %, T 5 y: P(mean excess < 0 | edge +2 pp) = 29 %
+  TE 8 %, T 10 y: P(mean excess < 0 | edge +2 pp) = 21 %
+  TE 12 %, T 1 y: P(mean excess < 0 | edge +2 pp) = 43 %
+  TE 12 %, T 3 y: P(mean excess < 0 | edge +2 pp) = 39 %
+  TE 12 %, T 5 y: P(mean excess < 0 | edge +2 pp) = 35 %
+  TE 12 %, T 10 y: P(mean excess < 0 | edge +2 pp) = 30 %
+
+What a micro live test CAN estimate: mean slippage per fill vs reference quote
+(fills per year = 2 x round trips; assumed SD of slippage per fill 5, 10, 20 bps)
+   4 round trips/yr, 8 fills, SD  5 bps: 95 % CI half-width after 1 y = +/- 3.5 bps
+   4 round trips/yr, 8 fills, SD 10 bps: 95 % CI half-width after 1 y = +/- 6.9 bps
+   4 round trips/yr, 8 fills, SD 20 bps: 95 % CI half-width after 1 y = +/- 13.9 bps
+  12 round trips/yr, 24 fills, SD  5 bps: 95 % CI half-width after 1 y = +/- 2.0 bps
+  12 round trips/yr, 24 fills, SD 10 bps: 95 % CI half-width after 1 y = +/- 4.0 bps
+  12 round trips/yr, 24 fills, SD 20 bps: 95 % CI half-width after 1 y = +/- 8.0 bps
+
+Monthly benchmark-tracking orders (passive default, 12 buys a year) give 12 fills a year;
+adding a deliberate test schedule of weekly small buys gives 52 fills a year:
+  12 fills, SD 5 bps: +/- 2.8 bps
+  12 fills, SD 10 bps: +/- 5.7 bps
+  52 fills, SD 5 bps: +/- 1.4 bps
+  52 fills, SD 10 bps: +/- 2.7 bps
