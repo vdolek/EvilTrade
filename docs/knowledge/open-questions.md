@@ -98,3 +98,5 @@ the tables above. Format:
 
 Older lines without decision and priority are valid; the review fills those in. At most 5 lines
 per run, only questions that could change a decision or the bot design (PROTOCOL 6).
+- 2026-12-12 | 20261212T0300_Human-Confirmed-Orders-Algo-Definition | Infrastructure | D4, D6 | P2 | Design "bot notifies, user enters the order": how much does a delay of 1 to 5 trading days between a month-end signal and the manual order cost a 10-month SMA or 12-month momentum overlay (published evidence or own backtest), and what operational safeguards (reminders, missed-signal rule, records) does the manual step need?
+- 2026-12-12 | 20261212T0300_Human-Confirmed-Orders-Algo-Definition | Platforms and fees | D6 | P3 | Does the Trading 212 Algorithmic Trading prohibition apply to the demo (practice) environment, so that a fully automated paper stage there is allowed? (Part of the draft support question U-8 in that run; close when answered.)
