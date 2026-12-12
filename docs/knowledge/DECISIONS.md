@@ -4,7 +4,7 @@ What the research has to decide, what the user has already decided, and what is 
 for the user. The 21:00 review run keeps this file up to date. The 00:00 planning run uses it
 to choose topics.
 
-_Last updated: 2026-12-11 21:00 (daily review 20261211T2100: D4 lean changed after run 1200, D5 and D6 get first leading options, D1 and D3 survived a devil's-advocate run; user answers U-4, U-5; new questions U-6, U-7). Earlier 2026-12-11 (user answers to U-1 to U-3). Earlier 2026-12-10 (daily review 20261210T2100: first leading options for D1 to D4 and D7)._
+_Last updated: 2026-12-12 (user answers to U-6 and U-7; the 21:00 review re-evaluates D1 and D6 with them). Earlier 2026-12-11 21:00 (daily review 20261211T2100: D4 lean changed after run 1200, D5 and D6 get first leading options, D1 and D3 survived a devil's-advocate run; user answers U-4, U-5; new questions U-6, U-7). Earlier 2026-12-11 (user answers to U-1 to U-3). Earlier 2026-12-10 (daily review 20261210T2100: first leading options for D1 to D4 and D7)._
 
 ## User constraints
 
@@ -26,6 +26,8 @@ actually said, with the date.
 | 2026-12-11 | The user has own infrastructure that can run the bot at about zero cost. Server or hosting costs are not counted (fixed yearly cost for a server = 0). Market-data subscriptions still count if a design needs them. |
 | 2026-12-11 | Explore all paths for automation (Trading 212 AutoInvest for passive investing, a semi-automated bot whose orders the user confirms at Trading 212, a fully automated bot at a broker that permits it, and a written question to Trading 212 support). Manual confirmation of each order is acceptable if there are few trades. (Answer to run 20261211T1200, via the project chat: "Zkusme prozkoumat všechny cesty. Pokud obchodů nebude hodně, tak mi nevadí ruční potvrzování.") |
 | 2026-12-11 | The user already has a Trading 212 account with CZK as primary currency, and is willing to open another account in another currency if worthwhile. (Note: Trading 212 allows only one account per client, help-centre article 360008603397, re-checked 2026-12-11.) |
+| 2026-12-12 | Probably willing to accept about 0.5 to 2 points a year lower expected return for roughly half the maximum drawdown (a once-a-month trend overlay on the benchmark ETF), answer "Asi ano" to U-6. |
+| 2026-12-12 | The 1 000 to 5 000 CZK test checks only that the bot works and what trading costs; the move to 50 000 CZK is decided on that plus historical evidence, never on the test's profit (answer "Ano" to U-7). |
 | 2026-12-10 | Among the other goals, the research must give the knowledge to estimate approximately the return over time for different strategies and different starting account sizes (see `BENCHMARK.md`, "Return over time"). |
 
 ## Key decisions
@@ -55,8 +57,8 @@ the daily summary. Answers are recorded with their date.
 | U-3 | 2026-12-10 | May `tools/benchmark.py` get two structure changes: (a) separate spread and fee parameters for the benchmark and for the active strategy, (b) a fixed yearly cost parameter (server, market data)? Runs 1500 and 1800 found that without them the tool either overstates the benchmark's cost or ignores costs that exceed a 2 000 CZK account. | 2026-12-11: Yes. Implemented the same day (`--bench-*` options, `--fixed-cost-yearly`). |
 | U-4 | 2026-12-11 | A fully automated bot is forbidden by the Trading 212 terms. Which way: (a) passive with AutoInvest, (b) semi-automated bot with each order confirmed by you at Trading 212, (c) fully automated at Interactive Brokers, (d) ask Trading 212 support in writing first? (run 1200) | 2026-12-11: Research all paths; manual confirmation is fine if there are few trades. |
 | U-5 | 2026-12-11 | Do you have a Trading 212 account, and in which primary currency? (run 1200) | 2026-12-11: Yes, in CZK; willing to open another account in another currency if worthwhile (Trading 212 allows one account per client, so this needs checking, Q-047). |
-| U-6 | 2026-12-11 | Would you accept about 0.5 to 2 percentage points a year lower expected return in exchange for roughly halving the worst loss (for example about -20 % to -45 % instead of -50 % to -58 %)? If yes, a once-a-month trend overlay on the benchmark ETF is a sensible "bot"; if no, plain buy and hold stays the default. (run 0300) | open |
-| U-7 | 2026-12-11 | Do you accept that the 1 000 to 5 000 CZK test cannot show whether a strategy makes money (it would take decades), so that it checks only that the bot works correctly and what trading really costs, and that the move to 50 000 CZK is decided on that plus historical evidence, never on the test's profit? (run 0900) | open |
+| U-6 | 2026-12-11 | Would you accept about 0.5 to 2 percentage points a year lower expected return in exchange for roughly halving the worst loss (for example about -20 % to -45 % instead of -50 % to -58 %)? If yes, a once-a-month trend overlay on the benchmark ETF is a sensible "bot"; if no, plain buy and hold stays the default. (run 0300) | 2026-12-12: "Asi ano" (probably yes). A once-a-month trend overlay on the benchmark ETF is acceptable to the user in exchange for a smaller drawdown. |
+| U-7 | 2026-12-11 | Do you accept that the 1 000 to 5 000 CZK test cannot show whether a strategy makes money (it would take decades), so that it checks only that the bot works correctly and what trading really costs, and that the move to 50 000 CZK is decided on that plus historical evidence, never on the test's profit? (run 0900) | 2026-12-12: "Ano" (yes). The test validates function and costs only; scale-up is decided on that plus historical evidence, never on the test's profit. |
 
 ## End-of-research criteria
 
