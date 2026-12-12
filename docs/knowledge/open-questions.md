@@ -111,3 +111,4 @@ the tables above. Format:
 
 Older lines without decision and priority are valid; the review fills those in. At most 5 lines
 per run, only questions that could change a decision or the bot design (PROTOCOL 6).
+- 2026-12-13 | 20261213T0000_Daily-Plan | CZ regulation and taxes | D7 | P2 | Devil's advocate on D7 (never challenged): could the leading tax set-up fail for this user, for example a 2027 amendment of the § 4(1) exemptions, per-lot identification for ETF lots bought by a monthly savings plan, or the 100 000 CZK gross-proceeds limit counted across all brokers and including crypto? Needed for end-of-research criterion 2.
