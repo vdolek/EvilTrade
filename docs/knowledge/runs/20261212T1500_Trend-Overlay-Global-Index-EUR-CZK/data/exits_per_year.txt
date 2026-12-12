@@ -1,0 +1,2 @@
+SMA10: 19 exits; holding months median 10, max 44, share > 36 months 5 %; years with 2+ exits: {'2018': 2, '2022': 3, '2023': 2}; years with 0 exits: 12 of 27
+TSMOM12: 9 exits; holding months median 22, max 48, share > 36 months 22 %; years with 2+ exits: {'2022': 2}; years with 0 exits: 19 of 27

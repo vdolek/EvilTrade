@@ -1,0 +1,27 @@
+# Quote archive (run 20261212T1500)
+
+Short exact excerpts behind the Key findings rows, accessed 2026-12-12. Source numbers refer
+to the Sources list in the README. Own-calculation rows point to the output files in this folder.
+
+| Row | Source | URL | Locator | Excerpt |
+|-----|--------|-----|---------|---------|
+| 1 | [1] | https://www.msci.com/documents/10199/a71b65b5-d0ea-4b5c-a709-24b1213bc3c5 | p. 1, "Index performance — net returns (%) (Nov 30, 2026)" | "MSCI ACWI -3.08 -5.73 8.88 7.76 17.52 9.95 11.95 7.16" (columns 1 Mo, 3 Mo, 1 Yr, YTD, 3 Yr, 5 Yr, 10 Yr, Since Dec 29, 2000) |
+| 1 | [1] | as above | p. 1, "Index risk and return characteristics (Nov 30, 2026)" | "MSCI ACWI 3.40 11.32 14.88 14.78 1.10 0.46 0.67 0.39 58.38 2007-10-31—2009-03-09" |
+| 1 | [1] | as above | p. 1, footnote | "The MSCI ACWI Index was launched on Jan 01, 2001. Data prior to the launch date is back-tested" |
+| 1 | [2] | https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph (code 892400, NETR, USD, END_OF_MONTH) | JSON, calc_date 20001229 and 20261130 | `{"level_eod":100.0,"calc_date":20001229}` ... `{"level_eod":601.1165280459725,"calc_date":20261130}` (own check: 7.17 % a year since Dec 2000 and 11.95 % over 10 years, matching the factsheet within 0.01 point) |
+| 2–6 | [2], [3], [4], [5] | see README Sources | `bt_acwi_mm_cash.txt`, `bt_acwi_zero_cash.txt`, `bt_acwi_signal_inv.txt`, `bt_world_mm_cash.txt` | own calculation (CZK investor, full period: "BH 4.46% 14.2% 0.21 63.8%", "SMA10 7.02% 9.8% 0.49 16.5% 1.42 72% +2.56 +0.96"; post-2009: "BH 12.01% 11.7% 0.85 15.8%", "SMA10 8.96% 9.8% 0.72 16.5% 1.61 83% -3.05 -1.85", "TSMOM12 8.13% 10.4% 0.61 15.8% 0.75 85% -3.89 -2.69") |
+| 3 | [3] | https://data-api.ecb.europa.eu/service/data/EXR/M.CZK.EUR.SP00.E?format=csvdata | rows 1999-01 and 2026-11 | "1999-01,36.827" ... "2026-11,24.409" ("ECB reference exchange rate, Czech koruna/Euro, 2.15 pm (C.E.T.)") |
+| 7 | — | `rolling_after_tax.txt` | Horizon 10 years | "SMA10 2000 50% +0.40 -4.36 +8.63 16.0% 26.4% 17.0% 63.8%"; "TSMOM12 2000 47% -1.72 -5.00 +6.90 14.6% 26.4% 17.2% 63.8%" |
+| 7 | — | `rolling_after_tax.txt` | Horizon 3 and 5 years | "SMA10 2000 29% -1.65 -6.23 +15.76 11.0% 13.9% 17.1% 58.5%"; "SMA10 2000 39% -1.97 -5.23 +9.79 13.6% 15.8% 17.1% 58.5%" |
+| 8 | — | `exits_per_year.txt` | whole file | "SMA10: 19 exits; holding months median 10, max 44, share > 36 months 5 %; years with 2+ exits: {'2018': 2, '2022': 3, '2023': 2}"; "TSMOM12: 9 exits; holding months median 22 ... share > 36 months 22 %" |
+| 9 | [6] | https://pure.manchester.ac.uk/ws/portalfiles/portal/39718724/The_Trend_is_Your_Friend_Time_Series_Momentum_Strategies_Across_Equity_and_Commodity_Markets.pdf | Abstract | "This paper documents a significant time-series momentum effect that is consistent and robust across all examined conventional asset classes from 1969 to 2015." |
+| 9 | [6] | as above | Section 4.1 (manuscript p. 12–13) | "time-series momentum delivers annualized returns in the range of 2% to 15% with regard to equity markets" |
+| 10 | [6] | as above | Introduction (third contribution) | "we find significant negative impacts of QE on time-series momentum profitability" |
+| 11 | [7] | https://arxiv.org/pdf/1404.3274 | Abstract; Table 8 | "The overall t-stat of the excess returns is ≈ 5 since 1960 and ≈ 10 since 1800"; Table 8 row "Indices 0.7 10.2 6.3 0.4 5.7 1800"; abstract: "shorter trends have significantly withered" |
+| 12 | [8] | https://ideas.repec.org/a/kap/fmktpm/v37y2023i4d10.1007_s11408-023-00433-2.html | Abstract | "the predictability diminishes drastically over time in all markets. In particular, markets turn unpredictable in the last years of our sample. Moreover, the results are very sensitive to the introduction of moderate transaction costs." |
+| 13 | [9] | https://hitelintezetiszemle.mnb.hu/sw/static/file/fer-23-2-st4-nagy.pdf | Abstract (p. 105); introduction, summary of results | "a wide range of the 4,619 variants performed well on in-sample data, but most could not achieve outperformance out of sample"; "45 per cent of the 4,619 variants outperformed if trading costs were not taken into account. Taking into account trading costs, only 9 per cent was able to outperform." |
+| 14 | [10] | https://ideas.repec.org/a/eee/intfin/v97y2024ics1042443124001318.html | Abstract | "MAD portfolios yield abnormal profits after transaction costs, which do not reverse in the long run." |
+| 15 | [11] | https://econpapers.repec.org/RePEc:een:camaaa:2014-08 | Abstract | "the application of trend following offers a substantial improvement in risk-adjusted performance compared to traditional buy-and-hold portfolios" |
+| 16 | [12] | https://helpcentre.trading212.com/hc/en-us/articles/360018909758-What-is-the-FX-Fee-Invest-ISA | article body | "the value of the trade will be converted to the stock’s currency using the spot exchange rate + 0.15% FX fee" |
+| 16 | [13] | https://helpcentre.trading212.com/hc/en-us/articles/15475153380637-Interest-on-cash | "Which account types are eligible" | "You can earn interest on cash held in any of the following account types: Stocks & Shares ISA Cash ISA Invest SIPP CFD" ; "Which currencies earn interest? In the app, tap on Interest on cash" |
+| 17 | — | `grid_t212_czk.txt`, `projection_trend_global_czk_rt1.txt` | 7 % scenario, 3 years; 10 years | "2000 1 ... 0.34% 7.18% 718.3 6.93%"; "100000 1 ... 0.34% 7.94% 794.5 7.87%"; 10 y "2000 10 4.2% 1 2912" / "6.2% 1 3524" / "7.7% 1 4056" vs bench "3867" |

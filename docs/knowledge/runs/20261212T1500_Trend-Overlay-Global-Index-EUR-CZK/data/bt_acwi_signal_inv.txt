@@ -1,0 +1,65 @@
+index ACWI; months 199901..202611 (335); pre-2001 dividend gap added 0.134 %/month; cash money-market; signal on investor-currency index
+
+=== EUR investor, EUR account (cost per switch 0.02 %, TER 0.14 % while invested) ===
+
+Full 2000-02..2026-11 (spliced before 2001)
+rule        CAGR    vol Sharpe  maxDD  sw/yr  inv%  CAGR-BH  t(mean diff)
+BH         5.98%  13.9%   0.38  54.4%   0.00  100%   +0.00  +0.00
+SMA10      8.18%   9.2%   0.73  18.1%   1.42   72%   +2.20  +0.75
+TSMOM12    7.39%   9.8%   0.62  19.8%   0.67   74%   +1.41  +0.44
+
+NETR only 2002-01..2026-11
+rule        CAGR    vol Sharpe  maxDD  sw/yr  inv%  CAGR-BH  t(mean diff)
+BH         7.21%  13.5%   0.49  48.9%   0.00  100%   +0.00  +0.00
+SMA10      8.60%   9.1%   0.81  18.1%   1.48   74%   +1.39  +0.39
+TSMOM12    8.02%   9.7%   0.71  19.8%   0.68   76%   +0.81  +0.16
+
+Post-2009 2009-07..2026-11
+rule        CAGR    vol Sharpe  maxDD  sw/yr  inv%  CAGR-BH  t(mean diff)
+BH        12.41%  12.1%   0.98  19.7%   0.00  100%   +0.00  +0.00
+SMA10      9.43%   9.6%   0.92  18.1%   1.61   83%   -2.98  -1.63
+TSMOM12    8.27%  10.7%   0.74  19.8%   0.75   85%   -4.14  -2.70
+
+Last 10 years 2016-12..2026-11
+rule        CAGR    vol Sharpe  maxDD  sw/yr  inv%  CAGR-BH  t(mean diff)
+BH        11.51%  13.0%   0.84  19.7%   0.00  100%   +0.00  +0.00
+SMA10      7.12%  10.0%   0.65  18.1%   2.20   82%   -4.40  -1.62
+TSMOM12    7.99%  11.4%   0.66  19.8%   0.80   88%   -3.52  -1.60
+
+2000-02..2009-06 (two bear markets)
+rule        CAGR    vol Sharpe  maxDD  sw/yr  inv%  CAGR-BH  t(mean diff)
+BH        -4.97%  16.4%  -0.42  54.4%   0.00  100%   +0.00  +0.00
+SMA10      5.90%   8.5%   0.34  12.0%   0.96   52%  +10.87  +2.16
+TSMOM12    5.77%   8.0%   0.34  16.3%   0.53   54%  +10.74  +2.08
+
+=== CZK investor, CZK account (cost per switch 0.17 %, TER 0.14 % while invested) ===
+
+Full 2000-02..2026-11 (spliced before 2001)
+rule        CAGR    vol Sharpe  maxDD  sw/yr  inv%  CAGR-BH  t(mean diff)
+BH         4.46%  14.2%   0.21  63.8%   0.00  100%   +0.00  +0.00
+SMA10      8.19%   9.5%   0.62  16.0%   1.19   67%   +3.72  +1.47
+TSMOM12    5.51%   9.7%   0.35  16.7%   1.12   69%   +1.05  +0.23
+
+NETR only 2002-01..2026-11
+rule        CAGR    vol Sharpe  maxDD  sw/yr  inv%  CAGR-BH  t(mean diff)
+BH         6.05%  13.7%   0.33  49.7%   0.00  100%   +0.00  +0.00
+SMA10      8.72%   9.3%   0.71  16.0%   1.24   69%   +2.68  +0.98
+TSMOM12    5.83%   9.5%   0.41  16.7%   1.16   71%   -0.22  -0.35
+
+Post-2009 2009-07..2026-11
+rule        CAGR    vol Sharpe  maxDD  sw/yr  inv%  CAGR-BH  t(mean diff)
+BH        12.01%  11.7%   0.85  15.8%   0.00  100%   +0.00  +0.00
+SMA10     10.04%   9.7%   0.82  16.0%   1.38   79%   -1.97  -1.24
+TSMOM12    7.05%  10.1%   0.52  16.7%   1.32   80%   -4.96  -3.12
+
+Last 10 years 2016-12..2026-11
+rule        CAGR    vol Sharpe  maxDD  sw/yr  inv%  CAGR-BH  t(mean diff)
+BH        10.33%  12.3%   0.61  15.8%   0.00  100%   +0.00  +0.00
+SMA10      8.15%  10.0%   0.53  13.8%   1.60   76%   -2.19  -0.98
+TSMOM12    6.11%   9.9%   0.34  13.7%   1.60   79%   -4.22  -1.78
+
+2000-02..2009-06 (two bear markets)
+rule        CAGR    vol Sharpe  maxDD  sw/yr  inv%  CAGR-BH  t(mean diff)
+BH        -8.21%  17.3%  -0.59  63.8%   0.00  100%   +0.00  +0.00
+SMA10      4.80%   9.0%   0.21  13.0%   0.85   44%  +13.02  +2.53
+TSMOM12    2.70%   8.9%  -0.02  13.6%   0.74   49%  +10.91  +2.07
