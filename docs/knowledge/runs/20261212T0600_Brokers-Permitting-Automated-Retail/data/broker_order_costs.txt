@@ -1,0 +1,24 @@
+One-way explicit commission+exchange cost, % of order (account already in EUR)
+Broker                                               2,000     5,000    50,000   100,000   per-trade FX if CZK account
+Trading 212 (reference, automation forbidden)        0.00%     0.00%     0.00%     0.00%   +0.15 %
+IBKR Tiered, retail exchange fee (low)               2.18%     0.87%     0.09%     0.06%   +0.03 %
+IBKR Tiered, standard exchange fee (high)            2.67%     1.07%     0.11%     0.07%   +0.03 %
+IBKR Fixed                                           3.67%     1.47%     0.15%     0.07%   +0.03 %
+Lynx (IBKR), gettex/Tradegate                        1.37%     0.64%     0.20%     0.17%   n/a (not verified)
+Saxo Classic, Xetra                                  3.67%     1.47%     0.15%     0.08%   +0.25 %
+Freedom24 Smart (lower bound)                        2.45%     0.98%     0.10%     0.05%   n/a (not verified)
+eToro (commission only)                              0.00%     0.00%     0.00%     0.00%   n/a (not verified)
+
+Fixed EUR per order (for --fee-fixed in benchmark.py, CZK):
+  IBKR Tiered, retail exchange fee (low): 1.78 EUR = 43.57 CZK at 2 000 CZK order
+  IBKR Tiered, standard exchange fee (high): 2.18 EUR = 53.36 CZK at 2 000 CZK order
+  IBKR Fixed: 3.00 EUR = 73.41 CZK at 2 000 CZK order
+
+Saxo custody 0.15 % p.a. + 25 % Danish VAT = 0.1875 % p.a. of holdings (waived with securities lending)
+Lynx FX conversion: 0.005 %, minimum 125 CZK (or 5 EUR) per conversion
+  conversion of   2,000 CZK: 6.25 %
+  conversion of   5,000 CZK: 2.50 %
+  conversion of  50,000 CZK: 0.25 %
+  conversion of 100,000 CZK: 0.12 %
+IBKR manual FX: 0.20 bp, minimum USD 2 per order; auto-conversion about 0.03 %
+eToro CZK deposit by bank transfer to USD account: 1 % (fee table); CZK has no local account
