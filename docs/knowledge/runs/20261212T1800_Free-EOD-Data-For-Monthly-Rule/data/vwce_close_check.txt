@@ -1,0 +1,6 @@
+trades 2606 by tradingSystem {'RETL': 365, 'CLOB': 2241}
+fields ['instrumentIdentificationCode', 'messageId', 'price', 'priceCurrency', 'priceNotation', 'publicationDateAndTime', 'quantity', 'retail', 'rts', 'tradingDateAndTime', 'tradingSystem', 'transactionIdentificationCode', 'venueOfExecution', 'venueOfPublication']
+last CLOB trade (candidate closing auction) 2026-12-11T16:35:55.933012817Z 165 6195
+last trade of the day 2026-12-11T20:58:41.319954046Z 164.06 19 RETL
+volume 289812 VWAP 163.0336
+last trade vs candidate close: -0.57 %
