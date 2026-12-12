@@ -1,0 +1,41 @@
+
+== Lump sum, 1 year(s), 7 % gross, TER 0.14 %: explicit platform cost as % of start (final value shortfall vs frictionless) ==
+Set-up                                                               2,000       5,000      50,000     100,000
+Trading 212 (CZK account, AutoInvest or EUR wallet)                  0.34%       0.34%       0.34%       0.34%
+Revolut Standard, ETF plan (FX within EUR 1 000/month)               1.24%       0.51%       0.07%       0.05%
+Revolut Standard, ETF plan (one conversion, 1 % above limit)         1.24%       0.51%       1.19%       1.67%
+IBKR Ireland, recurring iShares buy (sale EUR 2.18)                  7.03%       2.83%       0.30%       0.16%
+XTB, CZK account (0.5 % FX each way)                                 1.09%       1.09%       1.09%       1.09%
+Portu Bronze (1.00 % a year, fund TER not added)                     1.07%       1.07%       1.07%       1.07%
+Fio e-Broker, Xetra (FX about 2.93 %)                               15.89%      10.07%       6.68%       6.53%
+
+== Lump sum, 3 year(s), 7 % gross, TER 0.14 %: explicit platform cost as % of start (final value shortfall vs frictionless) ==
+Set-up                                                               2,000       5,000      50,000     100,000
+Trading 212 (CZK account, AutoInvest or EUR wallet)                  0.39%       0.39%       0.39%       0.39%
+Revolut Standard, ETF plan (FX within EUR 1 000/month)               1.25%       0.51%       0.07%       0.05%
+Revolut Standard, ETF plan (one conversion, 1 % above limit)         1.25%       0.51%       1.42%       1.94%
+IBKR Ireland, recurring iShares buy (sale EUR 2.18)                  7.35%       2.96%       0.32%       0.17%
+XTB, CZK account (0.5 % FX each way)                                 1.24%       1.24%       1.24%       1.24%
+Portu Bronze (1.00 % a year, fund TER not added)                     3.62%       3.62%       3.62%       3.62%
+Fio e-Broker, Xetra (FX about 2.93 %)                               17.48%      11.23%       7.59%       7.44%
+
+== Lump sum, 10 year(s), 7 % gross, TER 0.14 %: explicit platform cost as % of start (final value shortfall vs frictionless) ==
+Set-up                                                               2,000       5,000      50,000     100,000
+Trading 212 (CZK account, AutoInvest or EUR wallet)                  0.62%       0.62%       0.62%       0.62%
+Revolut Standard, ETF plan (FX within EUR 1 000/month)               1.26%       0.53%       0.09%       0.06%
+Revolut Standard, ETF plan (one conversion, 1 % above limit)         1.26%       0.53%       2.52%       3.21%
+IBKR Ireland, recurring iShares buy (sale EUR 2.18)                  8.88%       3.57%       0.39%       0.22%
+XTB, CZK account (0.5 % FX each way)                                 1.97%       1.97%       1.97%       1.97%
+Portu Bronze (1.00 % a year, fund TER not added)                    18.55%      18.55%      18.55%      18.55%
+Fio e-Broker, Xetra (FX about 2.93 %)                               25.03%      16.75%      12.02%      11.83%
+
+== Size at which a fixed-cost home matches Trading 212 (1 year, own calc) ==
+Revolut Standard, ETF plan (FX within EUR 1 000/month)                7,641 CZK
+IBKR Ireland, recurring iShares buy (sale EUR 2.18)                  43,783 CZK
+
+== Monthly plan: 12 contributions of size/12 in year 1, hold to year 10 (cost % of total contributed) ==
+Set-up                                                               2,000       5,000      50,000     100,000
+Trading 212 AutoInvest (0.15 % per contribution, 0.15 % at sale)       0.60%       0.60%       0.60%       0.60%
+Revolut ETF plan (free buys, EUR 1 sale)                             1.26%       0.53%       0.09%       0.06%
+IBKR recurring (USD 2 FX per monthly conversion, EUR 2.18 sale)      52.22%      20.91%       2.13%       1.08%
+XTB investment plan, CZK account (0.5 % each way)                    1.91%       1.91%       1.91%       1.91%
