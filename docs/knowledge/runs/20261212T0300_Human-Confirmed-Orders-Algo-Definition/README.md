@@ -1,7 +1,7 @@
 # Human-confirmed orders and the definition of algorithmic trading
 
 - Run: 20261212T0300_Human-Confirmed-Orders-Algo-Definition
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: CZ regulation and taxes
 - Questions: Q-048, Q-028   Decisions: D4, D6

@@ -1,7 +1,7 @@
 # Devil's advocate: is Trading 212 the right home for the passive default and for human-confirmed orders?
 
 - Run: 20261212T0900_DA-Trading212-As-Passive-Home
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Platforms and fees
 - Questions: Q-047, Q-059, Q-060, Q-030   Decisions: D4, D1

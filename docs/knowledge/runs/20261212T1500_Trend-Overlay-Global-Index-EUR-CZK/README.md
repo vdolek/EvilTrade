@@ -1,7 +1,7 @@
 # Trend overlay on the global index in EUR and CZK
 
 - Run: 20261212T1500_Trend-Overlay-Global-Index-EUR-CZK
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Strategies
 - Questions: Q-050, Q-031   Decisions: D1, D5
@@ -269,3 +269,12 @@ run); Rink (2023) full text at https://link.springer.com/article/10.1007/s11408-
 ap Gwilym, O., Clare, A., Seaton, J., Thomas, S. (2010), "Price and momentum as robust tactical
 approaches to global equity investing", Journal of Investing; FTSE All-World month-end history
 (FTSE Russell).
+
+## Review note 2026-12-12
+
+Backtest and rolling after-tax windows re-run by the review on a fresh download (MSCI, ECB,
+Eurostat): output identical to `bt_acwi_mm_cash.txt` and `rolling_after_tax.txt`; signal uses
+month t−1, no look-ahead. Run 20261212T0900 found that orders entered in the app can be paid from
+an EUR balance without per-trade FX, so the 0.17 % cost per switch assumed here is conservative;
+at 0.35 to 0.7 round trips a year the difference is below 0.1 point a year and changes no
+conclusion.

@@ -283,3 +283,14 @@ Leads not accessed:
 ## Review note 2026-12-11
 
 Daily review [20261211T2100](../20261211T2100_Daily-Review/README.md): Verified #1, #3, #6, #7, #15 and, at random, #9 and #11: all confirmed. Trading 212 published a new version of the Invest Terms on 11.12.2026 (after this run read the 07.08.2026 version); the review re-read it: cl. 5.1 still prohibits use of the Share Dealing Services "for Algorithmic Trading purposes" and keeps the right to close the account, and the definition is unchanged. The user's answers to both questions (2026-12-11) are recorded in DECISIONS.md (U-4, U-5); D4 changed as this run proposed.
+
+## Review note 2026-12-12
+
+Analysis 2 called a design in which the user confirms every order "arguably outside the
+definition" (own inference, low). Run
+[20261212T0300](../20261212T0300_Human-Confirmed-Orders-Algo-Definition/README.md) found ESMA's
+supervisory briefing of 26 February 2026 (para. 13): a human authorising orders before submission
+"does not negate the fact that a computer algorithm has determined individual parameters". Re-read
+by the review on 2026-12-12 (confirmed). Treat a one-click approval of a program-built order as
+prohibited at Trading 212; only "the bot informs, the user sets the order and enters it" is clearly
+outside.

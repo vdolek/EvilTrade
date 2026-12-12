@@ -3,7 +3,7 @@
 Every strategy is compared with the same benchmark, at the same account sizes, with the same
 cost and tax model. Otherwise results of different runs cannot be compared.
 
-_Last updated: 2026-12-11 21:00 (daily review: verified spread values from run 20261211T1500 adopted as defaults, strategy 0.05 % → 0.02 %, benchmark 0.02 % → 0.01 %; two new "Return over time" rows from runs 20261211T0300 and T0600). Earlier 2026-12-11 (separate benchmark costs and fixed yearly costs, approved by the user). Earlier 2026-12-10 21:00 (daily review: benchmark fund chosen, verified parameter values adopted, first "Return over time" rows). Earlier 2026-12-10 (added "Return over time": estimate table and `--project`, requested
+_Last updated: 2026-12-12 21:00 (daily review: fixed data cost of end-of-day designs verified as 0 CZK, run 20261212T1800; per-trade FX 0 for app orders paid from an EUR balance on the multi-currency account, run 20261212T0900; new "Return over time" row for the trend overlay on the global index in CZK, run 20261212T1500). Earlier 2026-12-11 21:00 (daily review: verified spread values from run 20261211T1500 adopted as defaults, strategy 0.05 % → 0.02 %, benchmark 0.02 % → 0.01 %; two new "Return over time" rows from runs 20261211T0300 and T0600). Earlier 2026-12-11 (separate benchmark costs and fixed yearly costs, approved by the user). Earlier 2026-12-10 21:00 (daily review: benchmark fund chosen, verified parameter values adopted, first "Return over time" rows). Earlier 2026-12-10 (added "Return over time": estimate table and `--project`, requested
 by the user). Earlier 2026-12-10 (model: separate exemption for strategy and benchmark, scenario grid,
 bps per round trip, volatile check; requested by the user. Parameter values unchanged and
 still placeholders)._
@@ -97,6 +97,12 @@ The model, in words:
   cost, so server costs are 0.** Only paid market data or other subscriptions that a
   design really needs go into `--fixed-cost-yearly`.
   Runs report results with 0 and with the fixed costs their design actually needs.
+  **Verified 2026-12-12 (run [20261212T1800](runs/20261212T1800_Free-EOD-Data-For-Monthly-Rule/README.md)):**
+  delayed Xetra post-trade data is free under MiFIR Art. 13(2) and Delegated Regulation
+  2025/1156, and Deutsche Börse charges "No Data Fees ... for Delayed Data" when the data is not
+  commercialised; its non-display fee applies only to real-time data. End-of-day designs (monthly
+  or other low-frequency rules) therefore use `--fixed-cost-yearly 0`; the 4 770 CZK real-time
+  figure applies only to intraday designs.
 - **Tax exemption per side**: `--small-sales-exemption` applies to the benchmark (a security),
   `--active-small-sales-exemption` to the strategy (0 for derivatives and CFDs). Before
   2026-12-10 one parameter applied to both.
@@ -139,7 +145,8 @@ pessimistic case first.
 | Intraday class (about 250 round trips) | -17.6 %, 0 %, 4.2 % (pessimistic from day traders' 7 bps a day loss before costs; optimistic from market intraday momentum before costs, in futures) | about 4 % | not reported | 250 | 1 | none of the four sizes | low | [1800](runs/20261210T1800_Horizon-Viability-Small-Account/README.md) | 2026-12-10 |
 | Swing class (about 50 round trips), no documented edge | 4 %, 7 %, 9.4 % (market exposure; optimistic adds the top post-publication anomaly edge of 20 bps a month) | 20 % (assumed) | not reported | 50 | 1 | not viable at any size without a 5+ point edge | low | [1800](runs/20261210T1800_Horizon-Viability-Small-Account/README.md) | 2026-12-10 |
 | Position class (12 or fewer round trips), no documented edge | 4 %, 7 %, 9.4 % (as above) | 20 % (assumed) | not reported | 12 | 1 | cost-feasible at all sizes at Trading 212, at IBKR from about 50 000 CZK; trails the benchmark without a 1 to 5 point edge | low | [1800](runs/20261210T1800_Horizon-Viability-Small-Account/README.md) | 2026-12-10 |
-| Trend-timing overlay on the benchmark ETF (10-month SMA or 12-month momentum, long/cash) | 5.0 %, 6.4 %, 7.5 % against the 7 % scenario (post-publication shortfall about 2 points; century shortfall about 0.6 points; optimistic +0.5 not seen in data) | about 11 % (two thirds of the market's) | about half of the index's (US backtests 18 % to 43 % against 50 % to 84 %) | 1 to 2 | 1 | all four sizes at Trading 212; at 100 000 CZK any exit after a gain hits the 100 000 CZK gross-proceeds cliff; forfeits the 3-year exemption | low (return), medium (drawdown benefit) | [20261211T0300](runs/20261211T0300_Low-Turnover-Rule-vs-BuyHold/README.md) | 2026-12-11 |
+| Trend-timing overlay, US evidence (10-month SMA or 12-month momentum, long/cash; superseded for this user by the next row) | 5.0 %, 6.4 %, 7.5 % against the 7 % scenario (post-publication shortfall about 2 points; century shortfall about 0.6 points; optimistic +0.5 not seen in data) | about 11 % (two thirds of the market's) | about half of the index's (US backtests 18 % to 43 % against 50 % to 84 %) | 1 to 2 | 1 | all four sizes at Trading 212; at 100 000 CZK any exit after a gain hits the 100 000 CZK gross-proceeds cliff; forfeits the 3-year exemption | low (return), medium (drawdown benefit) | [20261211T0300](runs/20261211T0300_Low-Turnover-Rule-vs-BuyHold/README.md) | 2026-12-11 |
+| Trend-timing overlay on the benchmark ETF, global index in CZK (10-month SMA or 12-month momentum, long/cash, CZK account) | 4.2 %, 6.2 %, 7.7 % against the 7 % scenario (pessimistic from the post-2009 shortfall of 3 to 4 points, base from the 10-year rolling median and the US century figure, optimistic from the full 2000 to 2026 sample's advantage halved) | about 10 % (index about 12 % to 15 %) | 16 % to 21 % in a deep bear market (index 54 % to 64 % in CZK, 2000 to 2009); no smaller than the index's in mild or fast declines (2018, 2020, 2022) | 0.35 to 0.7 | 1 | all four sizes at Trading 212; at 100 000 CZK multi-exit years can cross the 100 000 CZK gross-proceeds cliff; usually forfeits the 3-year exemption | low (return), low to medium (drawdown benefit, one deep-bear episode in the sample) | [20261212T1500](runs/20261212T1500_Trend-Overlay-Global-Index-EUR-CZK/README.md), [20261211T0300](runs/20261211T0300_Low-Turnover-Rule-vs-BuyHold/README.md) | 2026-12-12 |
 | Long-only factor or ML stock-selection tilt | 6.0 %, 7.0 %, 8.8 % (market minus 1 point after listing; net anomaly edge about 0; optimistic adds the strongest post-publication anomaly) | about 20 % (assumed) | ML portfolios 31 % to 70 % (long-short, gross) | about 6 | 1 | trails the benchmark in the pessimistic and base case at every size | low | [20261211T0600](runs/20261211T0600_Strategy-Types-OOS-Evidence/README.md) | 2026-12-11 |
 
 Illustrative projection (run 1800, `data/projection_setB.txt`, Trading 212 without per-trade
@@ -159,6 +166,14 @@ simulated paths above the benchmark: trend overlay 26 % / 41 % / 53 % (16 % / 28
 100 000 CZK), tilt 35 % / 42 % / 52 %. The tool treats the benchmark as riskless, so the trend
 overlay's one real benefit (about half the drawdown) does not show here.
 
+Illustrative projection for the global-index overlay in CZK (run 20261212T1500,
+[`projection_trend_global_czk_rt1.txt`](runs/20261212T1500_Trend-Overlay-Global-Index-EUR-CZK/data/projection_trend_global_czk_rt1.txt),
+1 round trip a year, per-trade FX 0.15 %, 10 years, pessimistic / base / optimistic, low
+confidence): 2 000 CZK becomes 2 912 / 3 524 / 4 056 CZK against 3 867 CZK; 100 000 CZK becomes
+138 461 / 163 465 / 184 808 CZK against 193 358 CZK. Share of simulated paths above the
+benchmark 14 % / 34 % / 53 % (8 % / 21 % / 39 % at 100 000 CZK). The tool taxes the active
+account every year, which overstates the tax of a rule that trades about once in two years.
+
 ## Parameters
 
 Values marked **verified** were checked from primary sources by a reviewed run; the others
@@ -175,7 +190,7 @@ are still placeholders, and no conclusion may rely on them. The defaults of
 | Half bid-ask spread, benchmark | `--bench-half-spread-pct` | 0.01 % | verified: VWCE Xetra Liquidity Measure 2.18 bps per round trip in October 2026 (range 2.14 to 3.58 in 2026), i.e. about 0.011 % to 0.018 % per side; one purchase, so the value hardly matters | as above, run 1500 (earlier 0.02 % from the 2025 average of the 20 most liquid ETFs, run 20261210T1500) |
 | Fee and FX per benchmark order | `--bench-fee-fixed`, `--bench-fee-pct`, `--bench-trade-fx-pct` | 0, 0 %, 0 % | verified (Trading 212, VWCE bought in EUR) | runs 0900, 1500 |
 | Fixed yearly costs, strategy | `--fixed-cost-yearly` | 0 CZK | default 0; set per design (see the model above) | run 1800 |
-| FX cost per trade side | `--trade-fx-pct` | 0 % | verified when the instrument's currency equals the account's primary currency. **A Trading 212 API bot on a CZK account trading EUR or USD instruments pays 0.15 % per side: use 0.0015** | [Trading 212 API](https://docs.trading212.com/api), 2026-12-10, run 1800 |
+| FX cost per trade side | `--trade-fx-pct` | 0 % | verified when the instrument's currency equals the account's primary currency. **A Trading 212 API bot on a CZK account trading EUR or USD instruments pays 0.15 % per side: use 0.0015** (also Pies and AutoInvest). Orders entered in the app and paid from an EUR balance of the multi-currency CZK account pay no per-trade FX: use 0 (one 0.15 % conversion into EUR is then a deposit cost, `--fx-pct`) | [Trading 212 API](https://docs.trading212.com/api), 2026-12-10, run 1800; [multi-currency account](https://helpcentre.trading212.com/hc/en-us/articles/11669719976093), 2026-12-12, run [20261212T0900](runs/20261212T0900_DA-Trading212-As-Passive-Home/README.md) |
 | FX cost on deposit and withdrawal | `--fx-pct` | 0.15 % | verified (Trading 212: spot + 0.15 %) | [Trading 212 FX fee](https://helpcentre.trading212.com/hc/en-us/articles/360018909758-What-is-the-FX-Fee-Invest-ISA), 2026-12-10, runs 0900, 1500 |
 | Income tax rate on gains | `--tax-rate` | 15 % | verified (23 % only on the part of the tax base above 36 times the average wage) | [Act 586/1992 s. 16(1)](https://www.zakonyprolidi.cz/cs/1992-586), version 157, tax years 2026 and 2027, run 0600 |
 | Time test: holding period for exemption | `--time-test-years` | 3 years | verified (law says "exceeds 3 years": sell at least one day after the third anniversary; crypto the same) | s. 4(1)(u), (zk), run 0600 |

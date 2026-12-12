@@ -1,7 +1,7 @@
 # Free end-of-day data for a monthly rule
 
 - Run: 20261212T1800_Free-EOD-Data-For-Monthly-Rule
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Backtesting and data
 - Questions: Q-017   Decisions: D4, D1, D6

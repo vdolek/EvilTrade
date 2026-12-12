@@ -1,7 +1,7 @@
 # Minimal safe architecture for a low-frequency, human-confirmed bot
 
 - Run: 20261212T1200_Minimal-Safe-Bot-Architecture
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Infrastructure
 - Questions: Q-024, Q-023   Decisions: D4, D6
@@ -283,3 +283,11 @@ conclusion.
 Leads not accessed: EUR-Lex original of Regulation 2017/589 (HTTP 202 / WAF challenge); full text
 of Parasuraman and Manzey 2010 (TU Berlin repository, not opened); press reports on the 3Commas
 API key leak (not trusted sources, used only as context in the Self-check).
+
+## Review note 2026-12-12
+
+Key finding 6: both quotes confirmed ("Two Factor Authentication (2FA) is required for all
+users", "the API does not support account management"), but the IBKR page says the latter in the
+context of which 2FA methods the API supports. "An API session cannot move money" is an inference
+from it, not a statement of the page; the review records the row as partly confirmed and the
+inference as low confidence.

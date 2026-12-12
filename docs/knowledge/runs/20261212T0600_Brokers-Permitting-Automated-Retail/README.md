@@ -1,7 +1,7 @@
 # Brokers that permit fully automated retail trading, and their cost per order size
 
 - Run: 20261212T0600_Brokers-Permitting-Automated-Retail
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Platforms and fees
 - Questions: Q-049, Q-039   Decisions: D4, D1
