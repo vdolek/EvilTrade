@@ -1,0 +1,4 @@
+Full sample      avg carry i_CZK - i_foreign +0.68 pp/yr; currency return of the index basket in CZK -1.95 %/yr
+After mid-2009   avg carry i_CZK - i_foreign +0.89 pp/yr; currency return of the index basket in CZK +0.49 %/yr
+Last 10 years    avg carry i_CZK - i_foreign +1.22 pp/yr; currency return of the index basket in CZK -1.52 %/yr
+Latest rates (202611): CZ 1m 4.02 %, Euribor 1m 2.47 %, US 3m T-bill 4.12 %; carry at w_usd 0.6 = +0.56 pp; CZK minus EUR +1.55 pp

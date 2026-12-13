@@ -1,0 +1,40 @@
+
+Full sample: 200101 to 202611 (311 months), w_usd=0.6
+variant                               CAGR     vol   maxDD  worst12m
+Unhedged (CZK, OCF 0.14%)             4.90   13.99   57.42    -42.40
+CZK-hedged approx (TER 0.40%)         7.44   13.97   50.51    -42.17
+EUR-hedged held in CZK (TER 0.40%)    4.96   13.73   49.50    -45.57
+Local-currency index (no cost)        7.13   14.00   50.95    -42.78
+corr(local equity, USD/CZK change) = -0.36; USD/CZK vol 11.36 %
+corr(local equity, EUR/CZK change) = -0.22; EUR/CZK vol 5.12 %
+12 worst local-equity months: mean USD/CZK change +0.76 %, mean EUR/CZK change -0.25 %
+
+After mid-2009: 200907 to 202611 (209 months), w_usd=0.6
+variant                               CAGR     vol   maxDD  worst12m
+Unhedged (CZK, OCF 0.14%)            11.99   11.68   15.60    -15.57
+CZK-hedged approx (TER 0.40%)        12.15   12.77   19.74    -12.95
+EUR-hedged held in CZK (TER 0.40%)   10.20   11.84   24.46    -20.30
+Local-currency index (no cost)       11.60   12.79   21.74    -16.24
+corr(local equity, USD/CZK change) = -0.49; USD/CZK vol 10.64 %
+corr(local equity, EUR/CZK change) = -0.39; EUR/CZK vol 4.43 %
+12 worst local-equity months: mean USD/CZK change +3.62 %, mean EUR/CZK change +1.13 %
+
+Last 10 years: 201612 to 202611 (120 months), w_usd=0.6
+variant                               CAGR     vol   maxDD  worst12m
+Unhedged (CZK, OCF 0.14%)            10.36   12.15   15.60    -15.57
+CZK-hedged approx (TER 0.40%)        13.14   13.50   19.74    -12.95
+EUR-hedged held in CZK (TER 0.40%)    9.55   12.25   24.46    -20.30
+Local-currency index (no cost)       12.22   13.55   21.74    -16.24
+corr(local equity, USD/CZK change) = -0.49; USD/CZK vol 9.16 %
+corr(local equity, EUR/CZK change) = -0.45; EUR/CZK vol 4.31 %
+12 worst local-equity months: mean USD/CZK change +1.56 %, mean EUR/CZK change +0.69 %
+
+Maximum drawdown by episode (month end, %):
+  Dot-com 2001-03        unhedged  51.0  CZK-hedged  38.1  EUR-hedged  46.6
+  GFC 2007-09            unhedged  46.5  CZK-hedged  50.5  EUR-hedged  48.0
+  2011                   unhedged  12.4  CZK-hedged  17.3  EUR-hedged  15.6
+  2015-16                unhedged  13.9  CZK-hedged  12.1  EUR-hedged  13.5
+  2018 Q4                unhedged  11.5  CZK-hedged  12.5  EUR-hedged  13.1
+  Covid 2020             unhedged  13.3  CZK-hedged  19.7  EUR-hedged  14.1
+  2022                   unhedged  14.7  CZK-hedged  19.0  EUR-hedged  23.4
+  2025 tariffs           unhedged  12.8  CZK-hedged   5.6  EUR-hedged   6.8

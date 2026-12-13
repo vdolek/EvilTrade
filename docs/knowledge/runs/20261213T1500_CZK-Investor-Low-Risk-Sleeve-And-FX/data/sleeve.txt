@@ -1,0 +1,24 @@
+
+Full sample (311 months)          CAGR    vol   maxDD
+  CZK cash (CZ 1m rate)          2.37   0.56   0.00
+  EUR money market in CZK       -0.09   5.14  18.63
+  70/30 equity + CZK cash        4.36   9.77  39.10
+  70/30 equity + EUR MMF         3.59  10.23  43.07
+  100 % equity unhedged          4.90  13.99  57.42
+  corr(equity, EUR MMF in CZK) = +0.21
+
+After mid-2009 (209 months)          CAGR    vol   maxDD
+  CZK cash (CZ 1m rate)          2.03   0.63   0.00
+  EUR money market in CZK        0.15   4.47  18.11
+  70/30 equity + CZK cash        9.07   8.17  10.40
+  70/30 equity + EUR MMF         8.48   8.41  12.58
+  100 % equity unhedged         11.99  11.68  15.60
+  corr(equity, EUR MMF in CZK) = +0.09
+
+Last 10 years (120 months)          CAGR    vol   maxDD
+  CZK cash (CZ 1m rate)          3.08   0.69   0.00
+  EUR money market in CZK       -0.29   4.39  15.35
+  70/30 equity + CZK cash        8.29   8.50   9.30
+  70/30 equity + EUR MMF         7.25   8.56  12.58
+  100 % equity unhedged         10.36  12.15  15.60
+  corr(equity, EUR MMF in CZK) = -0.03
