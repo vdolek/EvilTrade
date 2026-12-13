@@ -1,0 +1,61 @@
+MSCI ACWI net in CZK, 0.17 % per switch side, TER 0.14 %, cash = CZ 1M rate, no tax
+data months: 199901..202611
+
+Full sample 2000-01..2026-11
+variant             CAGR   maxDD   vs BH
+BH                 4.48%   63.8%   +0.00
+SMA10              7.05%   16.7%   +2.57
+PANIC25_6m         5.05%   50.4%   +0.57
+PANIC25_12m        7.75%   36.7%   +3.27
+PANIC25_sma        6.35%   47.4%   +1.87
+PANIC25_peak       4.44%   29.2%   -0.04
+PANIC25_never      1.27%   29.2%   -3.21
+PANIC35_6m         5.31%   58.6%   +0.84
+PANIC35_12m        6.91%   36.6%   +2.43
+PANIC35_sma        4.85%   58.6%   +0.38
+PANIC35_peak       3.72%   36.6%   -0.76
+PANIC35_never      0.84%   36.6%   -3.64
+PANIC45_6m         4.94%   55.6%   +0.46
+PANIC45_12m        4.49%   55.7%   +0.02
+PANIC45_sma        4.94%   55.7%   +0.46
+PANIC45_peak       3.04%   49.5%   -1.43
+PANIC45_never     -0.14%   49.5%   -4.62
+
+After mid-2009 (2009-06..2026-11)
+variant             CAGR   maxDD   vs BH
+BH                12.03%   15.8%   +0.00
+SMA10              8.98%   16.7%   -3.05
+PANIC25_6m        12.03%   15.8%   +0.00
+PANIC25_12m       12.03%   15.8%   +0.00
+PANIC25_sma       12.03%   15.8%   +0.00
+PANIC25_peak      12.03%   15.8%   +0.00
+PANIC25_never     12.03%   15.8%   +0.00
+PANIC35_6m        12.03%   15.8%   +0.00
+PANIC35_12m       12.03%   15.8%   +0.00
+PANIC35_sma       12.03%   15.8%   +0.00
+PANIC35_peak      12.03%   15.8%   +0.00
+PANIC35_never     12.03%   15.8%   +0.00
+PANIC45_6m        12.03%   15.8%   +0.00
+PANIC45_12m       12.03%   15.8%   +0.00
+PANIC45_sma       12.03%   15.8%   +0.00
+PANIC45_peak      12.03%   15.8%   +0.00
+PANIC45_never     12.03%   15.8%   +0.00
+
+Rolling 10-year windows (monthly starts), at most one panic per window
+variant          windows  median vs BH     p10     p90  share trailing BH  panicked in  median if panicked  trailing if panicked
+SMA10                203         +0.43   -4.27   +8.85                50%            -                   -                     -
+PANIC25_6m           203         +0.00   +0.00   +0.93                 5%      104/203               +0.89                   11%
+PANIC25_12m          203         +0.00   +0.00   +4.38                 5%      104/203               +4.31                   10%
+PANIC25_sma          203         +0.00   +0.00   +3.38                 6%      104/203               +3.33                   12%
+PANIC25_peak         203         +0.00   -2.13   +0.00                42%      104/203               -2.09                   83%
+PANIC25_never        203         +0.00   -6.57   +1.95                38%      104/203               -3.39                   74%
+PANIC35_6m           203         +0.00   +0.00   +2.22                 7%       96/203               +2.19                   15%
+PANIC35_12m          203         +0.00   +0.00   +1.93                 7%       96/203               +1.90                   15%
+PANIC35_sma          203         +0.00   -0.04   +1.92                11%       96/203               +1.90                   23%
+PANIC35_peak         203         +0.00   -3.88   +0.00                38%       96/203               -3.82                   80%
+PANIC35_never        203         +0.00   -7.38   +0.79                36%       96/203               -4.58                   77%
+PANIC45_6m           203         +0.00   -0.07   +0.00                37%       94/203               -0.07                   81%
+PANIC45_12m          203         +0.00   -1.24   +0.00                41%       94/203               -1.22                   89%
+PANIC45_sma          203         +0.00   -0.04   +0.00                41%       94/203               -0.04                   89%
+PANIC45_peak         203         +0.00   -5.73   +0.00                41%       94/203               -5.63                   89%
+PANIC45_never        203         +0.00   -9.07   +0.00                41%       94/203               -6.24                   89%
