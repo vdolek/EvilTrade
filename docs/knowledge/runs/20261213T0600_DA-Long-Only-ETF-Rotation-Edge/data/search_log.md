@@ -1,0 +1,34 @@
+# Search log, run 20261213T0600_DA-Long-Only-ETF-Rotation-Edge
+
+All searches and lookups on 2026-12-13 (Europe/Prague). "Used" = cited in the README.
+
+| # | Query or URL | What it returned | Used / rejected, why |
+|---|--------------|------------------|----------------------|
+| 1 | WebSearch: Asness Moskowitz Pedersen 2013 "Value and Momentum Everywhere" Journal of Finance country equity indices | EconPapers record, Pedersen's NYU PDF, Scribd and NBER drafts | Used [1] via the NYU PDF (published version, JF header and page numbers). Scribd and NBER drafts rejected (drafts, third-party copies) |
+| 2 | https://pages.stern.nyu.edu/~lpederse/papers/ValMomEverywhere.pdf (curl + pdftotext) | Full text, 57 pages, Table I Panel B, data section A.2 | Used [1] |
+| 3 | WebSearch: dual momentum out-of-sample performance after publication Antonacci | Price Action Lab blog, Quantified Strategies, Scribd copy of Antonacci, Benzinga, core.ac.uk theses | All rejected: blogs, vendor material (Antonacci sells the strategy), affiliate sites, or theses; no peer-reviewed post-publication test found (counter-evidence search, no qualifying hit either way) |
+| 4 | WebSearch: country ETF momentum rotation out-of-sample net of transaction costs journal | Andreu, Swinkels, Tjong-A-Tjoe (FMPM 2013); Zaremba and Andreu "Paper profits or real money?" (IRFA 2018); Quantpedia | Used [3], [2]; Quantpedia rejected (secondary summary site) |
+| 5 | https://repub.eur.nl/pub/76761 | Record with abstract of Andreu et al. 2013 | Used [3] (abstract only) |
+| 6 | https://zaguan.unizar.es/record/130945 and /files/texto_completo.pdf | Accepted manuscript of Zaremba and Andreu, IRFA 2018 (DOI 10.1016/j.irfa.2018.01.007), 39 pages | Used [2] (author institution repository, full text) |
+| 7 | WebSearch: tactical asset allocation momentum underperformance since 2010 out-of-sample GTAA Faber evaluation journal | Blitz and van Vliet ERIM report, Concretum substack, Canadian Couch Potato, TradingView | Used [4] (Blitz and van Vliet); substack, blog and TradingView rejected (not trusted sources). Counter-evidence search: no peer-reviewed post-2010 GTAA evaluation found |
+| 8 | https://repub.eur.nl/pub/12598 and ERS-2008-033-F&A.pdf | ERIM working paper, full text | Used [4] (working paper) |
+| 9 | WebSearch: country momentum equity indices weakened recent decades post-publication decline study | Southampton long-run reversal paper, other country-anomaly papers | Rejected: about long-run reversal, not momentum; no direct post-publication study of country momentum found (counter-evidence search) |
+| 10 | WebSearch: Geczy Samonov "Two centuries of multi-asset momentum" | SSRN record, Alpha Architect blog, Wharton slide deck | Wharton PDF opened (#11); SSRN not tried (403 from container per project notes); blog rejected |
+| 11 | https://knowledge.wharton.upenn.edu/.../2017-11-03-two-centuries-of-value-and-momentum-everywhere-2.pdf | 6-page slide deck, table of long-short premia | Rejected: slides, no methods; listed as lead |
+| 12 | WebSearch: tactical asset allocation strategies out-of-sample data mining multiple testing GTAA backtests overfitting | Aalto thesis, Springer JAM paper (market timing data-mining bias), Bailey et al. 2014, arXiv | JAM paper tried (#18); Bailey et al. tried (#13); theses rejected (not peer-reviewed) |
+| 13 | https://www.ams.org/notices/201405/rnoti-p458.pdf | HTML page instead of PDF | Not accessible; deflated Sharpe and overfitting already covered by reviewed run 20261211T0900 |
+| 14 | WebSearch: Baltussen Swinkels van Vliet "Global factor premiums" JFE 2021 | EconPapers, SSRN, repub.eur.nl, Alpha Architect | Used [5] via repub.eur.nl/pub/133359 (abstract only; no PDF link on the page) |
+| 15 | WebSearch: Faber "A Quantitative Approach to Tactical Asset Allocation" 2013 update | Scribd and Docsity copies, blog posts, Inderscience critique (paywalled) | Rejected: copies on file-sharing sites, author is a fund manager (vendor material for profitability); lead: Marmi et al. 2013 (IJCEE), not accessed |
+| 16 | WebSearch: relative strength global equity regions ETF rotation ... 2010-2024 underperformed MSCI ACWI | AllianceBernstein note, 247wallst, MSCI documents | Rejected: market commentary; motivated own backtest instead |
+| 17 | WebSearch (extended): "dual momentum" OR "relative momentum" US versus international equities peer-reviewed 2019-2022 | GitHub backtest, Newfound index methodology, Antonacci blogs, quanterlab, arXiv | Rejected: no peer-reviewed tests; blogs and vendor pages. Note: one unvetted site claims the international leg of dual momentum cost 1.4 to 3.2 points a year after 2008; consistent with own backtest but not used as evidence |
+| 18 | https://link.springer.com/article/10.1057/jam.2014.25 | Page blocked or empty metadata | Not accessible; lead |
+| 19 | MSCI indexmaster service (app2.msci.com), codes 892400, 984000, 990500, 939200, 991400, 891800, NETR, EUR and USD, month-end | Index levels 2000-12 to 2026-11 | Used [6]; raw data not committed (MSCI terms). Code 990700 first tried for Pacific ex Japan was wrong (search #20), replaced by 991400 |
+| 20 | WebSearch: MSCI index code 990700 "Pacific ex Japan" | MSCI pages show Pacific ex Japan is 991400 | Used to fix the code; identity of all codes checked by calendar-year USD returns (rotation_backtest.txt) |
+| 21 | WebSearch: msci.com index pages for 984000, 939200, 990500, 891800 | No hit; msci.com pages answer with a bot challenge | Codes verified instead by 2008/2013/2017/2022 USD returns matching the known index behaviour (own check, see Self-check) |
+| 22 | ECB data API EXR M.CZK.EUR.SP00.E | CZK per EUR, end of period, 1999-01 to 2026-11 | Used [7] |
+| 23 | Eurostat irt_st_m M.IRT_M1.CZ | CZ 1-month money-market rate | Used [8] |
+| 24 | iShares product pages 264659 (EM IMI) and 253743 (Core S&P 500), raw HTML | TER 0.18 and 0.07 | Used [9] |
+| 25 | WebSearch: ishares.com Core MSCI Pacific ex-Japan / Japan IMI / Europe | iShares and BlackRock factsheet PDFs for CPXJ, justETF and others | Used [10] (iShares factsheet PDF); justETF etc. rejected (secondary) |
+| 26 | Self-check counter-evidence search, see README "Self-check" | see below | see below |
+| 26 | Self-check WebSearch (extended): industry or country momentum ETFs long-only outperformance after 2010 out-of-sample, JPM / FAJ | AQR JPM "Fact, Fiction and Momentum Investing" (US stocks), Geczy-Samonov SSRN copies (smallake.kr, ICPSR), Hanauer conference paper, blog and Quantpedia summaries | No qualifying post-2010 long-only country or region evidence found. AQR paper is about US single stocks (not this question). Geczy-Samonov country-momentum long-short figure (0.88 % a month, 1800-2014) seen only in a search summary; ICPSR link returned HTML, smallake.kr is a file-sharing copy: not used, listed as lead |
+| 27 | https://bibliography.icpsr.umich.edu/.../170348/fileDownload | HTML page, not the PDF | Not accessible |
