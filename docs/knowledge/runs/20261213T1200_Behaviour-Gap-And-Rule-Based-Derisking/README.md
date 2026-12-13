@@ -1,7 +1,7 @@
 # Behaviour gap of low-frequency index investors and rule-based de-risking
 
 - Run: 20261213T1200_Behaviour-Gap-And-Rule-Based-Derisking
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Risk management
 - Questions: Q-052, Q-034   Decisions: D1, D6

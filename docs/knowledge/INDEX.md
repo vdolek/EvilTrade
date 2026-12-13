@@ -9,7 +9,7 @@ Related: [DECISIONS.md](DECISIONS.md) (key decisions and their status) ·
 [BENCHMARK.md](BENCHMARK.md) (standard benchmark and cost model) ·
 [open-questions.md](open-questions.md) (backlog).
 
-_Last updated: 2026-12-12 (review [20261212T2100](runs/20261212T2100_Daily-Review/README.md), day 3, 6 runs reviewed; total 18)._
+_Last updated: 2026-12-13 (review [20261213T2100](runs/20261213T2100_Daily-Review/README.md), day 4, 6 runs reviewed; total 24)._
 
 Run links: [0300] = [20261210T0300_Retail-Trader-Base-Rates](runs/20261210T0300_Retail-Trader-Base-Rates/README.md),
 [0600] = [20261210T0600_CZ-Tax-Trading-Gains](runs/20261210T0600_CZ-Tax-Trading-Gains/README.md),
@@ -28,7 +28,13 @@ day 3: [12/0300] = [20261212T0300_Human-Confirmed-Orders-Algo-Definition](runs/2
 [12/0900] = [20261212T0900_DA-Trading212-As-Passive-Home](runs/20261212T0900_DA-Trading212-As-Passive-Home/README.md),
 [12/1200] = [20261212T1200_Minimal-Safe-Bot-Architecture](runs/20261212T1200_Minimal-Safe-Bot-Architecture/README.md),
 [12/1500] = [20261212T1500_Trend-Overlay-Global-Index-EUR-CZK](runs/20261212T1500_Trend-Overlay-Global-Index-EUR-CZK/README.md),
-[12/1800] = [20261212T1800_Free-EOD-Data-For-Monthly-Rule](runs/20261212T1800_Free-EOD-Data-For-Monthly-Rule/README.md).
+[12/1800] = [20261212T1800_Free-EOD-Data-For-Monthly-Rule](runs/20261212T1800_Free-EOD-Data-For-Monthly-Rule/README.md);
+day 4: [13/0300] = [20261213T0300_Partial-Overlay-vs-Static-Mix](runs/20261213T0300_Partial-Overlay-vs-Static-Mix/README.md),
+[13/0600] = [20261213T0600_DA-Long-Only-ETF-Rotation-Edge](runs/20261213T0600_DA-Long-Only-ETF-Rotation-Edge/README.md),
+[13/0900] = [20261213T0900_Fractional-ETF-Holdings-CZ-Tax](runs/20261213T0900_Fractional-ETF-Holdings-CZ-Tax/README.md),
+[13/1200] = [20261213T1200_Behaviour-Gap-And-Rule-Based-Derisking](runs/20261213T1200_Behaviour-Gap-And-Rule-Based-Derisking/README.md),
+[13/1500] = [20261213T1500_CZK-Investor-Low-Risk-Sleeve-And-FX](runs/20261213T1500_CZK-Investor-Low-Risk-Sleeve-And-FX/README.md),
+[13/1800] = [20261213T1800_Manual-Entry-Delay-Cost-And-Safeguards](runs/20261213T1800_Manual-Entry-Delay-Cost-And-Safeguards/README.md).
 
 ## Platforms and fees
 
@@ -42,6 +48,7 @@ day 3: [12/0300] = [20261212T0300_Human-Confirmed-Orders-Algo-Definition](runs/2
 - Trading 212 API in practice: market, limit, stop and stop-limit orders, fractions by quantity only, market-order endpoint not idempotent, rate limits far above 12 trades a year, demo environment for paper trading; primary currency fixed at opening, one account per client. **high** [11/1200], [11/0900]
 - Execution: Trading 212's internaliser fills "no worse than" the reference best bid/ask, adds no spread and takes no payment for order flow (banned EU-wide since 1 July 2026); execution quality does not separate Trading 212 from IBKR for a liquid ETF; FX and minimum fees do. **high** for the policy, **medium** for comparisons [11/1500]
 - XTB switched its API off on 14 March 2025; Degiro's client agreement forbids algorithmic trading and automated tools (medium, source not re-accessible at review); Fio adds about 3 % FX per conversion. None of them suits a bot. **high / medium** [0900]
+- Trading 212 custody has moved from Trading 212 Markets Ltd to Trading 212 EU GmbH, now "the sole provider of the custody services" (German EdW, 90 % up to EUR 20 000); Czech clients still contract with Markets Ltd (Cyprus ICF, same cover). Uninvested cash earns interest (bank deposits, money-market funds only with consent), paid gross to non-Cypriot residents; the CZK rate was not readable from a primary page (Q-082). IBKR offers fractions on all platforms except its API. **high** [13/1500], [13/0900]
 - Client-asset protection is similar: Trading 212 Markets Ltd (Cyprus ICF), IBKR Ireland (Irish ICS) 90 % up to EUR 20 000, XTB (Polish KDPW) 100 % to EUR 3 000 and 90 % above, at most EUR 20 100; all user sizes are far below the caps; payouts take months to over a year. XTB's own risk declaration says fractional rights are not protected in its bankruptcy: avoid XTB fractions. **high** for scheme terms, **medium** for XTB fractions (2023 document) [11/1800]
 - Interactive Brokers has the most complete API and becomes cost-competitive from about 50 000 CZK (Tiered 0.05 %, min. EUR 1.25); market data is switched off below USD 500 of equity, real-time Xetra L1 costs EUR 16.25 a month (re-checked 2026-12-12). **high** [0900], [1800], [12/0600]
 - Crypto venues with an API charge 0.40 % to 0.80 % per side at retail volume, several times a Trading 212 trade. **high** (Kraken), **medium** (Coinmate) [0900]
@@ -53,6 +60,7 @@ day 3: [12/0300] = [20261212T0300_Human-Confirmed-Orders-Algo-Definition](runs/2
 - Since 1 July 2026 only MiCA-authorised providers may serve Czech crypto clients (11 domestic CASPs authorised). **high** [1200]
 - Horizon: intraday is not viable at any of the four sizes (round-trip cost 10 to 40 bps at Trading 212 against about 1.7 bps a day gross for the best documented intraday effect); swing (about 50 round trips) needs 12 % to 28 % gross against a 7 % benchmark; position (12 or fewer) is cost-feasible but needs a real 1 to 5 point yearly edge. **medium** for "intraday not viable", **low** for the edge sizes [1800]
 - Spread is no longer a material cost for VWCE: Xetra liquidity measure 2.14 to 3.58 bps per round trip (EUR 100 000) in 2026, about 0.01 % to 0.02 % per side for small orders; regulator studies find 1 to 12 bps extra on PFOF venues. On a CZK account FX (0.15 % per side) is 5 to 15 times the spread. **high** (Xetra data), **low** (transfer to Trading 212 fills, unmeasured) [11/1500]
+- For a CZK investor, currency hedging does not lower risk: the koruna weakens when world equities fall (correlation −0.36, −0.49 after 2009); an approximate CZK-hedged world index had the same volatility over 2001 to 2026 and deeper drawdowns in 2011, 2020 and 2022; its higher past return was koruna appreciation. Keep VWCE unhedged (peer-reviewed support: currencies that fall with equities make hedging riskier). The low-risk part of a mix belongs in CZK: an EUR money-market fund returned about 0 % a year in CZK with an 18.6 % drawdown; no CZK money-market or bond UCITS ETF was found (CZK fund outside Trading 212: 0.72 % a year). Cheapest all-world UCITS ETF: Amundi Prime All Country World, 0.07 % plus 0.05 % transaction costs. **low** (own backtest), **medium** (literature), **high** (fund facts) [13/1500]
 - Fixed yearly costs of a server (about 1 950 CZK) and real-time Xetra data (about 4 770 CZK) exceed a 2 000 CZK account. **high** for the numbers [1800]. The user runs the bot on own infrastructure (server cost 0, DECISIONS.md); real-time data is needed only for intraday designs, end-of-day data is free ([12/1800]).
 
 ## Strategies (rule-based, statistical, ML, LLM)
@@ -63,13 +71,17 @@ day 3: [12/0300] = [20261212T0300_Human-Confirmed-Orders-Algo-Definition](runs/2
 - Default for D1: a retail bot should be assumed to underperform the ETF benchmark until a live net-of-cost record shows otherwise. **medium** [0300], [1800]
 - Low-turnover timing of one equity index (10-month SMA, 12-month time-series momentum, volatility targeting) has no reliable return edge over buy and hold: about −0.4 to −0.7 points a year over a century of US data and −1.8 to −2.0 points after publication (2007 to 2026); it roughly halves the maximum drawdown. Real-time volatility management does not beat the market (Sharpe 0.42 vs 0.46). A risk choice, not an edge. **medium** (return), **medium** (drawdown) [11/0300] (devil's advocate; the passive lean survived)
 - On the benchmark's own index (MSCI ACWI net, month-end, in EUR and CZK, 2000 to 2026) the same rules beat buy and hold over the whole sample (+1.4 to +2.6 points a year, t below 1) only because of the 2000 to 2009 bear markets; after mid-2009 they trailed by 3 to 4 points a year (CZK); after costs and Czech tax they ended ahead in about 30 % of 3-year, 37 % of 5-year and half of 10-year windows. Maximum drawdown 16 % to 20 % against 54 % to 64 %, but no smaller after 2009. International studies agree that single-index timing lost its edge after costs and in recent years. Realistic cost about 1 to 3 points a year. **low** (own backtest, re-run by the review), **medium** (literature) [12/1500]
+- Long-only rotation across regional ETFs (devil's advocate against "no type has a reachable edge"; the lean survived): country and asset-class momentum is well documented but long-short, in-sample (to 2007 to 2011) and across 18 to 42 markets; long-only monthly country-ETF momentum lost money after real spreads, annual rebalancing helped mainly in small and emerging markets. On five MSCI regions in CZK, 0 of 16 variants beat MSCI ACWI after 2009 (median −3.9 points a year); the cash filter, not the rotation, gave the drawdown benefit. **medium** (literature), **low** (own backtest) [13/0600]
+- Ways to cut the drawdown, global index in CZK 2000 to 2026: a **static mix** (80/20 or 70/30 with CZK cash, yearly rebalancing) cuts every decline by a fixed share at a cost known in advance (about 0.15 to 0.5 points a year over the full sample, 2 to 4 after 2009; forward about 0.7 to 1.3 points for 80/20 at CZK rates of 4 % to 0.3 %) and is almost tax-free; a **50/50 partial overlay** reaches the same worst drawdown as 60/40 (about 35 % vs 64 %) at a median rolling after-tax cost of 0 to 0.8 points against 2.2 to 2.5, but only in slow deep bears (deeper than the index in 2015-16 and 2018); the full overlay is dominated by the partial one. **low** (own backtest, reproduced by the review) [13/0300]
+- A daily-checked 200-day rule does not beat the month-end 10-month rule: 1.7 to 6.6 switches a year, 1 to 2 points a year less, no smaller drawdown; peer-reviewed S&P 500 evidence also favours month-end decisions. **low** (own), **medium** (direction) [13/1800]
 - Published stock anomalies lose about 26 % out of sample and 58 % after publication; net of costs the average anomaly earns about −3 to +8 bps a month; smart-beta indexes earn −0.44 % a year alpha after ETF listing. **medium** [11/0600]
 - ML return forecasts work on paper but rely on microcaps, shorts and over 100 % monthly turnover; LLM news signals (post-cutoff) are daily long-short and unprofitable at 20 bps per round trip; long-run LLM timing trails buy and hold. ML and LLMs are tools, not edges, for this user. **medium** (ML), **low** to **medium** (LLM, mostly working papers) [11/0600]
 
 ## Risk management
 
 - Broker counterparty risk is second-order at 1 000 to 100 000 CZK (see Platforms and fees). Cost-free rules: no share lending (opt-in at Trading 212), little idle cash, whole ETF units once affordable (Trading 212 fractions are liquidated on transfer or closure). **high** for the terms [11/1800]
-- A timing overlay's only documented benefit is lower drawdown; the user said "probably yes" to 0.5 to 2 points a year (U-6). On the global index in CZK the benefit appeared only in the 2000 to 2009 bear markets and the realistic cost is about 1 to 3 points a year, so the question is re-asked (U-9) and a partial overlay or a static lower equity share is to be compared (Q-070). **low** [11/0300], [12/1500]
+- A timing overlay's only documented benefit is lower drawdown; the user said "probably yes" to 0.5 to 2 points a year (U-6). On the global index in CZK the full overlay costs about 1 to 3 points; a 50/50 partial overlay or a static 80/20 mix give a smaller drawdown more cheaply (see Strategies). The choice is put to the user as U-10 (replaces U-9). **low** [11/0300], [12/1500], [13/0300]
+- Behaviour gap: the dollar-weighted gap of fund investors is about 1.2 points a year (index mutual funds 0.2, index ETFs 1.1; industry data), but two peer-reviewed studies put the part caused by bad timing at only 0.1 to 0.2 points. In the 2020 crash 67 % to 73 % of Vanguard clients did nothing and 2.1 % of target-date investors changed anything; panic selling hit 9 % of households over 13 years, and the cost comes from not re-entering (31 % never returned). Trend-fund investors lost about 2.6 points a year to their own timing: rules that de-risk do not close the gap, automation and defaults do. A behaviour case for an overlay needs a personal panic-and-stay-out probability of about one in three per decade (U-11). **medium** (timing part), **low** (rest) [13/1200]
 - Safety of a low-frequency bot: the realistic loss path is the account login (2FA mandatory at Trading 212 and IBKR), not the API; Trading 212 keys can be read-only and IP-restricted and the API has no deposit, withdrawal or transfer operation; a one-click confirmation is a weak control (automation bias); hard limits and reconciliation of intended against actual positions matter more (Knight Capital 2012). **high** (key facts), **medium** (lessons), **low** (architecture) [12/1200]
 
 ## Backtesting and data
@@ -87,11 +99,13 @@ day 3: [12/0300] = [20261212T0300_Human-Confirmed-Orders-Algo-Definition](runs/2
 - Losses net only against gains of the same kind in the same year; no carry-forward, no offset against salary. **high** [0600]
 - Czech tax adds about 1 percentage point a year to the hurdle of a short-term strategy; costs dominate. **low** (model) [0600]
 - A timing overlay holds positions a median of about 8 months, so it loses the 3-year exemption and stays tax-free only while yearly gross proceeds are at most 100 000 CZK (at 100 000 CZK any exit after a gain becomes taxable). **high** (law), **low** (holding periods) [11/0300]
+- Fractional holdings: the ITA does not define "cenný papír", and no guidance, KV KDP minute (2021 to 2026) or court decision addresses fractions. Trading 212 and IBKR state beneficial ownership of fractions as of whole units (Trading 212 holds whole units on trust in an omnibus account too); Revolut says fractions have "no commercial value outside of the investment platform". Best reading: fractions count as securities; risk case: a claim against the broker ("jiná věc", § 10(1)(b)(3)), fully taxable with no 3-year, 100 000 CZK or 50 000 CZK exemption, worth at most about 0.8 points a year off the benchmark over 10 years. Mitigation: whole units once a contribution reaches one unit (about 4 000 CZK). A forced sale of fractions is an ordinary sale. **high** (law and terms wording), **low** (application) [13/0900]
 - DIP: contributions deductible up to 48 000 CZK a year (with pension products), payout only after 120 months and from age 60, deductions clawed back on early exit. **high** [1500]. Not relevant: the user already has a DIP and project money stays liquid (2026-12-11).
 
 ## Infrastructure
 
 - Minimal safe architecture for the "bot informs, user enters" design, on the user's own server: end-of-day data job, deterministic monthly signal, notification, read-only reconciler that writes per-lot tax records, external heartbeat alert; no order-capable key at all. Secrets in a private file outside the repository (OWASP advises against environment variables where feasible); GitHub's free secret scanning has no Trading 212 or IBKR pattern, so the public repository needs its own pre-commit check and a "revoke first" rule (leaked keys are found within a median of 20 seconds). A fully automated design at IBKR adds order limits, a kill switch and the weekly re-login. **high** (broker and GitHub facts), **medium** (OWASP, NDSS 2019), **low** (the design) [12/1200]
+- The manual step of "bot informs, user enters" costs little for a monthly rule: 1 trading day late is noise (−0.2 to +0.2 points a year), 2 to 3 days leave the 10-month SMA unchanged (12-month momentum −0.4 to −0.9), 5 to 10 days cost 0.3 to 1.5 points with single years off by up to 10 to 15 points. The real risk is not acting (investors log in 9.5 % less after market falls). Safeguards: pre-announcement before month end, one action message per switch, a written missed-signal rule, a Trading 212 price alert as backup, a delay log and a kill rule after two misses. Full automation at IBKR is not justified by delay cost. **low** (own backtest, reproduced), **medium** (attention and reminder studies), **high** (Trading 212 alert limits) [13/1800]
 
 ## Benchmark: buy an index ETF
 
@@ -103,6 +117,8 @@ day 3: [12/0300] = [20261212T0300_Human-Confirmed-Orders-Algo-Definition](runs/2
 - Fully automated at IBKR, 12 round trips, 1 year: break-even 59.7 % (2 000 CZK), 28.3 % (5 000), 10.6 % (50 000), 8.4 % (100 000) against 7 %. **low** (model), **high** (inputs) [12/0600]
 - Return-over-time rows added for a trend-timing overlay (5.0 / 6.4 / 7.5 % gross, about half the drawdown) and a long-only factor or ML tilt (6.0 / 7.0 / 8.8 %): both trail the benchmark in the pessimistic and base case at every size (BENCHMARK.md). **low** [11/0300], [11/0600]
 
+- Return-over-time rows added 2026-12-13 (gross pessimistic / base / optimistic against the 7 % scenario): static 80/20 mix 5.5 / 5.9 / 6.2 %, 50/50 partial overlay 5.5 / 6.5 / 7.3 %, full overlay entered by hand 3.4 / 6.0 / 7.7 %, regional rotation 3.5 / 6.0 / 8.5 %. After 10 years 2 000 CZK becomes 3 405 / 3 537 / 3 638 (static), 3 368 / 3 701 / 3 989 (partial), 2 775 / 3 558 / 4 171 (overlay by hand), 2 732 / 3 471 / 4 385 CZK (rotation) against 3 867 CZK. Every variant trails the benchmark in the base case; the static mix and the partial overlay trail least and buy a smaller drawdown. **low** [13/0300], [13/0600], [13/1800]
+
 ## Contradictions and stale items
 
 - Run [0900] recommended converting once to EUR and trading in EUR to pay FX only once; run [1800] found that the Trading 212 API trades only in the primary account currency. Resolved by a review note in [0900]: the advice holds only for an account whose primary currency is EUR (Q-038).
@@ -113,7 +129,10 @@ day 3: [12/0300] = [20261212T0300_Human-Confirmed-Orders-Algo-Definition](runs/2
 - Run [11/1200] called human-confirmed orders "arguably outside" the ban; [12/0300] (ESMA briefing, para. 13) shows a one-click approval is inside. Resolved: review note in [11/1200], D4 changed to "human-entered orders".
 - Trend overlay: US century data ([11/0300]) shows a small return shortfall; the global index 2000 to 2026 ([12/1500]) shows a full-sample gain but a 3 to 4 point shortfall after 2009. Not a contradiction of the conclusion (no reliable edge, drawdown benefit only in deep bear markets), but U-6 was answered on the US cost range; re-asked as U-9.
 - Run [10/1800] and the D4 lean assumed per-trade FX for every Trading 212 order on a CZK account; [12/0900] shows app orders can be paid from an EUR balance. Applies only to human-entered orders; the API, Pies and AutoInvest still convert at 0.15 %.
-- Nothing stale yet (all fee and law evidence checked 2026-12-10 to 2026-12-12).
+- Run [13/0300] modelled the safe part as a CZK money-market fund (a security); run [13/1500] found no such UCITS ETF and could not read Trading 212's CZK cash rate. Resolved by a review note in [13/0300]: at Trading 212 the static mix uses broker cash (its cash variant, 0.05 to 0.15 points a year lower); conclusions unchanged.
+- Run [11/1800] and INDEX named Trading 212 Markets Ltd (Cyprus ICF) as the protection; run [13/1500] shows custody moved to Trading 212 EU GmbH (German EdW). Same cover (90 % up to EUR 20 000); the scheme that applies is open (Q-083), the conclusion (counterparty risk second-order) is unchanged.
+- Behaviour gap 1.1 points for index ETFs (Morningstar) versus 0.1 to 0.2 points of timing cost (peer-reviewed): not a contradiction; the dollar-weighted gap includes hindsight and measurement effects ([13/1200]).
+- Nothing stale yet (all fee and law evidence checked 2026-12-10 to 2026-12-13).
 
 ## Coverage
 
@@ -121,13 +140,13 @@ Research runs per pillar, kept by the review run. The planning run uses it to ro
 
 | Pillar | Runs total | Runs in last 3 days | Last covered | Devil's-advocate runs |
 |--------|------------|---------------------|--------------|-----------------------|
-| Platforms and fees | 5 | 5 | 2026-12-12 | 1 |
-| Markets and products | 3 | 3 | 2026-12-11 | 0 |
-| Strategies | 4 | 4 | 2026-12-12 | 2 |
-| Risk management | 1 | 1 | 2026-12-11 | 0 |
+| Platforms and fees | 5 | 3 | 2026-12-12 | 1 |
+| Markets and products | 4 | 2 | 2026-12-13 | 0 |
+| Strategies | 6 | 5 | 2026-12-13 | 3 |
+| Risk management | 2 | 2 | 2026-12-13 | 0 |
 | Backtesting and data | 2 | 2 | 2026-12-12 | 0 |
-| CZ regulation and taxes | 2 | 2 | 2026-12-12 | 0 |
-| Infrastructure | 1 | 1 | 2026-12-12 | 0 |
+| CZ regulation and taxes | 3 | 2 | 2026-12-13 | 0 |
+| Infrastructure | 2 | 2 | 2026-12-13 | 0 |
 
 ## Runs
 
@@ -135,6 +154,12 @@ Reviewed runs, newest first.
 
 | Run | Pillar | Questions | Key finding | Confidence |
 |-----|--------|-----------|-------------|------------|
+| [20261213T1800_Manual-Entry-Delay-Cost-And-Safeguards](runs/20261213T1800_Manual-Entry-Delay-Cost-And-Safeguards/README.md) | Infrastructure | Q-062, Q-071 | Manual entry within 1 to 3 trading days costs about 0 to 1 point; risk is not acting; safeguards; no daily-checked rule | low / medium |
+| [20261213T1500_CZK-Investor-Low-Risk-Sleeve-And-FX](runs/20261213T1500_CZK-Investor-Low-Risk-Sleeve-And-FX/README.md) | Markets and products | Q-030, Q-045 | Keep VWCE unhedged; low-risk part in CZK cash, not EUR; custody moved to Trading 212 EU GmbH | high / low |
+| [20261213T1200_Behaviour-Gap-And-Rule-Based-Derisking](runs/20261213T1200_Behaviour-Gap-And-Rule-Based-Derisking/README.md) | Risk management | Q-052, Q-034 | Timing gap only 0.1 to 0.2 points; rules that de-risk do not close it; automation and defaults do | medium / low |
+| [20261213T0900_Fractional-ETF-Holdings-CZ-Tax](runs/20261213T0900_Fractional-ETF-Holdings-CZ-Tax/README.md) | CZ regulation and taxes | Q-066, Q-060 | No guidance on fractions; best reading "security", risk case fully taxable; buy whole units | high / low |
+| [20261213T0600_DA-Long-Only-ETF-Rotation-Edge](runs/20261213T0600_DA-Long-Only-ETF-Rotation-Edge/README.md) | Strategies (devil's advocate) | Q-012, Q-053, Q-031 | Regional rotation has no reachable net edge (0 of 16 after 2009); D5 lean survives | medium / low |
+| [20261213T0300_Partial-Overlay-vs-Static-Mix](runs/20261213T0300_Partial-Overlay-vs-Static-Mix/README.md) | Strategies | Q-070, Q-031 | Partial overlay cheapest at matched worst drawdown; static mix cuts every decline, near tax-free; full overlay dominated | low |
 | [20261212T1800_Free-EOD-Data-For-Monthly-Rule](runs/20261212T1800_Free-EOD-Data-For-Monthly-Rule/README.md) | Backtesting and data | Q-017 | Free delayed Xetra data is legal for a monthly rule; data cost 0; closing price must be identified carefully | high / low |
 | [20261212T1500_Trend-Overlay-Global-Index-EUR-CZK](runs/20261212T1500_Trend-Overlay-Global-Index-EUR-CZK/README.md) | Strategies | Q-050, Q-031 | Global index in CZK: overlay gain only from 2000 to 2009, 3 to 4 points shortfall after 2009; cost about 1 to 3 points a year | low / medium |
 | [20261212T1200_Minimal-Safe-Bot-Architecture](runs/20261212T1200_Minimal-Safe-Bot-Architecture/README.md) | Infrastructure | Q-024, Q-023 | Read-only keys, home server, own secret scanning, reconciliation; security is no blocker | high / low |

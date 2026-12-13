@@ -1,7 +1,7 @@
 # Fractional ETF holdings and the Czech securities tax exemptions
 
 - Run: 20261213T0900_Fractional-ETF-Holdings-CZ-Tax
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: CZ regulation and taxes
 - Questions: Q-066, Q-060   Decisions: D7, D4

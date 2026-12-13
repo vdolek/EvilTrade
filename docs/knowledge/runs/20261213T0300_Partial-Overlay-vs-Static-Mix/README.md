@@ -1,7 +1,7 @@
 # Partial overlay versus static mix: cheapest way to cut the drawdown
 
 - Run: 20261213T0300_Partial-Overlay-vs-Static-Mix
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Strategies
 - Questions: Q-070, Q-031   Decisions: D1, D7
@@ -278,6 +278,18 @@ trade a year), or (c) neither, plain buy and hold?"
 ## Open questions
 - 2026-12-13 | 20261213T0300_Partial-Overlay-vs-Static-Mix | CZ regulation and taxes | D7 | P2 | Do sales exempt under the 3-year test (s. 4(1)(u)) count toward the 100 000 CZK gross-proceeds sum of s. 4(1)(t)? This decides how much room a rebalanced mix or partial overlay has at 50 000 to 100 000 CZK.
 - 2026-12-13 | 20261213T0300_Partial-Overlay-vs-Static-Mix | Strategies | D1 | P2 | Is the drawdown-matched advantage of a partial overlay over a static mix robust on longer or other samples (US century data, MSCI World from 1970, other currencies), or is it specific to 2000 to 2009?
+
+
+## Review note (2026-12-13, daily review 20261213T2100)
+
+Verified: rows #2, #3, #5 (decision-relevant), #6, #8 (random) and #9 confirmed; all six output
+files reproduced byte for byte from a fresh download of the MSCI, ECB and Eurostat data. One
+qualification from run 20261213T1500 (same day): no CZK money-market or CZK bond UCITS ETF was
+found, and the CZK rate Trading 212 pays on cash could not be read from a primary page. The
+static mix at Trading 212 therefore means the **broker-cash variant** (row #8, about 0.05 to
+0.15 points a year below the money-market variant, interest taxed yearly under s. 8) or a CZK
+fund held outside Trading 212 (Conseq iKonto PRO úroky, 0.72 % a year all-in, run 1500 row #8).
+The ranking and conclusions do not change.
 
 ## Sources
 1. MSCI, "MSCI ACWI Index (USD)" factsheet, data as of Nov 30, 2026, https://www.msci.com/documents/10199/a71b65b5-d0ea-4b5c-a709-24b1213bc3c5, accessed 2026-12-13, official page (full text).

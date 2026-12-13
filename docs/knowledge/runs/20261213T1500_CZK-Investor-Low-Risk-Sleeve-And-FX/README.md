@@ -1,7 +1,7 @@
 # Low-risk sleeve and currency choice for a CZK investor
 
 - Run: 20261213T1500_CZK-Investor-Low-Risk-Sleeve-And-FX
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Markets and products
 - Questions: Q-030, Q-045   Decisions: D2, D1

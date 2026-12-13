@@ -1,7 +1,7 @@
 # Devil's advocate: does long-only rotation across a few ETFs have a reachable net-of-cost edge?
 
 - Run: 20261213T0600_DA-Long-Only-ETF-Rotation-Edge
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Strategies
 - Questions: Q-012, Q-053, Q-031   Decisions: D5, D1
@@ -255,6 +255,15 @@ Dec 2026 (high). No row exceeds its cap.
   cash) in CZK offer a better drawdown-for-return trade than the static mix or the partial trend
   overlay (run 20261213T0300)? Only worth a run if U-9 is answered "yes" and the 15:00 run finds
   cheap bond ETFs for a CZK investor.
+
+
+## Review note (2026-12-13, daily review 20261213T2100)
+
+Verified: rows #4, #5, #8, #9 confirmed (backtest reproduced byte for byte; Zaremba and Andreu
+quotes found in the accepted manuscript). Row #13 partly: the TERs are correct (0.18 %, 0.20 %),
+but the wording "cost more than VWCE's 0.14 %" does not hold for iShares Core S&P 500 at 0.07 %;
+the point stands only for the non-US regional ETFs. Also, the column labelled "after 2009" in
+row #8 is 2010 to 2026 in `data/rotation_backtest.txt`. Neither changes the conclusion.
 
 ## Sources
 
