@@ -1,0 +1,46 @@
+# Benchmark (buy-and-hold ETF) with and without the securities exemptions
+# A) standard model: exemptions apply (time test 3 y, 100 000 CZK gross proceeds)
+$ python3 tools/benchmark.py --project --strategy-returns 0.07 --horizons 1 3 5 10 --round-trips 1
+
+Parameters: {'benchmark_gross_return': 0.07, 'ter': 0.0014, 'fee_fixed': 0.0, 'fee_pct': 0.0, 'half_spread_pct': 0.0002, 'trade_fx_pct': 0.0, 'bench_fee_fixed': 0.0, 'bench_fee_pct': 0.0, 'bench_half_spread_pct': 0.0001, 'bench_trade_fx_pct': 0.0, 'fixed_cost_yearly': 0.0, 'fx_pct': 0.0015, 'tax_rate': 0.15, 'time_test_years': 3.0, 'small_sales_exemption': 100000.0, 'active_small_sales_exemption': 100000.0}
+  account  years  gross/yr  trips/yr  active final  active CAGR  bench final  bench CAGR  active-bench
+     2000      1      7.0%         1          2133        6.64%         2130       6.51%             3
+     2000      3      7.0%         1          2440        6.85%         2432       6.74%             8
+     2000      5      7.0%         1          2791        6.90%         2777       6.78%            15
+     2000     10      7.0%         1          3908        6.93%         3867       6.82%            41
+     5000      1      7.0%         1          5332        6.64%         5325       6.51%             7
+     5000      3      7.0%         1          6100        6.85%         6080       6.74%            20
+     5000      5      7.0%         1          6979        6.90%         6942       6.78%            37
+     5000     10      7.0%         1          9770        6.93%         9668       6.82%           102
+    50000      1      7.0%         1         53320        6.64%        53254       6.51%            65
+    50000      3      7.0%         1         61000        6.85%        60800       6.74%           200
+    50000      5      7.0%         1         69787        6.90%        69415       6.78%           371
+    50000     10      7.0%         1         97697        6.93%        96679       6.82%          1018
+   100000      1      7.0%         1        106639        6.64%       105510       5.51%          1130
+   100000      3      7.0%         1        119630        6.16%       121600       6.74%         -1970
+   100000      5      7.0%         1        134203        6.06%       138831       6.78%         -4627
+   100000     10      7.0%         1        178884        5.99%       193358       6.82%        -14474
+
+# B) worst case for a holding that is not a 'cenny papir': no time test, no 100 000 CZK exemption (sale fully taxed at 15 %)
+$ python3 tools/benchmark.py --project --strategy-returns 0.07 --horizons 1 3 5 10 --round-trips 1 --time-test-years 999 --small-sales-exemption 0 --active-small-sales-exemption 0
+
+Parameters: {'benchmark_gross_return': 0.07, 'ter': 0.0014, 'fee_fixed': 0.0, 'fee_pct': 0.0, 'half_spread_pct': 0.0002, 'trade_fx_pct': 0.0, 'bench_fee_fixed': 0.0, 'bench_fee_pct': 0.0, 'bench_half_spread_pct': 0.0001, 'bench_trade_fx_pct': 0.0, 'fixed_cost_yearly': 0.0, 'fx_pct': 0.0015, 'tax_rate': 0.15, 'time_test_years': 999.0, 'small_sales_exemption': 0.0, 'active_small_sales_exemption': 0.0}
+  account  years  gross/yr  trips/yr  active final  active CAGR  bench final  bench CAGR  active-bench
+     2000      1      7.0%         1          2112        5.60%         2110       5.51%             2
+     2000      3      7.0%         1          2369        5.81%         2367       5.77%             2
+     2000      5      7.0%         1          2658        5.85%         2660       5.87%            -2
+     2000     10      7.0%         1          3543        5.88%         3587       6.01%           -44
+     5000      1      7.0%         1          5280        5.60%         5275       5.51%             4
+     5000      3      7.0%         1          5923        5.81%         5917       5.77%             6
+     5000      5      7.0%         1          6645        5.85%         6649       5.87%            -5
+     5000     10      7.0%         1          8857        5.88%         8967       6.01%          -110
+    50000      1      7.0%         1         52799        5.60%        52755       5.51%            44
+    50000      3      7.0%         1         59231        5.81%        59169       5.77%            62
+    50000      5      7.0%         1         66447        5.85%        66492       5.87%           -45
+    50000     10      7.0%         1         88569        5.88%        89666       6.01%         -1097
+   100000      1      7.0%         1        105598        5.60%       105510       5.51%            89
+   100000      3      7.0%         1        118462        5.81%       118338       5.77%           125
+   100000      5      7.0%         1        132894        5.85%       132984       5.87%           -90
+   100000     10      7.0%         1        177138        5.88%       179332       6.01%         -2194
+
+# Only the bench columns are relevant here; the active columns are a dummy strategy (7 %/yr, 1 round trip) required by --project.
