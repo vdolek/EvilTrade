@@ -1,0 +1,51 @@
+Excess of P50-SMA10 over matched static mix; monthly series; before tax. DSR uses V=1/T (null).
+US         vol-matched w= 75.6% T=1191 mean=+0.94pp/yr SRann=+0.170 t=+1.69 skew=-2.89 kurt= 45.1 | PSR(0)=0.941 | DSR N=5:0.68 10:0.54 20:0.42 50:0.29 100:0.22 200:0.16
+US         DD-matched  w= 58.4% T=1191 mean=+2.35pp/yr SRann=+0.419 t=+4.17 skew=-1.13 kurt= 11.0 | PSR(0)=1.000 | DSR N=5:1.00 10:0.99 20:0.98 50:0.96 100:0.93 200:0.90
+US 2007+   vol-matched w= 76.7% T= 238 mean=+0.94pp/yr SRann=+0.226 t=+1.01 skew=-0.25 kurt=  5.0 | PSR(0)=0.840 | DSR N=5:0.43 10:0.29 20:0.19 50:0.11 100:0.07 200:0.04
+US 2007+   DD-matched  w= 51.0% T= 238 mean=+3.54pp/yr SRann=+0.682 t=+3.04 skew=-0.26 kurt=  4.1 | PSR(0)=0.998 | DSR N=5:0.96 10:0.92 20:0.86 50:0.77 100:0.69 200:0.60
+DEV        vol-matched w= 79.2% T= 423 mean=+0.49pp/yr SRann=+0.135 t=+0.80 skew=-0.13 kurt=  6.2 | PSR(0)=0.787 | DSR N=5:0.35 10:0.22 20:0.14 50:0.07 100:0.04 200:0.03
+DEV        DD-matched  w= 64.7% T= 423 mean=+1.51pp/yr SRann=+0.393 t=+2.34 skew=-0.35 kurt=  4.3 | PSR(0)=0.989 | DSR N=5:0.87 10:0.77 20:0.66 50:0.52 100:0.42 200:0.34
+Austria    vol-matched w= 78.7% T= 455 mean=+0.79pp/yr SRann=+0.141 t=+0.87 skew=-0.29 kurt=  7.1 | PSR(0)=0.806 | DSR N=5:0.37 10:0.24 20:0.15 50:0.08 100:0.05 200:0.03
+Austria    DD-matched  w= 64.9% T= 455 mean=+1.92pp/yr SRann=+0.335 t=+2.06 skew=-0.01 kurt=  4.9 | PSR(0)=0.980 | DSR N=5:0.81 10:0.69 20:0.56 50:0.42 100:0.32 200:0.24
+Austrlia   vol-matched w= 86.1% T= 599 mean=-0.53pp/yr SRann=-0.125 t=-0.89 skew=-0.63 kurt= 11.6 | PSR(0)=0.186 | DSR N=5:0.02 10:0.01 20:0.00 50:0.00 100:0.00 200:0.00
+Austrlia   DD-matched  w= 80.5% T= 599 mean=-0.07pp/yr SRann=-0.016 t=-0.11 skew=-0.56 kurt=  8.1 | PSR(0)=0.454 | DSR N=5:0.10 10:0.05 20:0.02 50:0.01 100:0.00 200:0.00
+Belgium    vol-matched w= 83.3% T= 599 mean=+0.26pp/yr SRann=+0.064 t=+0.45 skew=-0.72 kurt=  9.8 | PSR(0)=0.674 | DSR N=5:0.23 10:0.13 20:0.08 50:0.04 100:0.02 200:0.01
+Belgium    DD-matched  w= 73.6% T= 599 mean=+0.99pp/yr SRann=+0.242 t=+1.71 skew=-0.21 kurt=  6.2 | PSR(0)=0.955 | DSR N=5:0.70 10:0.55 20:0.43 50:0.29 100:0.21 200:0.15
+Canada     vol-matched w= 81.7% T= 575 mean=+0.53pp/yr SRann=+0.119 t=+0.82 skew=-0.43 kurt=  8.7 | PSR(0)=0.793 | DSR N=5:0.36 10:0.23 20:0.14 50:0.08 100:0.05 200:0.03
+Canada     DD-matched  w= 69.9% T= 575 mean=+1.44pp/yr SRann=+0.317 t=+2.19 skew=-0.39 kurt=  4.9 | PSR(0)=0.984 | DSR N=5:0.84 10:0.73 20:0.61 50:0.47 100:0.37 200:0.29
+Denmark    vol-matched w= 80.3% T= 431 mean=+0.88pp/yr SRann=+0.202 t=+1.21 skew=-0.49 kurt=  7.5 | PSR(0)=0.883 | DSR N=5:0.51 10:0.36 20:0.25 50:0.15 100:0.10 200:0.06
+Denmark    DD-matched  w= 63.5% T= 431 mean=+2.29pp/yr SRann=+0.471 t=+2.82 skew=-0.22 kurt=  3.8 | PSR(0)=0.997 | DSR N=5:0.94 10:0.89 20:0.82 50:0.70 100:0.61 200:0.52
+Finland    vol-matched w= 73.4% T= 443 mean=+2.56pp/yr SRann=+0.275 t=+1.67 skew=-0.30 kurt=  7.1 | PSR(0)=0.949 | DSR N=5:0.68 10:0.54 20:0.41 50:0.28 100:0.20 200:0.14
+Finland    DD-matched  w= 70.9% T= 443 mean=+2.78pp/yr SRann=+0.305 t=+1.85 skew=-0.26 kurt=  6.3 | PSR(0)=0.966 | DSR N=5:0.74 10:0.61 20:0.48 50:0.34 100:0.25 200:0.18
+France     vol-matched w= 78.7% T= 599 mean=+0.63pp/yr SRann=+0.106 t=+0.75 skew=+0.02 kurt=  6.5 | PSR(0)=0.773 | DSR N=5:0.33 10:0.21 20:0.13 50:0.06 100:0.04 200:0.02
+France     DD-matched  w= 61.3% T= 599 mean=+2.04pp/yr SRann=+0.329 t=+2.33 skew=+0.23 kurt=  5.6 | PSR(0)=0.990 | DSR N=5:0.87 10:0.77 20:0.67 50:0.52 100:0.42 200:0.33
+Germany    vol-matched w= 82.9% T= 599 mean=+0.14pp/yr SRann=+0.030 t=+0.21 skew=-0.16 kurt=  7.7 | PSR(0)=0.583 | DSR N=5:0.16 10:0.09 20:0.05 50:0.02 100:0.01 200:0.01
+Germany    DD-matched  w= 73.1% T= 599 mean=+0.83pp/yr SRann=+0.183 t=+1.29 skew=-0.12 kurt=  4.3 | PSR(0)=0.900 | DSR N=5:0.54 10:0.39 20:0.27 50:0.16 100:0.11 200:0.07
+HongKong   vol-matched w= 85.3% T= 599 mean=-0.26pp/yr SRann=-0.048 t=-0.34 skew=-0.42 kurt= 18.5 | PSR(0)=0.368 | DSR N=5:0.06 10:0.03 20:0.01 50:0.00 100:0.00 200:0.00
+HongKong   DD-matched  w= 79.5% T= 599 mean=+0.30pp/yr SRann=+0.055 t=+0.39 skew=-0.38 kurt= 12.4 | PSR(0)=0.650 | DSR N=5:0.21 10:0.12 20:0.07 50:0.03 100:0.02 200:0.01
+Ireland    vol-matched w= 81.4% T= 407 mean=+0.18pp/yr SRann=+0.034 t=+0.20 skew=-0.37 kurt=  7.4 | PSR(0)=0.578 | DSR N=5:0.16 10:0.09 20:0.04 50:0.02 100:0.01 200:0.01
+Ireland    DD-matched  w= 66.8% T= 407 mean=+1.20pp/yr SRann=+0.211 t=+1.23 skew=+0.47 kurt=  8.1 | PSR(0)=0.892 | DSR N=5:0.51 10:0.36 20:0.25 50:0.14 100:0.09 200:0.06
+Italy      vol-matched w= 73.9% T= 599 mean=+1.21pp/yr SRann=+0.148 t=+1.05 skew=-0.29 kurt=  5.1 | PSR(0)=0.850 | DSR N=5:0.44 10:0.30 20:0.20 50:0.11 100:0.07 200:0.04
+Italy      DD-matched  w= 57.8% T= 599 mean=+2.39pp/yr SRann=+0.300 t=+2.12 skew=+0.30 kurt=  4.6 | PSR(0)=0.984 | DSR N=5:0.82 10:0.71 20:0.59 50:0.44 100:0.34 200:0.26
+Japan      vol-matched w= 79.3% T= 599 mean=+0.86pp/yr SRann=+0.165 t=+1.17 skew=-0.17 kurt=  5.1 | PSR(0)=0.877 | DSR N=5:0.49 10:0.34 20:0.23 50:0.13 100:0.09 200:0.06
+Japan      DD-matched  w= 67.8% T= 599 mean=+1.46pp/yr SRann=+0.284 t=+2.01 skew=+0.33 kurt=  4.2 | PSR(0)=0.979 | DSR N=5:0.80 10:0.67 20:0.54 50:0.39 100:0.30 200:0.22
+Nethrlnd   vol-matched w= 85.8% T= 599 mean=+0.28pp/yr SRann=+0.074 t=+0.52 skew=-0.42 kurt=  8.8 | PSR(0)=0.698 | DSR N=5:0.25 10:0.15 20:0.09 50:0.04 100:0.02 200:0.01
+Nethrlnd   DD-matched  w= 71.7% T= 599 mean=+1.60pp/yr SRann=+0.380 t=+2.68 skew=-0.37 kurt=  4.4 | PSR(0)=0.996 | DSR N=5:0.93 10:0.86 20:0.78 50:0.65 100:0.56 200:0.47
+NewZland   vol-matched w= 80.3% T= 443 mean=-0.31pp/yr SRann=-0.059 t=-0.36 skew=-0.19 kurt=  5.7 | PSR(0)=0.361 | DSR N=5:0.06 10:0.03 20:0.01 50:0.00 100:0.00 200:0.00
+NewZland   DD-matched  w= 65.8% T= 443 mean=+0.48pp/yr SRann=+0.089 t=+0.54 skew=+0.27 kurt=  5.9 | PSR(0)=0.706 | DSR N=5:0.26 10:0.15 20:0.09 50:0.04 100:0.02 200:0.01
+Norway     vol-matched w= 79.3% T= 599 mean=+0.16pp/yr SRann=+0.025 t=+0.18 skew=-0.12 kurt=  5.5 | PSR(0)=0.571 | DSR N=5:0.16 10:0.08 20:0.04 50:0.02 100:0.01 200:0.00
+Norway     DD-matched  w= 69.6% T= 599 mean=+0.96pp/yr SRann=+0.154 t=+1.08 skew=-0.18 kurt=  4.3 | PSR(0)=0.860 | DSR N=5:0.46 10:0.31 20:0.21 50:0.12 100:0.08 200:0.05
+Singapor   vol-matched w= 75.8% T= 599 mean=+1.72pp/yr SRann=+0.230 t=+1.62 skew=-0.58 kurt= 12.6 | PSR(0)=0.943 | DSR N=5:0.66 10:0.52 20:0.39 50:0.26 100:0.19 200:0.13
+Singapor   DD-matched  w= 61.5% T= 599 mean=+2.81pp/yr SRann=+0.388 t=+2.74 skew=-0.32 kurt=  8.0 | PSR(0)=0.996 | DSR N=5:0.93 10:0.87 20:0.79 50:0.67 100:0.58 200:0.49
+Spain      vol-matched w= 74.7% T= 599 mean=+1.46pp/yr SRann=+0.188 t=+1.33 skew=-0.19 kurt=  6.9 | PSR(0)=0.906 | DSR N=5:0.55 10:0.40 20:0.29 50:0.17 100:0.12 200:0.08
+Spain      DD-matched  w= 45.1% T= 599 mean=+3.47pp/yr SRann=+0.400 t=+2.82 skew=+0.44 kurt=  6.3 | PSR(0)=0.998 | DSR N=5:0.95 10:0.90 20:0.83 50:0.71 100:0.62 200:0.52
+Sweden     vol-matched w= 83.5% T= 599 mean=+0.38pp/yr SRann=+0.074 t=+0.53 skew=-0.64 kurt=  9.1 | PSR(0)=0.699 | DSR N=5:0.25 10:0.15 20:0.09 50:0.04 100:0.02 200:0.01
+Sweden     DD-matched  w= 74.4% T= 599 mean=+1.31pp/yr SRann=+0.256 t=+1.81 skew=-0.30 kurt=  5.2 | PSR(0)=0.963 | DSR N=5:0.73 10:0.59 20:0.46 50:0.32 100:0.24 200:0.17
+Swtzrlnd   vol-matched w= 85.8% T= 599 mean=+0.12pp/yr SRann=+0.034 t=+0.24 skew=-0.38 kurt=  8.0 | PSR(0)=0.595 | DSR N=5:0.17 10:0.09 20:0.05 50:0.02 100:0.01 200:0.01
+Swtzrlnd   DD-matched  w= 68.5% T= 599 mean=+1.44pp/yr SRann=+0.349 t=+2.47 skew=-0.24 kurt=  4.9 | PSR(0)=0.992 | DSR N=5:0.90 10:0.81 20:0.71 50:0.57 100:0.48 200:0.39
+UK         vol-matched w= 85.9% T= 599 mean=-0.17pp/yr SRann=-0.049 t=-0.35 skew=-1.23 kurt= 16.4 | PSR(0)=0.363 | DSR N=5:0.06 10:0.03 20:0.01 50:0.00 100:0.00 200:0.00
+UK         DD-matched  w= 73.3% T= 599 mean=+0.78pp/yr SRann=+0.206 t=+1.45 skew=-0.18 kurt=  4.9 | PSR(0)=0.925 | DSR N=5:0.60 10:0.45 20:0.33 50:0.21 100:0.14 200:0.10
+
+vol-matched: samples 22, t-stats > 2: 0, > 1: 7, < 0: 4, median t +0.75
+
+DD-matched: samples 22, t-stats > 2: 12, > 1: 19, < 0: 1, median t +2.06

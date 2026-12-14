@@ -1,0 +1,20 @@
+US: 192705..202610, switches 146 = 1.47/yr
+   6-month windows: 0 switches  54.7%  1  25.7%  2+  19.6%
+  12-month windows: 0 switches  32.1%  1  25.4%  2+  42.4%
+  24-month windows: 0 switches  12.0%  1  14.2%  2+  73.8%
+  36-month windows: 0 switches   2.5%  1   8.2%  2+  89.3%
+US 2010+: 201001..202610, switches 28 = 1.66/yr
+   6-month windows: 0 switches  53.3%  1  20.8%  2+  25.9%
+  12-month windows: 0 switches  32.5%  1  16.2%  2+  51.3%
+  24-month windows: 0 switches  14.5%  1   9.5%  2+  76.0%
+  36-month windows: 0 switches   4.2%  1   4.2%  2+  91.6%
+Developed: 199105..202610, switches 52 = 1.46/yr
+   6-month windows: 0 switches  54.6%  1  24.7%  2+  20.7%
+  12-month windows: 0 switches  32.8%  1  20.5%  2+  46.7%
+  24-month windows: 0 switches  15.6%  1   9.9%  2+  74.4%
+  36-month windows: 0 switches   6.6%  1   5.9%  2+  87.5%
+Developed 2010+: 201001..202610, switches 28 = 1.66/yr
+   6-month windows: 0 switches  46.7%  1  29.4%  2+  23.9%
+  12-month windows: 0 switches  25.1%  1  19.4%  2+  55.5%
+  24-month windows: 0 switches   7.3%  1  10.6%  2+  82.1%
+  36-month windows: 0 switches   0.0%  1   1.2%  2+  98.8%

@@ -1,0 +1,12 @@
+(a) zero misses observed in n events -> 95 % upper bound on miss rate
+  1 year of real switches (1.5)     86.4 %
+  2 years (3)                       63.2 %
+  3 years (4.5)                     48.6 %
+  6 monthly drills                  39.3 %
+  12 monthly drills                 22.1 %
+  24 monthly drills                 11.7 %
+(b) events needed to see >= 1 miss with 80 % probability
+  true miss rate   10 %:  16 events = 10.2 years of real switches or 16 monthly drills
+  true miss rate   20 %:   8 events =  4.8 years of real switches or 8 monthly drills
+  true miss rate   33 %:   5 events =  2.7 years of real switches or 5 monthly drills
+  true miss rate   50 %:   3 events =  1.5 years of real switches or 3 monthly drills
