@@ -1,0 +1,28 @@
+Expected yearly drag versus own index: base = -TD where published, else TER; pessimistic = TER (+0.05 Amundi transaction costs)
+Half spread per side for a small order assumed = XLM/2 (XLM is for EUR 100 000, so this is conservative)
+
+ 1 y,   2000 CZK: VWCE +0; WEBN -2; SPYY +1; SPYI +4; IUSQ -2; FWIA -4   (VWCE final 2139, others shown as CZK difference)
+ 1 y,   5000 CZK: VWCE +0; WEBN -6; SPYY +3; SPYI +9; IUSQ -4; FWIA -10   (VWCE final 5349, others shown as CZK difference)
+ 1 y,  50000 CZK: VWCE +0; WEBN -56; SPYY +26; SPYI +90; IUSQ -43; FWIA -102   (VWCE final 53485, others shown as CZK difference)
+ 1 y, 100000 CZK: VWCE +0; WEBN -112; SPYY +53; SPYI +180; IUSQ -86; FWIA -203   (VWCE final 106971, others shown as CZK difference)
+ 3 y,   2000 CZK: VWCE +0; WEBN -6; SPYY +5; SPYI +14; IUSQ -5; FWIA -12   (VWCE final 2449, others shown as CZK difference)
+ 3 y,   5000 CZK: VWCE +0; WEBN -15; SPYY +12; SPYI +35; IUSQ -13; FWIA -30   (VWCE final 6124, others shown as CZK difference)
+ 3 y,  50000 CZK: VWCE +0; WEBN -150; SPYY +116; SPYI +348; IUSQ -135; FWIA -300   (VWCE final 61235, others shown as CZK difference)
+ 3 y, 100000 CZK: VWCE +0; WEBN -300; SPYY +232; SPYI +697; IUSQ -270; FWIA -599   (VWCE final 122471, others shown as CZK difference)
+10 y,   2000 CZK: VWCE +0; WEBN -29; SPYY +27; SPYI +78; IUSQ -28; FWIA -60   (VWCE final 3933, others shown as CZK difference)
+10 y,   5000 CZK: VWCE +0; WEBN -72; SPYY +67; SPYI +195; IUSQ -70; FWIA -150   (VWCE final 9833, others shown as CZK difference)
+10 y,  50000 CZK: VWCE +0; WEBN -720; SPYY +670; SPYI +1952; IUSQ -696; FWIA -1504   (VWCE final 98331, others shown as CZK difference)
+10 y, 100000 CZK: VWCE +0; WEBN -1440; SPYY +1340; SPYI +3905; IUSQ -1392; FWIA -3008   (VWCE final 196661, others shown as CZK difference)
+
+Pessimistic case for the cheaper funds (drag = TER, Amundi TER + 0.05 transaction costs), VWCE at its realised TD 0:
+10 y, 50000 CZK: Amundi -1207 CZK, SPYY -1194 CZK versus VWCE
+10 y, 100000 CZK: Amundi -2415 CZK, SPYY -2387 CZK versus VWCE
+
+Optimistic case for Amundi (drag = 0.07 TER and VWCE drag = its 0.14 OCF):
+10 y, 50000 CZK: Amundi +648 CZK versus VWCE
+10 y, 100000 CZK: Amundi +1296 CZK versus VWCE
+
+Index-level differences (net, USD): ACWI IMI minus ACWI 10y 11.64-11.95 = -0.31, 5y 9.59-9.95 = -0.36, 3y 17.28-17.52 = -0.24 pts a year
+Calendar 2025: Solactive GBS GM L&M net (Amundi dist factsheet) 22.78, MSCI ACWI net 22.34, MSCI ACWI IMI net 22.06 -> spread of index returns 0.72 pts in one year
+
+Distributing class: yearly tax drag about 0.25 pts (dividend yield 1.66 % x 15 %), before the deferral effect and filing work

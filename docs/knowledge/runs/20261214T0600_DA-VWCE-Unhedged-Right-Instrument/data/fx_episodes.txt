@@ -1,0 +1,6 @@
+episode | ACWI net in USD | in local ccy (~hedged, before carry) | in CZK (unhedged CZK holder) | currency effect CZK vs LOC | max DD CZK | max DD LOC
+2020 COVID 201912-202003 | -21.4 % | -20.0 % | -13.3 % | +8.4 pts | -13.3 % | -20.0 %
+2022 calendar 202112-202212 | -18.4 % | -16.0 % | -15.4 % | +0.6 pts | -15.4 % | -21.7 %
+2022 to trough (Sep) 202112-202209 | -25.6 % | -21.7 % | -14.6 % | +9.1 pts | -14.6 % | -21.7 %
+2025 tariff shock 202501-202504 | -3.6 % | -5.6 % | -12.7 % | -7.6 pts | -12.7 % | -5.6 %
+2025 calendar 202412-202512 | 22.3 % | 19.7 % | 3.6 % | -13.5 pts | -12.7 % | -5.6 %
