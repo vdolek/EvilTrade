@@ -125,3 +125,7 @@ the tables above. Format:
 
 Older lines without decision and priority are valid; the review fills those in. At most 5 lines
 per run, only questions that could change a decision or the bot design (PROTOCOL 6).
+
+- 2026-12-14 | 20261214T0300_DA-CZ-Tax-Setup-Holds | CZ regulation and taxes | D7, D1 | P2 | Do sales of securities held inside a DIP (dlouhodobý investiční produkt) count toward the 100 000 CZK sum of § 4(1)(t), and does § 4(1)(u) apply to them unchanged? Decides whether the bot's yearly proceeds budget must include the user's DIP rebalancing.
+- 2026-12-14 | 20261214T0300_DA-CZ-Tax-Setup-Holds | CZ regulation and taxes | D7, D4 | P3 | How is a gain from converting an EUR balance at Trading 212 back to CZK classified (§ 10(1)(b) "jiná věc" per GFŘ D-59, no 50 000 CZK exemption, or § 10(1)(r) with it), and how should the bot record EUR cash lots?
+- 2026-12-14 | 20261214T0300_DA-CZ-Tax-Setup-Holds | CZ regulation and taxes | D7 | P3 | Is there any GFŘ, KV KDP or court source that decides whether proceeds exempt under § 4(1)(u) count toward the 100 000 CZK sum in § 4(1)(t)? (Best-supported reading so far: they count.)
