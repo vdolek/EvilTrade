@@ -144,3 +144,4 @@ the tables above. Format:
 
 Older lines without decision and priority are valid; the review fills those in. At most 5 lines
 per run, only questions that could change a decision or the bot design (PROTOCOL 6).
+- 2026-12-15 | 20261215T0000_Daily-Plan | Infrastructure | D4, D6 | P2 | If an active strategy survives Q-087 to Q-091: what operating design does a fully autonomous bot need at the recommended venue (self-hosted server holding the API key, order idempotency, reconnects, position reconciliation, kill switch, alerting, clock and market-hours handling), and what does each failure mode cost? Infrastructure is due by 2026-12-16.
