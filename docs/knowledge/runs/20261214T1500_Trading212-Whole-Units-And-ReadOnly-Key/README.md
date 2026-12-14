@@ -1,7 +1,7 @@
 # Trading 212: whole units, AutoInvest limits and a read-only API key
 
 - Run: 20261214T1500_Trading212-Whole-Units-And-ReadOnly-Key
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Platforms and fees
 - Questions: Q-079, Q-068   Decisions: D4, D7 (user question U-12)
@@ -239,3 +239,6 @@ Leads not accessed: Trading 212 legal-documentation index page (403); Deutsche B
 hours page (content not in static HTML); community.trading212.com thread "One whole share by
 successive fractional purchases - ownership" (forum, not admissible; a staff answer there might
 point to an official statement).
+
+## Review note (2026-12-14, review 20261214T2100)
+Two open points of this run were answered the same afternoon by Trading 212 support in writing (archived in [correspondence/20261214_Trading212-Support-U8.md](../../correspondence/20261214_Trading212-Support-U8.md), medium confidence, a support statement and not the terms): fractional purchases of one ETF are aggregated into one position (0.4 + 0.6 = 1.0 whole share) and each fill keeps its own execution date in order history; the CSV export endpoints need the History (Read) permission. Rows #3 and #9 stand as statements about the documents this run read.

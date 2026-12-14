@@ -1,7 +1,7 @@
 # Daily plan 2026-12-14
 
 - Run: 20261214T0000_Daily-Plan
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 
 ## Pipeline health

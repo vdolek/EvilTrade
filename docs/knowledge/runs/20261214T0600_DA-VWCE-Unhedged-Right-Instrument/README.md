@@ -1,7 +1,7 @@
 # Devil's advocate: is unhedged VWCE at Trading 212 really the right instrument (D2)?
 
 - Run: 20261214T0600_DA-VWCE-Unhedged-Right-Instrument
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Markets and products
 - Questions: Q-045   Decisions: D2, D4 (also BENCHMARK.md benchmark fund)

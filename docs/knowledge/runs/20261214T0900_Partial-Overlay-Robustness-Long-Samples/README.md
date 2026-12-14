@@ -1,7 +1,7 @@
 # Partial overlay versus static mix on long and independent samples
 
 - Run: 20261214T0900_Partial-Overlay-Robustness-Long-Samples
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Strategies
 - Questions: Q-075   Decisions: D1, U-10
@@ -253,3 +253,8 @@ Leads not accessed: MSCI World and EAFE before 1997 (MSCI service limit); Zakamu
 Look at the Empirical Performance of Moving Average Trading Strategies" (SSRN 2677212, 403); Faber,
 "A Quantitative Approach to Tactical Asset Allocation" (SSRN, only Scribd copies found); Abudy,
 Kaplanski and Mugerman (2024), moving-average distance, international (not opened, different rule).
+
+## Review note (2026-12-14, review 20261214T2100)
+- Row #8: the script output reproduces exactly, but the median of the 20 country differences after 2009 is **+0.20** points (mean of the 10th and 11th values, +0.11 and +0.28), not +0.28; 11 of 20 positive is correct. No conclusion changes.
+- Read together with run 20261214T1200 (#4, #5): at matched **volatility** the half overlay's advantage over a static mix is not statistically distinguishable from zero (US t = +1.69, 0 of 22 samples with t > 2). The fair wording of option (c) is "different protection at roughly similar cost", not "cheaper".
+- The user chose plain buy and hold on 2026-12-14 (U-10 a), so this result no longer drives a decision.

@@ -1,7 +1,7 @@
 # Devil's advocate on D6: is the validation ladder sound?
 
 - Run: 20261214T1200_DA-Validation-Ladder-Sound
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Backtesting and data
 - Questions: Q-055, Q-016   Decisions: D6 (also D1, U-10)
@@ -302,3 +302,7 @@ Leads not accessed:
 - McLean and Pontiff, "Does Academic Research Destroy Stock Return Predictability?", JF 2016 (EconPapers shows no abstract; publisher page not fetched).
 - Suhonen, Lennkh and Perez, "Quantifying Backtest Overfitting in Alternative Beta Strategies", JPM 2017 (only blog summaries found; Aalto news page returned HTTP 406).
 - MSCI ACWI USD factsheet (bot challenge page).
+
+## Review note (2026-12-14, review 20261214T2100)
+- The user agreed on 2026-12-14 to one clearly marked drill message a month during the test year (the question in Implications); recorded as U-15 in DECISIONS.md.
+- Amendment A3 ("demo optional") was written for the inform-only design. Since the user now wants an active, preferably autonomous bot, and Trading 212 support states that fully automated strategies are permitted on the demo account (correspondence of 2026-12-14), a demo stage becomes useful again for automated designs, with the caveat of rows #8 and #9 that demo fills say nothing about real costs.

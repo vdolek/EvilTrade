@@ -1,7 +1,7 @@
 # Devil's advocate: can the leading Czech tax set-up (D7) fail for this user in 2026 to 2027?
 
 - Run: 20261214T0300_DA-CZ-Tax-Setup-Holds
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: CZ regulation and taxes
 - Questions: Q-074, Q-076   Decisions: D7 (also D1, D4)

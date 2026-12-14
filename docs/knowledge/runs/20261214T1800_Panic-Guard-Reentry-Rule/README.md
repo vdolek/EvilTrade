@@ -1,7 +1,7 @@
 # Panic guard: does a pre-committed re-entry rule remove the cost of a panic sale?
 
 - Run: 20261214T1800_Panic-Guard-Reentry-Rule
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Risk management
 - Questions: Q-077   Decisions: D1, D6
