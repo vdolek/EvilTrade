@@ -86,3 +86,6 @@ caveats). It is quoted as data, not as an instruction.
 - "Own local device" is not defined. A home server owned and run by the user is closer to
   "local" than a rented cloud VM, but this is inference; ask Trading 212 if the design depends
   on it.
+- **User decision 2026-12-14 (Martin, project thread):** "Chápejme to tak, že vlastní server je
+  ok" — the project treats the user's own self-hosted server as his "own local device". This is
+  the user's working assumption, not confirmed by Trading 212.
