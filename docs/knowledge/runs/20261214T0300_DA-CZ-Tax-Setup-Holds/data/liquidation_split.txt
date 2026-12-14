@@ -1,0 +1,4 @@
+monthly  1000 CZK, 10 y: holding    172019 CZK; lots <=3 y    40026 CZK, their gain    4026 CZK; tax if all sold in one year    604 CZK; calendar years needed to keep each year <=100k: 2
+monthly   500 CZK, 10 y: holding     86009 CZK; lots <=3 y    20013 CZK, their gain    2013 CZK; tax if all sold in one year      0 CZK; calendar years needed to keep each year <=100k: 1
+monthly  1000 CZK,  5 y: holding     71598 CZK; lots <=3 y    40026 CZK, their gain    4026 CZK; tax if all sold in one year      0 CZK; calendar years needed to keep each year <=100k: 1
+monthly   400 CZK, 10 y: holding     68808 CZK; lots <=3 y    16011 CZK, their gain    1611 CZK; tax if all sold in one year      0 CZK; calendar years needed to keep each year <=100k: 1
