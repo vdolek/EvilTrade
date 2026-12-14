@@ -1,0 +1,457 @@
+
+=== US market (French), USD, T-bill cash: 192708..202610 (1191 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH              10.02%  18.4%  83.7%   0.00
+P50-SMA10        9.68%  13.8%  61.3%   1.47
+P50r-SMA10       9.83%  14.0%  63.3%   1.47
+P50-TSMOM12      9.78%  13.6%  57.2%   0.87
+SMA10            9.18%  12.5%  43.8%   1.47
+static matched on worst DD: equity  58.4%  CAGR   7.57% vol  10.6% maxDD  61.3%  -> P50 minus static: +2.11 pts/yr
+static matched on vol:      equity  75.6%  CAGR   8.67% vol  13.8% maxDD  72.4%  -> P50 minus static: +1.01 pts/yr
+  sub 1927-1949              BH   5.20%/83.7%  P50   5.42%/61.3%  S58   4.10%/61.3%  P50-S +1.32
+  sub 1950-1972              BH  12.71%/33.7%  P50  11.98%/22.7%  S58   8.89%/17.0%  P50-S +3.10
+  sub 1973-1981              BH   5.97%/46.6%  P50   6.57%/30.5%  S58   7.39%/24.4%  P50-S -0.82
+  sub 1982-1999              BH  17.71%/29.9%  P50  16.11%/27.3%  S58  12.96%/18.9%  P50-S +3.15
+  sub 2000-2009              BH  -0.52%/50.4%  P50   2.56%/34.8%  S58   1.31%/31.0%  P50-S +1.25
+  sub 2010-2026              BH  13.86%/24.9%  P50  11.74%/18.0%  S58   8.77%/14.4%  P50-S +2.97
+  sub 1950-1999              BH  13.22%/46.6%  P50  12.45%/30.5%  S58  10.06%/24.4%  P50-S +2.38
+  sub excl. 1929-32: 1933-2026 BH  11.49%/50.4%  P50  10.41%/41.5%  S58   8.37%/31.1%  P50-S +2.04
+  rolling 10y P50     windows  1071  P50>static  90.2%  median diff +2.00  p10 +0.01  p90 +4.15  medDD P 27.3% S 18.7%  worstDD P 61.3% S 61.0%
+  rolling 10y P50r    windows  1071  P50>static  95.6%  median diff +2.27  p10 +0.38  p90 +4.19  medDD P 27.2% S 18.7%  worstDD P 63.3% S 61.0%
+  rolling 10y P50-TS  windows  1071  P50>static  95.7%  median diff +1.75  p10 +0.48  p90 +3.97  medDD P 22.5% S 18.7%  worstDD P 57.2% S 61.0%
+  rolling 20y P50     windows   951  P50>static  99.9%  median diff +2.16  p10 +0.72  p90 +3.32  medDD P 30.5% S 24.2%  worstDD P 61.3% S 61.0%
+  rolling 20y P50r    windows   951  P50>static 100.0%  median diff +2.33  p10 +0.92  p90 +3.51  medDD P 29.0% S 24.2%  worstDD P 63.3% S 61.0%
+  rolling 20y P50-TS  windows   951  P50>static 100.0%  median diff +2.22  p10 +0.70  p90 +3.02  medDD P 27.0% S 24.2%  worstDD P 57.2% S 61.0%
+  rolling 10y P50 vs VOL-matched static S76: P50>static  84.2%  median diff +1.01  p10 -0.42  p90 +2.06  medDD P 27.3% S 23.5%
+
+=== Developed markets (French), USD, T-bill cash: 199108..202610 (423 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH               8.66%  14.7%  53.7%   0.00
+P50-SMA10        8.11%  11.6%  36.6%   1.48
+P50r-SMA10       8.18%  11.5%  37.6%   1.48
+P50-TSMOM12      8.23%  11.7%  31.5%   0.88
+SMA10            7.43%  10.3%  20.7%   1.48
+static matched on worst DD: equity  64.7%  CAGR   6.74% vol   9.4% maxDD  36.6%  -> P50 minus static: +1.37 pts/yr
+static matched on vol:      equity  79.2%  CAGR   7.58% vol  11.6% maxDD  43.9%  -> P50 minus static: +0.53 pts/yr
+  sub 1991-1999              BH  14.03%/14.4%  P50  11.87%/14.4%  S65  10.65%/ 9.4%  P50-S +1.22
+  sub 2000-2009              BH   1.24%/53.7%  P50   4.39%/36.6%  S65   2.39%/36.6%  P50-S +1.99
+  sub 2010-2026              BH  10.64%/25.5%  P50   8.51%/17.6%  S65   7.46%/16.4%  P50-S +1.05
+  rolling 10y P50     windows   303  P50>static 100.0%  median diff +1.75  p10 +0.75  p90 +2.43  medDD P 31.9% S 28.2%  worstDD P 36.6% S 36.2%
+  rolling 10y P50r    windows   303  P50>static 100.0%  median diff +1.87  p10 +0.96  p90 +2.64  medDD P 30.3% S 28.2%  worstDD P 37.6% S 36.2%
+  rolling 10y P50-TS  windows   303  P50>static  93.7%  median diff +1.52  p10 +0.17  p90 +2.73  medDD P 27.1% S 28.2%  worstDD P 31.5% S 36.2%
+  rolling 20y P50     windows   183  P50>static 100.0%  median diff +1.59  p10 +1.35  p90 +1.99  medDD P 36.6% S 36.2%  worstDD P 36.6% S 36.2%
+  rolling 20y P50r    windows   183  P50>static 100.0%  median diff +1.79  p10 +1.49  p90 +2.16  medDD P 37.6% S 36.2%  worstDD P 37.6% S 36.2%
+  rolling 20y P50-TS  windows   183  P50>static 100.0%  median diff +1.53  p10 +0.99  p90 +1.95  medDD P 31.5% S 36.2%  worstDD P 31.5% S 36.2%
+  rolling 10y P50 vs VOL-matched static S79: P50>static  92.1%  median diff +0.86  p10 +0.13  p90 +2.02  medDD P 31.9% S 35.5%
+
+=== Austria (French, USD returns), US T-bill cash: 198802..202512 (455 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH               9.19%  22.7%  69.9%   0.00
+P50-SMA10        9.41%  17.8%  48.5%   1.82
+P50r-SMA10       9.80%  17.8%  47.1%   1.82
+P50-TSMOM12      8.64%  17.4%  53.8%   1.45
+SMA10            9.62%  16.1%  51.0%   1.82
+static matched on worst DD: equity  64.9%  CAGR   7.88% vol  14.7% maxDD  48.5%  -> P50 minus static: +1.53 pts/yr
+static matched on vol:      equity  78.7%  CAGR   8.54% vol  17.8% maxDD  57.4%  -> P50 minus static: +0.88 pts/yr
+  sub 2010-2026              BH   7.06%/42.9%  P50   6.81%/32.6%  S65   5.55%/27.6%  P50-S +1.26
+  rolling 10y P50     windows   335  P50>static  73.7%  median diff +1.00  p10 -1.92  p90 +4.34  medDD P 32.6% S 27.2%  worstDD P 48.5% S 47.9%
+  rolling 10y P50r    windows   335  P50>static  78.5%  median diff +1.40  p10 -1.88  p90 +5.16  medDD P 32.8% S 27.2%  worstDD P 47.1% S 47.9%
+  rolling 10y P50-TS  windows   335  P50>static  47.8%  median diff -0.07  p10 -2.58  p90 +3.46  medDD P 36.6% S 27.2%  worstDD P 53.8% S 47.9%
+  rolling 20y P50     windows   215  P50>static  97.2%  median diff +1.54  p10 +0.80  p90 +2.57  medDD P 48.5% S 47.9%  worstDD P 48.5% S 47.9%
+  rolling 20y P50r    windows   215  P50>static  99.5%  median diff +2.04  p10 +1.37  p90 +3.24  medDD P 46.5% S 47.9%  worstDD P 47.1% S 47.9%
+  rolling 20y P50-TS  windows   215  P50>static  67.0%  median diff +0.33  p10 -0.51  p90 +1.66  medDD P 53.8% S 47.9%  worstDD P 53.8% S 47.9%
+  rolling 10y P50 vs VOL-matched static S79: P50>static  72.5%  median diff +0.70  p10 -1.42  p90 +3.15  medDD P 32.6% S 33.5%
+
+=== Austrlia (French, USD returns), US T-bill cash: 197602..202512 (599 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH               9.89%  22.7%  64.7%   0.00
+P50-SMA10        8.80%  19.6%  54.5%   2.04
+P50r-SMA10       8.50%  18.5%  46.1%   2.04
+P50-TSMOM12      8.73%  19.3%  50.3%   1.64
+SMA10            6.57%  17.0%  45.2%   2.04
+static matched on worst DD: equity  80.5%  CAGR   9.16% vol  18.3% maxDD  54.5%  -> P50 minus static: -0.37 pts/yr
+static matched on vol:      equity  86.1%  CAGR   9.40% vol  19.6% maxDD  57.5%  -> P50 minus static: -0.60 pts/yr
+  sub 2010-2026              BH   6.02%/34.0%  P50   4.64%/28.2%  S81   5.16%/27.3%  P50-S -0.52
+  rolling 10y P50     windows   479  P50>static  31.7%  median diff -0.38  p10 -1.89  p90 +0.88  medDD P 36.0% S 33.9%  worstDD P 54.5% S 54.2%
+  rolling 10y P50r    windows   479  P50>static  28.6%  median diff -0.85  p10 -2.46  p90 +1.47  medDD P 27.2% S 33.9%  worstDD P 46.1% S 54.2%
+  rolling 10y P50-TS  windows   479  P50>static  37.0%  median diff -0.44  p10 -2.31  p90 +1.30  medDD P 32.9% S 33.9%  worstDD P 50.3% S 54.2%
+  rolling 20y P50     windows   359  P50>static  40.9%  median diff -0.19  p10 -1.72  p90 +0.39  medDD P 54.5% S 54.2%  worstDD P 54.5% S 54.2%
+  rolling 20y P50r    windows   359  P50>static  33.7%  median diff -0.45  p10 -2.12  p90 +0.39  medDD P 46.1% S 54.2%  worstDD P 46.1% S 54.2%
+  rolling 20y P50-TS  windows   359  P50>static  50.4%  median diff +0.02  p10 -1.09  p90 +0.47  medDD P 50.3% S 54.2%  worstDD P 50.3% S 54.2%
+  rolling 10y P50 vs VOL-matched static S86: P50>static  21.1%  median diff -0.59  p10 -2.01  p90 +0.56  medDD P 36.0% S 37.4%
+
+=== Belgium (French, USD returns), US T-bill cash: 197602..202512 (599 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH              10.64%  18.9%  62.0%   0.00
+P50-SMA10       10.21%  15.7%  47.2%   1.72
+P50r-SMA10      10.46%  15.2%  46.8%   1.72
+P50-TSMOM12     10.02%  15.3%  39.7%   1.40
+SMA10            9.68%  14.0%  46.2%   1.72
+static matched on worst DD: equity  73.6%  CAGR   9.43% vol  13.8% maxDD  47.2%  -> P50 minus static: +0.79 pts/yr
+static matched on vol:      equity  83.3%  CAGR   9.93% vol  15.7% maxDD  52.8%  -> P50 minus static: +0.29 pts/yr
+  sub 2010-2026              BH   5.53%/37.1%  P50   4.44%/25.8%  S74   4.59%/26.6%  P50-S -0.15
+  rolling 10y P50     windows   479  P50>static  77.7%  median diff +0.72  p10 -0.32  p90 +2.27  medDD P 25.8% S 27.4%  worstDD P 47.2% S 46.9%
+  rolling 10y P50r    windows   479  P50>static  81.4%  median diff +0.97  p10 -0.38  p90 +3.26  medDD P 25.6% S 27.4%  worstDD P 46.8% S 46.9%
+  rolling 10y P50-TS  windows   479  P50>static  59.9%  median diff +0.49  p10 -1.44  p90 +3.22  medDD P 32.2% S 27.4%  worstDD P 39.7% S 46.9%
+  rolling 20y P50     windows   359  P50>static  98.9%  median diff +0.98  p10 +0.32  p90 +1.34  medDD P 47.2% S 46.9%  worstDD P 47.2% S 46.9%
+  rolling 20y P50r    windows   359  P50>static  96.4%  median diff +1.32  p10 +0.26  p90 +1.82  medDD P 46.8% S 46.9%  worstDD P 46.8% S 46.9%
+  rolling 20y P50-TS  windows   359  P50>static  82.2%  median diff +0.69  p10 -0.20  p90 +1.54  medDD P 39.7% S 46.9%  worstDD P 39.7% S 46.9%
+  rolling 10y P50 vs VOL-matched static S83: P50>static  58.0%  median diff +0.15  p10 -1.22  p90 +1.80  medDD P 25.8% S 32.9%
+
+=== Canada (French, USD returns), US T-bill cash: 197802..202512 (575 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH              10.32%  19.1%  57.3%   0.00
+P50-SMA10       10.05%  15.6%  42.3%   1.52
+P50r-SMA10      10.24%  15.4%  41.2%   1.52
+P50-TSMOM12      9.58%  15.2%  38.9%   1.27
+SMA10            9.74%  14.1%  28.0%   1.52
+static matched on worst DD: equity  69.9%  CAGR   8.84% vol  13.4% maxDD  42.3%  -> P50 minus static: +1.21 pts/yr
+static matched on vol:      equity  81.7%  CAGR   9.47% vol  15.6% maxDD  48.4%  -> P50 minus static: +0.58 pts/yr
+  sub 2010-2026              BH   7.57%/33.0%  P50   6.96%/22.7%  S70   5.88%/24.1%  P50-S +1.08
+  rolling 10y P50     windows   455  P50>static  74.1%  median diff +0.67  p10 -0.64  p90 +2.96  medDD P 28.3% S 27.1%  worstDD P 42.3% S 41.8%
+  rolling 10y P50r    windows   455  P50>static  76.3%  median diff +0.91  p10 -0.60  p90 +3.30  medDD P 27.3% S 27.1%  worstDD P 41.2% S 41.8%
+  rolling 10y P50-TS  windows   455  P50>static  58.0%  median diff +0.32  p10 -0.97  p90 +2.66  medDD P 29.2% S 27.1%  worstDD P 38.9% S 41.8%
+  rolling 20y P50     windows   335  P50>static  87.8%  median diff +1.33  p10 -0.06  p90 +1.87  medDD P 42.3% S 41.8%  worstDD P 42.3% S 41.8%
+  rolling 20y P50r    windows   335  P50>static  89.9%  median diff +1.59  p10 -0.00  p90 +2.24  medDD P 41.2% S 41.8%  worstDD P 41.2% S 41.8%
+  rolling 20y P50-TS  windows   335  P50>static  94.6%  median diff +0.90  p10 +0.10  p90 +1.55  medDD P 38.9% S 41.8%  worstDD P 38.9% S 41.8%
+  rolling 10y P50 vs VOL-matched static S82: P50>static  62.4%  median diff +0.29  p10 -0.89  p90 +1.90  medDD P 28.3% S 33.3%
+
+=== Denmark (French, USD returns), US T-bill cash: 199002..202512 (431 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH               9.73%  18.8%  60.0%   0.00
+P50-SMA10        9.67%  15.0%  40.5%   1.42
+P50r-SMA10       9.96%  14.8%  38.3%   1.42
+P50-TSMOM12      9.03%  15.7%  43.9%   1.20
+SMA10            9.61%  13.3%  27.1%   1.42
+static matched on worst DD: equity  63.5%  CAGR   7.66% vol  11.9% maxDD  40.5%  -> P50 minus static: +2.01 pts/yr
+static matched on vol:      equity  80.3%  CAGR   8.70% vol  15.0% maxDD  49.8%  -> P50 minus static: +0.97 pts/yr
+  sub 2010-2026              BH  10.64%/33.7%  P50   9.98%/22.6%  S64   7.52%/21.8%  P50-S +2.46
+  rolling 10y P50     windows   311  P50>static 100.0%  median diff +2.71  p10 +0.96  p90 +3.55  medDD P 31.5% S 23.9%  worstDD P 40.5% S 40.2%
+  rolling 10y P50r    windows   311  P50>static 100.0%  median diff +2.85  p10 +1.03  p90 +4.19  medDD P 30.6% S 23.9%  worstDD P 38.3% S 40.2%
+  rolling 10y P50-TS  windows   311  P50>static  95.2%  median diff +2.34  p10 +0.38  p90 +3.50  medDD P 30.1% S 23.9%  worstDD P 43.9% S 40.2%
+  rolling 20y P50     windows   191  P50>static 100.0%  median diff +2.53  p10 +1.98  p90 +3.36  medDD P 40.5% S 40.2%  worstDD P 40.5% S 40.2%
+  rolling 20y P50r    windows   191  P50>static 100.0%  median diff +2.93  p10 +2.38  p90 +3.78  medDD P 38.3% S 40.2%  worstDD P 38.3% S 40.2%
+  rolling 20y P50-TS  windows   191  P50>static 100.0%  median diff +2.07  p10 +1.41  p90 +3.05  medDD P 43.9% S 40.2%  worstDD P 43.9% S 40.2%
+  rolling 10y P50 vs VOL-matched static S80: P50>static  89.1%  median diff +1.08  p10 -0.02  p90 +2.34  medDD P 31.5% S 30.4%
+
+=== Finland (French, USD returns), US T-bill cash: 198902..202512 (443 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH               8.68%  26.7%  68.0%   0.00
+P50-SMA10       10.84%  19.3%  52.0%   1.63
+P50r-SMA10      10.84%  20.6%  55.1%   1.63
+P50-TSMOM12      9.94%  19.1%  52.0%   1.25
+SMA10           12.10%  18.6%  44.6%   1.63
+static matched on worst DD: equity  70.9%  CAGR   7.93% vol  18.7% maxDD  52.0%  -> P50 minus static: +2.92 pts/yr
+static matched on vol:      equity  73.4%  CAGR   8.02% vol  19.3% maxDD  53.5%  -> P50 minus static: +2.82 pts/yr
+  sub 2010-2026              BH   7.14%/41.8%  P50   6.03%/22.7%  S71   5.76%/31.1%  P50-S +0.28
+  rolling 10y P50     windows   323  P50>static  83.6%  median diff +3.05  p10 -0.54  p90 +8.26  medDD P 31.6% S 51.0%  worstDD P 52.0% S 51.4%
+  rolling 10y P50r    windows   323  P50>static  96.3%  median diff +2.97  p10 +0.36  p90 +7.56  medDD P 44.5% S 51.0%  worstDD P 55.1% S 51.4%
+  rolling 10y P50-TS  windows   323  P50>static  65.6%  median diff +1.45  p10 -1.19  p90 +6.39  medDD P 42.4% S 51.0%  worstDD P 52.0% S 51.4%
+  rolling 20y P50     windows   203  P50>static  99.5%  median diff +2.91  p10 +0.94  p90 +5.21  medDD P 52.0% S 51.4%  worstDD P 52.0% S 51.4%
+  rolling 20y P50r    windows   203  P50>static 100.0%  median diff +2.97  p10 +1.32  p90 +4.74  medDD P 55.1% S 51.4%  worstDD P 55.1% S 51.4%
+  rolling 20y P50-TS  windows   203  P50>static  95.1%  median diff +2.04  p10 +0.12  p90 +3.76  medDD P 52.0% S 51.4%  worstDD P 52.0% S 51.4%
+  rolling 10y P50 vs VOL-matched static S73: P50>static  82.0%  median diff +2.94  p10 -0.69  p90 +7.82  medDD P 31.6% S 52.8%
+
+=== France (French, USD returns), US T-bill cash: 197602..202512 (599 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH              10.39%  21.5%  57.9%   0.00
+P50-SMA10       10.21%  16.9%  37.8%   1.72
+P50r-SMA10      10.45%  17.1%  40.9%   1.72
+P50-TSMOM12      9.54%  17.1%  46.7%   1.40
+SMA10           10.01%  15.6%  25.0%   1.72
+static matched on worst DD: equity  61.3%  CAGR   8.58% vol  13.1% maxDD  37.8%  -> P50 minus static: +1.63 pts/yr
+static matched on vol:      equity  78.7%  CAGR   9.50% vol  16.9% maxDD  47.3%  -> P50 minus static: +0.70 pts/yr
+  sub 2010-2026              BH   7.43%/32.9%  P50   5.02%/27.0%  S61   5.24%/21.7%  P50-S -0.22
+  rolling 10y P50     windows   479  P50>static  83.9%  median diff +2.27  p10 -0.20  p90 +4.39  medDD P 30.3% S 26.6%  worstDD P 37.8% S 37.6%
+  rolling 10y P50r    windows   479  P50>static  93.1%  median diff +2.45  p10 +0.12  p90 +4.63  medDD P 30.1% S 26.6%  worstDD P 40.9% S 37.6%
+  rolling 10y P50-TS  windows   479  P50>static  65.8%  median diff +0.80  p10 -1.82  p90 +4.25  medDD P 31.3% S 26.6%  worstDD P 46.7% S 37.6%
+  rolling 20y P50     windows   359  P50>static 100.0%  median diff +1.99  p10 +1.30  p90 +2.77  medDD P 37.8% S 37.6%  worstDD P 37.8% S 37.6%
+  rolling 20y P50r    windows   359  P50>static 100.0%  median diff +2.23  p10 +1.54  p90 +3.01  medDD P 40.9% S 37.6%  worstDD P 40.9% S 37.6%
+  rolling 20y P50-TS  windows   359  P50>static  87.5%  median diff +1.24  p10 -0.09  p90 +1.86  medDD P 35.9% S 37.6%  worstDD P 46.7% S 37.6%
+  rolling 10y P50 vs VOL-matched static S79: P50>static  66.0%  median diff +1.29  p10 -1.59  p90 +2.92  medDD P 30.3% S 35.8%
+
+=== Germany (French, USD returns), US T-bill cash: 197602..202512 (599 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH               9.51%  20.5%  60.1%   0.00
+P50-SMA10        9.09%  16.9%  46.0%   1.88
+P50r-SMA10       9.26%  16.6%  42.7%   1.88
+P50-TSMOM12      9.08%  15.8%  41.6%   1.32
+SMA10            8.58%  15.2%  35.7%   1.88
+static matched on worst DD: equity  73.1%  CAGR   8.54% vol  14.9% maxDD  46.0%  -> P50 minus static: +0.55 pts/yr
+static matched on vol:      equity  82.9%  CAGR   8.94% vol  16.9% maxDD  51.5%  -> P50 minus static: +0.15 pts/yr
+  sub 2010-2026              BH   7.01%/42.2%  P50   5.21%/29.7%  S73   5.72%/31.3%  P50-S -0.50
+  rolling 10y P50     windows   479  P50>static  75.4%  median diff +0.75  p10 -0.63  p90 +2.02  medDD P 29.6% S 31.2%  worstDD P 46.0% S 46.0%
+  rolling 10y P50r    windows   479  P50>static  74.5%  median diff +0.91  p10 -0.65  p90 +2.46  medDD P 27.0% S 31.2%  worstDD P 42.7% S 46.0%
+  rolling 10y P50-TS  windows   479  P50>static  71.4%  median diff +0.74  p10 -0.59  p90 +2.42  medDD P 30.7% S 31.2%  worstDD P 41.6% S 46.0%
+  rolling 20y P50     windows   359  P50>static 100.0%  median diff +0.75  p10 +0.35  p90 +1.30  medDD P 46.0% S 46.0%  worstDD P 46.0% S 46.0%
+  rolling 20y P50r    windows   359  P50>static  98.9%  median diff +1.00  p10 +0.47  p90 +1.50  medDD P 42.7% S 46.0%  worstDD P 42.7% S 46.0%
+  rolling 20y P50-TS  windows   359  P50>static  98.9%  median diff +0.94  p10 +0.51  p90 +1.31  medDD P 41.6% S 46.0%  worstDD P 41.6% S 46.0%
+  rolling 10y P50 vs VOL-matched static S83: P50>static  57.2%  median diff +0.14  p10 -1.01  p90 +1.68  medDD P 29.6% S 34.9%
+
+=== HongKong (French, USD returns), US T-bill cash: 197602..202512 (599 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH              10.85%  26.7%  66.6%   0.00
+P50-SMA10       10.06%  22.7%  53.5%   1.80
+P50r-SMA10      10.17%  21.9%  47.8%   1.80
+P50-TSMOM12     10.23%  22.1%  50.3%   1.08
+SMA10            8.85%  20.3%  47.4%   1.80
+static matched on worst DD: equity  79.5%  CAGR  10.13% vol  21.2% maxDD  53.5%  -> P50 minus static: -0.07 pts/yr
+static matched on vol:      equity  85.3%  CAGR  10.37% vol  22.7% maxDD  57.4%  -> P50 minus static: -0.31 pts/yr
+  sub 2010-2026              BH   4.19%/36.0%  P50   3.64%/32.7%  S80   3.71%/29.3%  P50-S -0.07
+  rolling 10y P50     windows   479  P50>static  40.7%  median diff -0.30  p10 -2.06  p90 +1.71  medDD P 44.9% S 43.7%  worstDD P 53.5% S 53.1%
+  rolling 10y P50r    windows   479  P50>static  39.2%  median diff -0.51  p10 -2.68  p90 +2.81  medDD P 44.1% S 43.7%  worstDD P 47.8% S 53.1%
+  rolling 10y P50-TS  windows   479  P50>static  59.9%  median diff +0.16  p10 -0.69  p90 +0.98  medDD P 44.4% S 43.7%  worstDD P 50.3% S 53.1%
+  rolling 20y P50     windows   359  P50>static  52.9%  median diff +0.12  p10 -1.40  p90 +0.85  medDD P 53.5% S 49.7%  worstDD P 53.5% S 53.1%
+  rolling 20y P50r    windows   359  P50>static  54.9%  median diff +0.31  p10 -1.83  p90 +1.24  medDD P 47.8% S 49.7%  worstDD P 47.8% S 53.1%
+  rolling 20y P50-TS  windows   359  P50>static  53.2%  median diff +0.06  p10 -0.40  p90 +0.46  medDD P 50.3% S 49.7%  worstDD P 50.3% S 53.1%
+  rolling 10y P50 vs VOL-matched static S85: P50>static  36.7%  median diff -0.40  p10 -2.66  p90 +1.34  medDD P 44.9% S 47.0%
+
+=== Ireland (French, USD returns), US T-bill cash: 199202..202512 (407 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH               7.45%  22.9%  79.0%   0.00
+P50-SMA10        7.42%  18.5%  58.3%   1.65
+P50r-SMA10       8.06%  18.2%  48.9%   1.65
+P50-TSMOM12      7.43%  17.6%  59.1%   1.36
+SMA10            7.39%  16.6%  51.3%   1.65
+static matched on worst DD: equity  66.8%  CAGR   6.72% vol  15.1% maxDD  58.3%  -> P50 minus static: +0.70 pts/yr
+static matched on vol:      equity  81.4%  CAGR   7.20% vol  18.5% maxDD  68.1%  -> P50 minus static: +0.22 pts/yr
+  sub 2010-2026              BH   8.12%/50.1%  P50   7.00%/39.4%  S67   6.30%/34.5%  P50-S +0.70
+  rolling 10y P50     windows   287  P50>static  48.1%  median diff -0.02  p10 -0.93  p90 +1.35  medDD P 39.4% S 34.1%  worstDD P 58.3% S 57.7%
+  rolling 10y P50r    windows   287  P50>static  72.8%  median diff +1.13  p10 -0.54  p90 +2.20  medDD P 40.2% S 34.1%  worstDD P 48.9% S 57.7%
+  rolling 10y P50-TS  windows   287  P50>static  44.3%  median diff -0.20  p10 -2.23  p90 +2.71  medDD P 47.4% S 34.1%  worstDD P 59.1% S 57.7%
+  rolling 20y P50     windows   167  P50>static  54.5%  median diff +0.11  p10 -0.44  p90 +0.81  medDD P 58.3% S 57.7%  worstDD P 58.3% S 57.7%
+  rolling 20y P50r    windows   167  P50>static 100.0%  median diff +1.07  p10 +0.53  p90 +2.09  medDD P 48.9% S 57.7%  worstDD P 48.9% S 57.7%
+  rolling 20y P50-TS  windows   167  P50>static  37.7%  median diff -0.36  p10 -0.85  p90 +1.06  medDD P 59.1% S 57.7%  worstDD P 59.1% S 57.7%
+  rolling 10y P50 vs VOL-matched static S81: P50>static  59.2%  median diff +0.33  p10 -1.13  p90 +1.20  medDD P 39.4% S 41.5%
+
+=== Italy (French, USD returns), US T-bill cash: 197602..202512 (599 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH               8.79%  24.7%  62.7%   0.00
+P50-SMA10        9.60%  18.3%  39.2%   1.58
+P50r-SMA10       9.88%  19.4%  40.6%   1.58
+P50-TSMOM12      9.24%  18.5%  52.0%   0.90
+SMA10           10.19%  17.4%  43.5%   1.58
+static matched on worst DD: equity  57.8%  CAGR   7.68% vol  14.4% maxDD  39.2%  -> P50 minus static: +1.92 pts/yr
+static matched on vol:      equity  73.9%  CAGR   8.26% vol  18.3% maxDD  48.8%  -> P50 minus static: +1.33 pts/yr
+  sub 2010-2026              BH   7.11%/43.7%  P50   6.44%/25.6%  S58   4.98%/28.0%  P50-S +1.46
+  rolling 10y P50     windows   479  P50>static  72.9%  median diff +1.41  p10 -2.14  p90 +6.94  medDD P 30.1% S 27.2%  worstDD P 39.2% S 38.7%
+  rolling 10y P50r    windows   479  P50>static  77.0%  median diff +1.61  p10 -1.09  p90 +6.59  medDD P 35.0% S 27.2%  worstDD P 40.6% S 38.7%
+  rolling 10y P50-TS  windows   479  P50>static  66.2%  median diff +2.05  p10 -2.03  p90 +5.36  medDD P 34.0% S 27.2%  worstDD P 52.0% S 38.7%
+  rolling 20y P50     windows   359  P50>static  74.9%  median diff +1.03  p10 -0.49  p90 +2.66  medDD P 39.2% S 38.7%  worstDD P 39.2% S 38.7%
+  rolling 20y P50r    windows   359  P50>static  96.7%  median diff +1.21  p10 +0.11  p90 +2.91  medDD P 40.3% S 38.7%  worstDD P 40.6% S 38.7%
+  rolling 20y P50-TS  windows   359  P50>static  73.8%  median diff +1.32  p10 -0.96  p90 +4.20  medDD P 41.0% S 38.7%  worstDD P 52.0% S 38.7%
+  rolling 10y P50 vs VOL-matched static S74: P50>static  67.2%  median diff +1.09  p10 -2.85  p90 +5.04  medDD P 30.1% S 35.7%
+
+=== Japan (French, USD returns), US T-bill cash: 197602..202512 (599 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH               7.88%  19.6%  59.3%   0.00
+P50-SMA10        8.45%  15.4%  41.5%   1.80
+P50r-SMA10       8.63%  15.5%  38.7%   1.80
+P50-TSMOM12      9.48%  14.5%  25.8%   1.28
+SMA10            8.90%  14.1%  30.6%   1.80
+static matched on worst DD: equity  67.8%  CAGR   7.21% vol  13.2% maxDD  41.5%  -> P50 minus static: +1.24 pts/yr
+static matched on vol:      equity  79.3%  CAGR   7.51% vol  15.4% maxDD  48.3%  -> P50 minus static: +0.93 pts/yr
+  sub 2010-2026              BH   7.48%/29.1%  P50   5.26%/19.6%  S68   5.57%/20.0%  P50-S -0.31
+  rolling 10y P50     windows   479  P50>static  68.3%  median diff +1.03  p10 -1.34  p90 +3.65  medDD P 26.3% S 30.4%  worstDD P 41.5% S 41.0%
+  rolling 10y P50r    windows   479  P50>static  77.9%  median diff +1.13  p10 -0.53  p90 +3.47  medDD P 29.1% S 30.4%  worstDD P 38.7% S 41.0%
+  rolling 10y P50-TS  windows   479  P50>static  73.9%  median diff +3.28  p10 -1.76  p90 +5.72  medDD P 21.4% S 30.4%  worstDD P 25.8% S 41.0%
+  rolling 20y P50     windows   359  P50>static  93.9%  median diff +1.34  p10 +0.12  p90 +2.14  medDD P 35.5% S 41.0%  worstDD P 41.5% S 41.0%
+  rolling 20y P50r    windows   359  P50>static 100.0%  median diff +1.39  p10 +0.49  p90 +2.11  medDD P 38.7% S 41.0%  worstDD P 38.7% S 41.0%
+  rolling 20y P50-TS  windows   359  P50>static  90.3%  median diff +3.02  p10 +0.02  p90 +4.74  medDD P 25.8% S 41.0%  worstDD P 25.8% S 41.0%
+  rolling 10y P50 vs VOL-matched static S79: P50>static  59.9%  median diff +0.71  p10 -1.40  p90 +3.75  medDD P 26.3% S 35.8%
+
+=== Malaysia: skipped, longest contiguous series only 94 months
+
+=== Nethrlnd (French, USD returns), US T-bill cash: 197602..202512 (599 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH              12.32%  18.8%  61.2%   0.00
+P50-SMA10       11.71%  16.0%  46.0%   1.60
+P50r-SMA10      11.77%  15.6%  43.3%   1.60
+P50-TSMOM12     11.47%  15.6%  41.6%   1.36
+SMA10           10.87%  14.5%  34.5%   1.60
+static matched on worst DD: equity  71.7%  CAGR  10.38% vol  13.3% maxDD  46.0%  -> P50 minus static: +1.33 pts/yr
+static matched on vol:      equity  85.8%  CAGR  11.39% vol  16.0% maxDD  53.8%  -> P50 minus static: +0.31 pts/yr
+  sub 2010-2026              BH   9.64%/39.6%  P50   8.00%/31.9%  S72   7.50%/28.7%  P50-S +0.50
+  rolling 10y P50     windows   479  P50>static  87.9%  median diff +1.22  p10 -0.22  p90 +2.81  medDD P 26.8% S 21.6%  worstDD P 46.0% S 45.7%
+  rolling 10y P50r    windows   479  P50>static  88.7%  median diff +1.36  p10 -0.13  p90 +2.66  medDD P 26.0% S 21.6%  worstDD P 43.3% S 45.7%
+  rolling 10y P50-TS  windows   479  P50>static  83.5%  median diff +1.41  p10 -0.54  p90 +2.45  medDD P 29.1% S 21.6%  worstDD P 41.6% S 45.7%
+  rolling 20y P50     windows   359  P50>static  97.8%  median diff +1.31  p10 +0.19  p90 +2.17  medDD P 46.0% S 45.7%  worstDD P 46.0% S 45.7%
+  rolling 20y P50r    windows   359  P50>static  98.3%  median diff +1.49  p10 +0.33  p90 +2.10  medDD P 43.3% S 45.7%  worstDD P 43.3% S 45.7%
+  rolling 20y P50-TS  windows   359  P50>static  99.4%  median diff +1.63  p10 +0.39  p90 +2.12  medDD P 41.6% S 45.7%  worstDD P 41.6% S 45.7%
+  rolling 10y P50 vs VOL-matched static S86: P50>static  77.9%  median diff +0.35  p10 -0.68  p90 +1.02  medDD P 26.8% S 25.3%
+
+=== NewZland (French, USD returns), US T-bill cash: 198902..202512 (443 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH               6.26%  20.7%  60.7%   0.00
+P50-SMA10        5.68%  16.5%  42.2%   2.19
+P50r-SMA10       6.00%  16.4%  41.3%   2.19
+P50-TSMOM12      6.13%  15.5%  37.6%   1.35
+SMA10            4.95%  15.0%  34.1%   2.19
+static matched on worst DD: equity  65.8%  CAGR   5.64% vol  13.5% maxDD  42.2%  -> P50 minus static: +0.04 pts/yr
+static matched on vol:      equity  80.3%  CAGR   5.99% vol  16.5% maxDD  50.4%  -> P50 minus static: -0.32 pts/yr
+  sub 2010-2026              BH   8.17%/34.1%  P50   5.15%/28.2%  S66   5.93%/22.8%  P50-S -0.78
+  rolling 10y P50     windows   323  P50>static  57.9%  median diff +0.26  p10 -0.75  p90 +2.31  medDD P 38.2% S 32.7%  worstDD P 42.2% S 41.7%
+  rolling 10y P50r    windows   323  P50>static  67.8%  median diff +0.63  p10 -0.50  p90 +2.92  medDD P 39.1% S 32.7%  worstDD P 41.3% S 41.7%
+  rolling 10y P50-TS  windows   323  P50>static  89.8%  median diff +1.18  p10 -0.01  p90 +2.13  medDD P 34.4% S 32.7%  worstDD P 37.6% S 41.7%
+  rolling 20y P50     windows   203  P50>static  92.6%  median diff +0.80  p10 +0.15  p90 +1.47  medDD P 41.1% S 41.7%  worstDD P 42.2% S 41.7%
+  rolling 20y P50r    windows   203  P50>static  99.5%  median diff +1.26  p10 +0.51  p90 +1.87  medDD P 40.2% S 41.7%  worstDD P 41.3% S 41.7%
+  rolling 20y P50-TS  windows   203  P50>static  98.0%  median diff +1.28  p10 +0.71  p90 +1.80  medDD P 36.4% S 41.7%  worstDD P 37.6% S 41.7%
+  rolling 10y P50 vs VOL-matched static S80: P50>static  46.1%  median diff -0.16  p10 -1.70  p90 +1.84  medDD P 38.2% S 42.3%
+
+=== Norway (French, USD returns), US T-bill cash: 197602..202512 (599 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH               9.97%  25.2%  66.4%   0.00
+P50-SMA10        9.71%  20.0%  47.6%   1.84
+P50r-SMA10      10.14%  20.1%  47.5%   1.84
+P50-TSMOM12      9.60%  19.8%  41.5%   1.46
+SMA10            9.40%  18.2%  42.1%   1.84
+static matched on worst DD: equity  69.6%  CAGR   9.15% vol  17.6% maxDD  47.6%  -> P50 minus static: +0.56 pts/yr
+static matched on vol:      equity  79.3%  CAGR   9.51% vol  20.0% maxDD  53.7%  -> P50 minus static: +0.19 pts/yr
+  sub 2010-2026              BH   5.87%/42.2%  P50   4.02%/28.8%  S70   4.61%/30.7%  P50-S -0.60
+  rolling 10y P50     windows   479  P50>static  74.3%  median diff +0.69  p10 -0.73  p90 +2.31  medDD P 37.8% S 33.2%  worstDD P 47.6% S 47.2%
+  rolling 10y P50r    windows   479  P50>static  90.6%  median diff +1.17  p10 +0.05  p90 +2.72  medDD P 37.2% S 33.2%  worstDD P 47.5% S 47.2%
+  rolling 10y P50-TS  windows   479  P50>static  58.9%  median diff +0.48  p10 -1.35  p90 +2.17  medDD P 32.4% S 33.2%  worstDD P 41.5% S 47.2%
+  rolling 20y P50     windows   359  P50>static  93.6%  median diff +0.79  p10 +0.14  p90 +1.67  medDD P 47.6% S 47.2%  worstDD P 47.6% S 47.2%
+  rolling 20y P50r    windows   359  P50>static 100.0%  median diff +1.39  p10 +0.62  p90 +2.14  medDD P 47.5% S 47.2%  worstDD P 47.5% S 47.2%
+  rolling 20y P50-TS  windows   359  P50>static  67.1%  median diff +0.31  p10 -0.62  p90 +1.81  medDD P 41.5% S 47.2%  worstDD P 41.5% S 47.2%
+  rolling 10y P50 vs VOL-matched static S79: P50>static  58.9%  median diff +0.20  p10 -0.90  p90 +1.57  medDD P 37.8% S 38.7%
+
+=== Singapor (French, USD returns), US T-bill cash: 197602..202512 (599 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH               9.32%  23.5%  64.0%   0.00
+P50-SMA10       10.52%  17.8%  40.3%   1.40
+P50r-SMA10      10.58%  18.5%  44.1%   1.40
+P50-TSMOM12      8.81%  18.0%  42.4%   1.40
+SMA10           11.30%  16.8%  40.3%   1.40
+static matched on worst DD: equity  61.5%  CAGR   8.07% vol  14.5% maxDD  40.3%  -> P50 minus static: +2.45 pts/yr
+static matched on vol:      equity  75.8%  CAGR   8.65% vol  17.8% maxDD  49.9%  -> P50 minus static: +1.86 pts/yr
+  sub 2010-2026              BH   6.41%/30.4%  P50   5.58%/25.3%  S62   4.60%/18.8%  P50-S +0.97
+  rolling 10y P50     windows   479  P50>static  82.5%  median diff +1.99  p10 -0.32  p90 +5.48  medDD P 35.5% S 29.9%  worstDD P 40.3% S 39.9%
+  rolling 10y P50r    windows   479  P50>static  92.7%  median diff +2.15  p10 +0.07  p90 +5.14  medDD P 40.0% S 29.9%  worstDD P 44.1% S 39.9%
+  rolling 10y P50-TS  windows   479  P50>static  59.7%  median diff +0.36  p10 -0.99  p90 +2.30  medDD P 39.9% S 29.9%  worstDD P 42.4% S 39.9%
+  rolling 20y P50     windows   359  P50>static 100.0%  median diff +2.56  p10 +1.60  p90 +3.90  medDD P 37.8% S 39.9%  worstDD P 40.3% S 39.9%
+  rolling 20y P50r    windows   359  P50>static 100.0%  median diff +2.65  p10 +1.69  p90 +3.62  medDD P 44.1% S 39.9%  worstDD P 44.1% S 39.9%
+  rolling 20y P50-TS  windows   359  P50>static  85.0%  median diff +0.74  p10 -0.23  p90 +1.42  medDD P 42.4% S 39.9%  worstDD P 42.4% S 39.9%
+  rolling 10y P50 vs VOL-matched static S76: P50>static  73.1%  median diff +1.52  p10 -0.99  p90 +4.85  medDD P 35.5% S 37.6%
+
+=== Spain (French, USD returns), US T-bill cash: 197602..202512 (599 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH               8.63%  22.8%  61.8%   0.00
+P50-SMA10        9.67%  17.0%  31.2%   1.70
+P50r-SMA10       9.83%  17.9%  40.4%   1.70
+P50-TSMOM12      9.58%  16.4%  53.3%   0.98
+SMA10           10.38%  16.2%  38.0%   1.70
+static matched on worst DD: equity  45.1%  CAGR   6.88% vol  10.4% maxDD  31.2%  -> P50 minus static: +2.78 pts/yr
+static matched on vol:      equity  74.7%  CAGR   8.07% vol  17.0% maxDD  48.8%  -> P50 minus static: +1.60 pts/yr
+  sub 2010-2026              BH   5.12%/48.4%  P50   4.17%/28.9%  S45   3.27%/25.3%  P50-S +0.90
+  rolling 10y P50     windows   479  P50>static  88.1%  median diff +3.73  p10 -0.10  p90 +6.40  medDD P 30.4% S 17.5%  worstDD P 31.2% S 31.1%
+  rolling 10y P50r    windows   479  P50>static  95.8%  median diff +3.69  p10 +0.59  p90 +6.46  medDD P 29.3% S 17.5%  worstDD P 40.4% S 31.1%
+  rolling 10y P50-TS  windows   479  P50>static  80.6%  median diff +2.16  p10 -0.94  p90 +7.40  medDD P 23.8% S 17.5%  worstDD P 53.3% S 31.1%
+  rolling 20y P50     windows   359  P50>static 100.0%  median diff +3.14  p10 +2.34  p90 +4.71  medDD P 30.8% S 27.8%  worstDD P 31.2% S 31.1%
+  rolling 20y P50r    windows   359  P50>static 100.0%  median diff +3.47  p10 +2.42  p90 +4.77  medDD P 36.5% S 27.8%  worstDD P 40.4% S 31.1%
+  rolling 20y P50-TS  windows   359  P50>static 100.0%  median diff +2.80  p10 +1.08  p90 +4.65  medDD P 40.2% S 27.8%  worstDD P 53.3% S 31.1%
+  rolling 10y P50 vs VOL-matched static S75: P50>static  64.7%  median diff +2.02  p10 -2.00  p90 +4.39  medDD P 30.4% S 31.1%
+
+=== Sweden (French, USD returns), US T-bill cash: 197602..202512 (599 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH              12.49%  23.3%  68.0%   0.00
+P50-SMA10       12.02%  19.4%  54.6%   1.68
+P50r-SMA10      12.27%  19.0%  49.5%   1.68
+P50-TSMOM12     12.06%  18.5%  53.4%   1.16
+SMA10           11.42%  17.5%  45.1%   1.68
+static matched on worst DD: equity  74.4%  CAGR  10.99% vol  17.3% maxDD  54.6%  -> P50 minus static: +1.02 pts/yr
+static matched on vol:      equity  83.5%  CAGR  11.59% vol  19.4% maxDD  59.8%  -> P50 minus static: +0.43 pts/yr
+  sub 2010-2026              BH   9.61%/43.1%  P50   7.73%/32.0%  S74   7.80%/32.0%  P50-S -0.07
+  rolling 10y P50     windows   479  P50>static  67.8%  median diff +1.22  p10 -0.61  p90 +3.18  medDD P 40.3% S 31.9%  worstDD P 54.6% S 54.3%
+  rolling 10y P50r    windows   479  P50>static  64.5%  median diff +1.42  p10 -0.82  p90 +4.04  medDD P 39.4% S 31.9%  worstDD P 49.5% S 54.3%
+  rolling 10y P50-TS  windows   479  P50>static  76.0%  median diff +2.14  p10 -1.21  p90 +3.23  medDD P 34.0% S 31.9%  worstDD P 53.4% S 54.3%
+  rolling 20y P50     windows   359  P50>static 100.0%  median diff +1.45  p10 +0.71  p90 +2.83  medDD P 54.6% S 54.3%  worstDD P 54.6% S 54.3%
+  rolling 20y P50r    windows   359  P50>static 100.0%  median diff +1.75  p10 +0.65  p90 +3.59  medDD P 49.5% S 54.3%  worstDD P 49.5% S 54.3%
+  rolling 20y P50-TS  windows   359  P50>static  95.5%  median diff +2.16  p10 +0.32  p90 +2.74  medDD P 53.4% S 54.3%  worstDD P 53.4% S 54.3%
+  rolling 10y P50 vs VOL-matched static S84: P50>static  56.4%  median diff +0.33  p10 -1.37  p90 +2.64  medDD P 40.3% S 35.7%
+
+=== Swtzrlnd (French, USD returns), US T-bill cash: 197602..202512 (599 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH              10.94%  16.5%  46.7%   0.00
+P50-SMA10       10.30%  14.2%  33.2%   1.80
+P50r-SMA10      10.30%  13.9%  31.0%   1.80
+P50-TSMOM12     10.44%  13.8%  31.5%   1.44
+SMA10            9.41%  13.0%  30.8%   1.80
+static matched on worst DD: equity  68.5%  CAGR   9.13% vol  11.3% maxDD  33.2%  -> P50 minus static: +1.17 pts/yr
+static matched on vol:      equity  85.8%  CAGR  10.17% vol  14.2% maxDD  40.8%  -> P50 minus static: +0.13 pts/yr
+  sub 2010-2026              BH   9.33%/26.3%  P50   8.35%/20.9%  S68   6.94%/17.9%  P50-S +1.41
+  rolling 10y P50     windows   479  P50>static  79.5%  median diff +1.28  p10 -0.41  p90 +2.60  medDD P 22.7% S 18.1%  worstDD P 33.2% S 33.0%
+  rolling 10y P50r    windows   479  P50>static  77.7%  median diff +1.28  p10 -0.64  p90 +2.97  medDD P 22.8% S 18.1%  worstDD P 31.0% S 33.0%
+  rolling 10y P50-TS  windows   479  P50>static  81.0%  median diff +1.17  p10 -0.39  p90 +3.03  medDD P 21.4% S 18.1%  worstDD P 31.5% S 33.0%
+  rolling 20y P50     windows   359  P50>static  99.7%  median diff +1.20  p10 +0.28  p90 +2.09  medDD P 33.2% S 33.0%  worstDD P 33.2% S 33.0%
+  rolling 20y P50r    windows   359  P50>static  98.9%  median diff +1.35  p10 +0.19  p90 +2.20  medDD P 31.0% S 33.0%  worstDD P 31.0% S 33.0%
+  rolling 20y P50-TS  windows   359  P50>static  93.3%  median diff +1.33  p10 +0.30  p90 +2.70  medDD P 31.5% S 33.0%  worstDD P 31.5% S 33.0%
+  rolling 10y P50 vs VOL-matched static S86: P50>static  63.9%  median diff +0.34  p10 -2.37  p90 +1.54  medDD P 22.7% S 27.1%
+
+=== UK (French, USD returns), US T-bill cash: 197602..202512 (599 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH              10.25%  18.6%  59.1%   0.00
+P50-SMA10        9.41%  15.9%  45.2%   1.76
+P50r-SMA10       9.36%  15.0%  34.7%   1.76
+P50-TSMOM12      9.51%  15.4%  45.3%   1.20
+SMA10            8.05%  13.8%  27.4%   1.76
+static matched on worst DD: equity  73.3%  CAGR   8.95% vol  13.5% maxDD  45.2%  -> P50 minus static: +0.46 pts/yr
+static matched on vol:      equity  85.9%  CAGR   9.60% vol  15.9% maxDD  52.0%  -> P50 minus static: -0.19 pts/yr
+  sub 2010-2026              BH   6.26%/30.9%  P50   5.14%/26.8%  S73   5.03%/22.6%  P50-S +0.11
+  rolling 10y P50     windows   479  P50>static  58.5%  median diff +0.29  p10 -0.78  p90 +1.75  medDD P 26.8% S 22.5%  worstDD P 45.2% S 45.0%
+  rolling 10y P50r    windows   479  P50>static  49.7%  median diff -0.02  p10 -1.93  p90 +3.15  medDD P 23.9% S 22.5%  worstDD P 34.7% S 45.0%
+  rolling 10y P50-TS  windows   479  P50>static  90.4%  median diff +0.65  p10 +0.01  p90 +1.60  medDD P 25.7% S 22.5%  worstDD P 45.3% S 45.0%
+  rolling 20y P50     windows   359  P50>static  85.2%  median diff +0.66  p10 -0.09  p90 +1.29  medDD P 45.2% S 45.0%  worstDD P 45.2% S 45.0%
+  rolling 20y P50r    windows   359  P50>static  68.8%  median diff +1.15  p10 -0.86  p90 +1.95  medDD P 34.7% S 45.0%  worstDD P 34.7% S 45.0%
+  rolling 20y P50-TS  windows   359  P50>static  99.7%  median diff +0.80  p10 +0.39  p90 +1.31  medDD P 45.3% S 45.0%  worstDD P 45.3% S 45.0%
+  rolling 10y P50 vs VOL-matched static S86: P50>static  41.3%  median diff -0.33  p10 -2.08  p90 +1.33  medDD P 26.8% S 26.2%
+
+=== US S&P composite (Shiller, monthly averages), GS10/12 cash proxy: 187203..202306 (1816 months after the 13-month warm-up)
+strategy          CAGR    vol  maxDD  sw/yr
+BH               8.98%  14.1%  81.8%   0.00
+P50-SMA10       10.19%  10.3%  52.1%   1.22
+P50r-SMA10       9.94%  11.0%  62.1%   1.22
+P50-TSMOM12      9.52%  10.1%  51.8%   0.90
+SMA10           10.62%  10.0%  46.1%   1.22
+static matched on worst DD: equity  50.1%  CAGR   7.03% vol   7.0% maxDD  52.1%  -> P50 minus static: +3.16 pts/yr
+static matched on vol:      equity  73.6%  CAGR   8.05% vol  10.3% maxDD  68.9%  -> P50 minus static: +2.14 pts/yr
+  sub 1872-1926              BH   7.23%/34.0%  P50   8.19%/18.1%  S50   5.77%/15.3%  P50-S +2.42
+  sub 1927-2023              BH   9.98%/81.8%  P50  11.34%/52.1%  S50   7.75%/52.1%  P50-S +3.59
+  rolling 10y P50     windows  1696  P50>static  97.8%  median diff +3.07  p10 +1.18  p90 +5.84  medDD P 13.0% S 12.3%  worstDD P 52.1% S 52.0%
+  rolling 10y P50r    windows  1696  P50>static  99.2%  median diff +2.77  p10 +0.87  p90 +5.58  medDD P 18.3% S 12.3%  worstDD P 62.1% S 52.0%
+  rolling 10y P50-TS  windows  1696  P50>static  91.5%  median diff +2.42  p10 +0.11  p90 +5.26  medDD P 14.0% S 12.3%  worstDD P 51.8% S 52.0%
+  rolling 20y P50     windows  1576  P50>static 100.0%  median diff +3.20  p10 +2.09  p90 +4.66  medDD P 15.8% S 15.5%  worstDD P 52.1% S 52.0%
+  rolling 20y P50r    windows  1576  P50>static 100.0%  median diff +2.79  p10 +1.78  p90 +4.51  medDD P 22.6% S 15.5%  worstDD P 62.1% S 52.0%
+  rolling 20y P50-TS  windows  1576  P50>static  99.2%  median diff +2.49  p10 +0.76  p90 +4.25  medDD P 18.0% S 15.5%  worstDD P 51.8% S 52.0%
+  rolling 10y P50 vs VOL-matched static S74: P50>static  92.9%  median diff +2.21  p10 +0.52  p90 +3.86  medDD P 13.0% S 19.5%
+
+=== Summary: P50-SMA10 minus drawdown-matched static mix, full sample, and rolling 10-year windows
+sample      w_dd full d/yr vol-match 10y win% 10y med 20y win% 20y med 10y vol-m win%    med
+US           58%    +2.11    +1.01    90.2%   +2.00    99.9%   +2.16          84.2%  +1.01
+DEV          65%    +1.37    +0.53   100.0%   +1.75   100.0%   +1.59          92.1%  +0.86
+Austria      65%    +1.53    +0.88    73.7%   +1.00    97.2%   +1.54          72.5%  +0.70
+Austrlia     81%    -0.37    -0.60    31.7%   -0.38    40.9%   -0.19          21.1%  -0.59
+Belgium      74%    +0.79    +0.29    77.7%   +0.72    98.9%   +0.98          58.0%  +0.15
+Canada       70%    +1.21    +0.58    74.1%   +0.67    87.8%   +1.33          62.4%  +0.29
+Denmark      64%    +2.01    +0.97   100.0%   +2.71   100.0%   +2.53          89.1%  +1.08
+Finland      71%    +2.92    +2.82    83.6%   +3.05    99.5%   +2.91          82.0%  +2.94
+France       61%    +1.63    +0.70    83.9%   +2.27   100.0%   +1.99          66.0%  +1.29
+Germany      73%    +0.55    +0.15    75.4%   +0.75   100.0%   +0.75          57.2%  +0.14
+HongKong     80%    -0.07    -0.31    40.7%   -0.30    52.9%   +0.12          36.7%  -0.40
+Ireland      67%    +0.70    +0.22    48.1%   -0.02    54.5%   +0.11          59.2%  +0.33
+Italy        58%    +1.92    +1.33    72.9%   +1.41    74.9%   +1.03          67.2%  +1.09
+Japan        68%    +1.24    +0.93    68.3%   +1.03    93.9%   +1.34          59.9%  +0.71
+Nethrlnd     72%    +1.33    +0.31    87.9%   +1.22    97.8%   +1.31          77.9%  +0.35
+NewZland     66%    +0.04    -0.32    57.9%   +0.26    92.6%   +0.80          46.1%  -0.16
+Norway       70%    +0.56    +0.19    74.3%   +0.69    93.6%   +0.79          58.9%  +0.20
+Singapor     62%    +2.45    +1.86    82.5%   +1.99   100.0%   +2.56          73.1%  +1.52
+Spain        45%    +2.78    +1.60    88.1%   +3.73   100.0%   +3.14          64.7%  +2.02
+Sweden       74%    +1.02    +0.43    67.8%   +1.22   100.0%   +1.45          56.4%  +0.33
+Swtzrlnd     68%    +1.17    +0.13    79.5%   +1.28    99.7%   +1.20          63.9%  +0.34
+UK           73%    +0.46    -0.19    58.5%   +0.29    85.2%   +0.66          41.3%  -0.33
+SHILLER      50%    +3.16    +2.14    97.8%   +3.07   100.0%   +3.20          92.9%  +2.21
+
+Samples where P50 beats the DD-matched static mix over the full sample: 21 of 23
+Countries: 18 of 20; pooled country 10-y windows: 8740, P50 ahead in 71.3%, median +0.92; vol-matched: ahead in 59.9%, median +0.34
+Countries where P50 beats the VOL-matched static mix over the full sample: 16 of 20
+Trial count of this run (Q-055): 5 strategies + 101 static shares per sample, 23 samples; no parameter chosen on results (SMA10, TSMOM12 fixed; 50/50 fixed).
