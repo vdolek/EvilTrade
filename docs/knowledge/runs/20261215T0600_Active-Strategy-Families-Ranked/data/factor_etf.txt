@@ -1,0 +1,23 @@
+ETF share class NAV, USD, calendar years 2016-2025 (iShares factsheets, Nov 2026)
+IWMO momentum      CAGR  13.59 %  growth x 3.58  sd(yearly)  16.3
+IWQU quality       CAGR  11.71 %  growth x 3.03  sd(yearly)  15.7
+IWVL value         CAGR   9.46 %  growth x 2.47  sd(yearly)  16.6
+MVOL min vol       CAGR   7.79 %  growth x 2.12  sd(yearly)   9.5
+SWDA MSCI World    CAGR  12.26 %  growth x 3.18  sd(yearly)  15.2
+IWMO momentum      minus SWDA: +1.34 pts/yr; beats SWDA in 6/10 years
+IWQU quality       minus SWDA: -0.54 pts/yr; beats SWDA in 5/10 years
+IWVL value         minus SWDA: -2.80 pts/yr; beats SWDA in 3/10 years
+MVOL min vol       minus SWDA: -4.47 pts/yr; beats SWDA in 2/10 years
+
+Yearly differences vs SWDA and a naive t-statistic (10 calendar years, independent-years assumption)
+IWMO momentum      mean diff +1.45 pts, sd 8.09, t = +0.57
+IWQU quality       mean diff -0.48 pts, sd 2.58, t = -0.59
+IWVL value         mean diff -2.69 pts, sd 10.73, t = -0.79
+MVOL min vol       mean diff -5.10 pts, sd 7.94, t = -2.03
+
+Including 2026 to 30 Nov (YTD as printed): IWMO 2.69 %, SWDA 7.43 %, IWQU 9.80, IWVL 24.53, MVOL 8.81
+IWMO momentum      2016-Nov 2026 CAGR  12.66 %
+IWQU quality       2016-Nov 2026 CAGR  11.63 %
+IWVL value         2016-Nov 2026 CAGR  10.84 %
+MVOL min vol       2016-Nov 2026 CAGR   7.94 %
+SWDA MSCI World    2016-Nov 2026 CAGR  11.90 %

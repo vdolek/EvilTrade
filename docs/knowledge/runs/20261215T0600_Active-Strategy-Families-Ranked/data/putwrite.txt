@@ -1,0 +1,16 @@
+2002-03-22 PUT (total return, incl. T-bill interest)  2004-03-16..2026-12-14 CAGR   7.43 %  maxDD  37.1 %
+2002-03-22 BXM (total return)                         2002-03-22..2026-12-14 CAGR   5.91 %  maxDD  40.1 %
+2002-03-22 SPX (price only, no dividends)             2002-03-22..2026-12-14 CAGR   7.57 %  maxDD  56.8 %
+
+2007-07-02 PUT (total return, incl. T-bill interest)  2007-07-02..2026-12-14 CAGR   6.90 %  maxDD  37.1 %
+2007-07-02 BXM (total return)                         2007-07-02..2026-12-14 CAGR   5.59 %  maxDD  40.1 %
+2007-07-02 SPX (price only, no dividends)             2007-07-02..2026-12-14 CAGR   8.16 %  maxDD  56.8 %
+
+2010-01-04 PUT (total return, incl. T-bill interest)  2010-01-04..2026-12-14 CAGR   7.90 %  maxDD  28.9 %
+2010-01-04 BXM (total return)                         2010-01-04..2026-12-14 CAGR   6.98 %  maxDD  30.3 %
+2010-01-04 SPX (price only, no dividends)             2010-01-04..2026-12-14 CAGR  11.33 %  maxDD  33.9 %
+
+2016-01-04 PUT (total return, incl. T-bill interest)  2016-01-04..2026-12-14 CAGR   7.93 %  maxDD  28.9 %
+2016-01-04 BXM (total return)                         2016-01-04..2026-12-14 CAGR   7.21 %  maxDD  30.3 %
+2016-01-04 SPX (price only, no dividends)             2016-01-04..2026-12-14 CAGR  12.04 %  maxDD  33.9 %
+
