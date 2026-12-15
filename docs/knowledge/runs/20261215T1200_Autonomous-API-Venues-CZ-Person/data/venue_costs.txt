@@ -1,0 +1,29 @@
+1) Index futures, one Eurex Micro-EURO STOXX 50 (FSXE), EUR 1 per point, tick EUR 0.50
+   notional 6075 EUR = 148,902 CZK
+   IBKR fixed (EUR 0.40/side, exch. incl.): 1-tick spread -> EUR 1.30 per round trip = 2.14 bps
+   IBKR fixed (EUR 0.40/side, exch. incl.): 2-tick spread -> EUR 1.80 per round trip = 2.96 bps
+   IBKR tiered (EUR 0.25 + 0.12 exch + 0.01 reg /side): 1-tick spread -> EUR 1.26 per round trip = 2.07 bps
+   IBKR tiered (EUR 0.25 + 0.12 exch + 0.01 reg /side): 2-tick spread -> EUR 1.76 per round trip = 2.90 bps
+   Saxo Classic (EUR 3/side + ~0.12 exch/side, exch. assumed as IBKR example): 1-tick spread -> EUR 6.74 per round trip = 11.09 bps
+   Saxo Classic (EUR 3/side + ~0.12 exch/side, exch. assumed as IBKR example): 2-tick spread -> EUR 7.24 per round trip = 11.92 bps
+
+2) Index options, contract size versus the account
+   Micro-DAX option (ODXS) EUR 1/point: underlying 25,188 EUR = 617,358 CZK
+   SPY option 100 shares: 69,743 USD = 1,589,373 CZK
+   account    2000 CZK: ODXS cash-secured cover 0.00x, SPY 0.00x
+   account    5000 CZK: ODXS cash-secured cover 0.01x, SPY 0.00x
+   account   50000 CZK: ODXS cash-secured cover 0.08x, SPY 0.03x
+   account  100000 CZK: ODXS cash-secured cover 0.16x, SPY 0.06x
+
+3) Spot crypto, one order of the whole account (one side), fee only (no spread)
+      2000 CZK: IBKR/zerohash 1.00 % | Kraken Pro tier 1 maker 0.40 % | Kraken Pro tier 1 taker 0.80 % | Kraken Pro tier 3 maker ($10K+ 30-day vol.) 0.22 % | eToro flat (Bronze-Gold) 1.00 %
+      5000 CZK: IBKR/zerohash 0.80 % | Kraken Pro tier 1 maker 0.40 % | Kraken Pro tier 1 taker 0.80 % | Kraken Pro tier 3 maker ($10K+ 30-day vol.) 0.22 % | eToro flat (Bronze-Gold) 1.00 %
+     50000 CZK: IBKR/zerohash 0.18 % | Kraken Pro tier 1 maker 0.40 % | Kraken Pro tier 1 taker 0.80 % | Kraken Pro tier 3 maker ($10K+ 30-day vol.) 0.22 % | eToro flat (Bronze-Gold) 1.00 %
+    100000 CZK: IBKR/zerohash 0.18 % | Kraken Pro tier 1 maker 0.40 % | Kraken Pro tier 1 taker 0.80 % | Kraken Pro tier 3 maker ($10K+ 30-day vol.) 0.22 % | eToro flat (Bronze-Gold) 1.00 %
+   IBKR minimum stops binding at 972 USD = 22,156 CZK per order
+
+4) Fixed monthly data cost at IBKR (non-professional, read 2026-12-15) as % of account a year
+   Eurex Core L1: 2000: 0.00 %, 5000: 0.00 %, 50000: 0.00 %, 100000: 0.00 %
+   CME Real-Time L1: 2000: 21.19 %, 5000: 8.48 %, 50000: 0.85 %, 100000: 0.42 %
+   OPRA L1: 2000: 20.51 %, 5000: 8.20 %, 50000: 0.82 %, 100000: 0.41 %
+   IBKR turns market data off below USD 500 equity = 11,394 CZK
