@@ -1,7 +1,7 @@
 # Autonomous API venues for a Czech natural person: futures, options, stocks/ETFs and spot crypto
 
 - Run: 20261215T1200_Autonomous-API-Venues-CZ-Person
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Platforms and fees
 - Questions: Q-090 (absorbs Q-041, touches Q-064)   Decisions: D4 (also D2, D3)

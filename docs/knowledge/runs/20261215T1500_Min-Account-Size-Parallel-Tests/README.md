@@ -1,7 +1,7 @@
 # Minimum account size per candidate strategy, and parallel small test accounts
 
 - Run: 20261215T1500_Min-Account-Size-Parallel-Tests
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Risk management
 - Questions: Q-091   Decisions: D6, D5, D1 (also D4, D3)

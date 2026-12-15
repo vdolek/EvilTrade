@@ -1,7 +1,7 @@
 # Crypto edges after retail fees at MiCA venues and full Czech tax
 
 - Run: 20261215T0900_Crypto-Edges-After-Fees-And-CZ-Tax
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Markets and products
 - Questions: Q-089 (absorbs Q-019)   Decisions: D2, D3, D1, D7
@@ -321,3 +321,7 @@ Leads not accessed: BIS WP 1087 full PDF (bot challenge); NBER w24877 (403); Han
 returned HTML); Cheah, Luo, Zhang, Sung, "Predictability of bitcoin returns", European Journal of
 Finance 2022 (Southampton eprint 444582, 403); Bitstamp, Bitvavo and Coinbase fee pages (403 or
 redirect).
+
+## Review note (2026-12-15, review 20261215T2100)
+- Implications, D2: "Kraken Pro is the cheapest found for an API bot" is superseded by run 20261215T1200 (same day): Kraken's EEA terms (2 Dec 2026) contain a literal clause against "bots ... scripts ... or any other forms of automation" on its content, which the terms define to include its APIs, while its support page allows trading bots, so a bot there needs Kraken's written confirmation first; and IBKR Ireland's spot crypto (zerohash, 0.18 % a side) is cheaper than Kraken Pro tier 1 for orders above about 22 000 CZK. Coinmate remains the domestic option.
+- Return over time (point 10) uses the separate 100 000 CZK crypto exemption. That holds only if the user has no other crypto sales in the year; asked as U-17 in DECISIONS.md. Without the exemption the projected results are lower.

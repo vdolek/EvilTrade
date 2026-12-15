@@ -1,7 +1,7 @@
 # Czech tax on active instruments: futures, options, crypto and short-held securities
 
 - Run: 20261215T1800_CZ-Tax-Active-Instruments
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: CZ regulation and taxes
 - Questions: Q-036, Q-037 (reopened), Q-095   Decisions: D7, D2, D1

@@ -1,7 +1,7 @@
 # Active strategy families ranked by post-publication, net-of-cost evidence of beating buy and hold in return
 
 - Run: 20261215T0600_Active-Strategy-Families-Ranked
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Strategies
 - Questions: Q-088 (reopens Q-012)   Decisions: D1, D5, D3
@@ -285,3 +285,7 @@ SG CTA / SG Trend index pages (Incapsula block); BarclayHedge BTOP50 (Cloudflare
 w14424 and w20439 PDFs (HTTP 403); core.ac.uk copy of Huang et al. (HTTP 403); Cboe SPXTR history
 (access denied); Novy-Marx and Velikov published JFE version; Man trend-enhanced UCITS ETF
 documents (only trade press seen).
+
+## Review note (2026-12-15, review 20261215T2100)
+- Row #15: the press release opened is dated 3 February 2026 and announces the **Xetra listing** of the iMGP DBi Managed Futures UCITS ETF; it does not state that the fund was "launched 2025". The launch date of the UCITS fund was not checked. Conclusion unchanged (a retail-accessible managed-futures UCITS ETF exists; its live UCITS record is short).
+- `data/grid.txt` keeps the benchmark's own 100 000 CZK exemption at its default; after U-14 (yes, 2026-12-14) it should be 0 for this user. At 3 years the benchmark is exempt by the time test, so row #16 is unchanged; the 1-year rows of the grid are slightly favourable to the benchmark's tax. No conclusion changes.

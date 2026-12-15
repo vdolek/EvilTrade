@@ -1,7 +1,7 @@
 # Devil's advocate: can a well-designed intraday algorithm beat buy and hold for this user?
 
 - Run: 20261215T0300_DA-Intraday-Algo-Steelman
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Strategies
 - Questions: Q-087 (absorbs Q-013)   Decisions: D3, D1, D5
