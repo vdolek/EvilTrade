@@ -6,7 +6,7 @@ only bootstrap a run and point here. If a prompt and this file disagree, this fi
 **Scheduled runs never edit this file.** It changes only when the user (Martin) asks for it.
 
 Contents: [1 Schedule](#1-schedule) · [2 Files and who edits them](#2-files-and-who-edits-them) ·
-[3 All runs](#3-all-runs) · [4 Research rules](#4-research-rules) ·
+[3 All runs](#3-all-runs) · [4 Research rules](#4-research-rules) (4.6 direction and risk limits, 4.7 own backtests) ·
 [5 Planning run](#5-planning-run-0000) · [6 Research run](#6-research-run) ·
 [7 Review run](#7-review-run-2100) · [8 Weekly checkpoint](#8-weekly-checkpoint-sunday) ·
 [9 Templates](#9-templates)
@@ -33,6 +33,8 @@ must be in the repository.
 | `BENCHMARK.md`, `tools/benchmark.py` | Standard benchmark and cost model | Review run may update parameter values that a run verified from primary sources (with link and date). Structure changes need the user |
 | `INDEX.md` | Reviewed conclusions, coverage table, table of runs | Review run only. It is the quality gate: nothing enters INDEX.md unreviewed |
 | `open-questions.md` | Backlog of research questions | Review run maintains the tables. **Any run may append lines to the "Inbox" section at the end of the file** |
+| `trials.md` | Trial register of every rule tested on history (4.7) | Any run may append rows; nobody edits existing rows |
+| `tools/backtest/` | Shared backtest code (4.7) | Any research run may add or fix code; say so in its README |
 | `runs/<folder>/` | One folder per run | Only the run that owns it. The review run may add a dated "Review note" and change the `Status` line |
 
 Why this split: research runs can record new questions immediately (append-only, so git
@@ -222,6 +224,57 @@ Answer each point in the README. "Not reported" is an acceptable answer and lowe
   strongest counter-arguments.
 - No gambling: no martingale, no unhedged leverage as a core strategy, no "get rich" claims.
 
+### 4.6 Research direction and risk limits (user, 2026-12-15)
+
+The user's rules from the project thread of 2026-12-15 (approved by him at about 21:31 Prague).
+The 21:00 review records them in `DECISIONS.md`; until then this section is the reference.
+
+- **Goal:** find a bot strategy that beats buy and hold of the benchmark **in return** after
+  all costs and Czech tax, in any market and at **any horizon**. Intraday is the user's guess
+  for where the "dynamics" are, not a requirement: compare intraday, swing and position
+  candidates on equal terms. Also report strategies with a lower return but low correlation to
+  equities, marked as a complement to the user's own buy and hold, not as a success.
+- **Account size:** up to 500 000 CZK, 1 000 000 CZK in the extreme case (standard sizes in
+  `BENCHMARK.md`). Every strategy assessment recommends an account size and gives return
+  estimates per size (`--project`).
+- **Risk limit of the live account:** a drawdown of **20 % from the account's peak** stops all
+  trading and waits for the user. A strategy whose realistic worst case (backtest drawdown
+  plus a margin for live decay) would hit this limit often must say so.
+- **Leverage:** at most **1x** (total notional of open positions at most the account equity).
+  Higher leverage only if a run supports it with evidence **and** the user confirms it.
+- **Own historical tests are allowed and expected** (section 4.7).
+- **Data budget:** free data first. Paid data only as a one-off purchase of about
+  **USD 100** at most, and only when a run shows why it is needed; the run proposes it, the
+  user buys it. Never commit licensed raw data to the public repository.
+- **CFDs:** excluded until the user decides otherwise.
+- **Realism (4.5) still applies.** The user wants the research to find a way to earn long
+  term, but "nothing found beats buy and hold" remains a valid answer, stated plainly.
+
+### 4.7 Own backtests
+
+A run may write and run its own backtest code to test a candidate rule on history.
+
+- Code goes to `tools/backtest/` (shared, reusable, Python 3, standard library plus common
+  packages such as pandas and numpy) or to the run's `data/` (one-off). Results, parameters
+  and a short summary go to the run's `data/`. The repository is public: commit code, derived
+  results and small free datasets whose licence allows it; for licensed or large data commit
+  only a script that downloads it and a checksum.
+- **Pre-register before running:** the rule, its parameters, the sample, the in-sample and
+  out-of-sample split (or walk-forward scheme) and the success criterion go into the
+  pre-registration in the start commit. Parameters are not tuned on the out-of-sample part.
+- **Costs:** commissions, spread, slippage, financing and FX at the levels of the venue the
+  strategy would use (`BENCHMARK.md`, runs on venues), and Czech tax for the comparison with
+  the benchmark (`tools/benchmark.py`). A result without costs is not reported as a result.
+- **Multiple testing:** every rule, parameter set and sample tried is logged in the trial
+  register `docs/knowledge/trials.md` (append-only: date, run, rule, parameters, sample,
+  Sharpe ratio, kept or dropped), and results are reported with the deflated Sharpe ratio
+  using the register's honest trial count.
+- **Confidence:** an own backtest is evidence type `own` (low), however good it looks. It can
+  support, refute or bound published evidence; it can raise a conclusion above low only
+  together with independent published out-of-sample evidence.
+- Check data quality and say how: gaps, survivorship, look-ahead (signals use only data
+  available at decision time), continuous-contract rolls for futures, time zones.
+
 ## 5. Planning run (00:00)
 
 Planning only. Do not research topics in depth.
@@ -284,7 +337,7 @@ Planning only. Do not research topics in depth.
    archive; run at least one more search specifically for evidence against the conclusion;
    check each confidence against the cap in 4.3. Record the result in the README under
    "Self-check" (claim, result, changes made).
-6. Where useful, add small reproducible calculations in `data/`. Use `tools/benchmark.py` and
+6. Where useful, add small reproducible calculations in `data/`; own backtests follow 4.7. Use `tools/benchmark.py` and
    the account sizes and assumptions of `BENCHMARK.md` for comparisons with the benchmark, and
    state any parameter you override and why. Always report the scenario grid of the tool
    (several benchmark returns and the volatile-returns check, see `BENCHMARK.md`), not only

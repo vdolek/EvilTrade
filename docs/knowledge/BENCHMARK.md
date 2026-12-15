@@ -28,9 +28,14 @@ Broker: Trading 212 Invest, CZK deposited by bank transfer and converted once to
 | Test | 2 000 CZK | middle of the user's test range |
 | Test max | 5 000 CZK | top of the user's test range |
 | Scaled | 50 000 CZK | the user's target if the bot earns trust |
-| Scaled max | 100 000 CZK | the user's upper limit |
+| Scaled max | 100 000 CZK | the user's former upper limit (until 2026-12-15) |
+| Large | 250 000 CZK | intermediate step, added 2026-12-15 |
+| Large target | 500 000 CZK | the user's account limit from 2026-12-15 |
+| Large max | 1 000 000 CZK | the user's extreme limit from 2026-12-15 |
 
-Report results for all four. A strategy that only works at one size has to say so. Other
+Report results for all seven (user, 2026-12-15: the account limit is 500 000 CZK, 1 000 000 CZK
+in the extreme case, and the research must recommend an account size with return estimates
+per size). Sizes below 50 000 CZK matter only for the test stage. A strategy that only works at one size has to say so. Other
 starting sizes can be computed with `--accounts`.
 
 ## Standard horizons

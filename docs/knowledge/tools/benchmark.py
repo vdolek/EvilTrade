@@ -23,7 +23,7 @@ import random
 import sys
 from dataclasses import asdict, dataclass
 
-ACCOUNT_SIZES_CZK = [2_000, 5_000, 50_000, 100_000]
+ACCOUNT_SIZES_CZK = [2_000, 5_000, 50_000, 100_000, 250_000, 500_000, 1_000_000]  # 250k+ added 2026-12-15 (user)
 GRID_BENCHMARK_RETURNS = [0.0, 0.04, 0.07, 0.10]  # scenarios, not forecasts
 GRID_VOLATILITY = 0.20  # yearly volatility of the active strategy in the grid's volatile check
 
