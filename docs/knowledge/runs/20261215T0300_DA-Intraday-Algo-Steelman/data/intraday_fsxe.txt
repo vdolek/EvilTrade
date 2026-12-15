@@ -1,0 +1,32 @@
+FSXE notional 148,902 CZK; tick 0.82 bps; fee per round trip 1.32 bps
+round-trip cost base (1 tick): 2.14 bps of notional
+round-trip cost pessimistic (2 ticks): 2.96 bps of notional
+
+Overlay on top of buy and hold (account holds the ETF; futures add 250 round trips a year):
+edge bps/rt | cost case | account | fraction | overlay net CZK/yr after tax | as % of account
+rONFH in-sample                   1.67 | base (1 tick)          |   50000 | 2.98 |    -1,747 |  -3.49 %
+rONFH in-sample                   1.67 | base (1 tick)          |  100000 | 1.49 |    -1,747 |  -1.75 %
+rONFH in-sample                   1.67 | pessimistic (2 ticks)  |   50000 | 2.98 |    -4,810 |  -9.62 %
+rONFH in-sample                   1.67 | pessimistic (2 ticks)  |  100000 | 1.49 |    -4,810 |  -4.81 %
+rROD in-sample                    2.72 | base (1 tick)          |   50000 | 2.98 |     1,843 |   3.69 %
+rROD in-sample                    2.72 | base (1 tick)          |  100000 | 1.49 |     1,843 |   1.84 %
+rROD in-sample                    2.72 | pessimistic (2 ticks)  |   50000 | 2.98 |      -896 |  -1.79 %
+rROD in-sample                    2.72 | pessimistic (2 ticks)  |  100000 | 1.49 |      -896 |  -0.90 %
+rONFH post-publication (x0.42)    0.70 | base (1 tick)          |   50000 | 2.98 |    -5,354 | -10.71 %
+rONFH post-publication (x0.42)    0.70 | base (1 tick)          |  100000 | 1.49 |    -5,354 |  -5.35 %
+rONFH post-publication (x0.42)    0.70 | pessimistic (2 ticks)  |   50000 | 2.98 |    -8,418 | -16.84 %
+rONFH post-publication (x0.42)    0.70 | pessimistic (2 ticks)  |  100000 | 1.49 |    -8,418 |  -8.42 %
+rROD post-publication (x0.42)     1.14 | base (1 tick)          |   50000 | 2.98 |    -3,710 |  -7.42 %
+rROD post-publication (x0.42)     1.14 | base (1 tick)          |  100000 | 1.49 |    -3,710 |  -3.71 %
+rROD post-publication (x0.42)     1.14 | pessimistic (2 ticks)  |   50000 | 2.98 |    -6,773 | -13.55 %
+rROD post-publication (x0.42)     1.14 | pessimistic (2 ticks)  |  100000 | 1.49 |    -6,773 |  -6.77 %
+disappeared (Rosa 2022 OOS)       0.00 | base (1 tick)          |   50000 | 2.98 |    -7,966 | -15.93 %
+disappeared (Rosa 2022 OOS)       0.00 | base (1 tick)          |  100000 | 1.49 |    -7,966 |  -7.97 %
+disappeared (Rosa 2022 OOS)       0.00 | pessimistic (2 ticks)  |   50000 | 2.98 |   -11,030 | -22.06 %
+disappeared (Rosa 2022 OOS)       0.00 | pessimistic (2 ticks)  |  100000 | 1.49 |   -11,030 | -11.03 %
+
+Standalone gross yearly return for --project (edge x 252 x fraction), and vol (3.95 % x fraction):
+50000 {'rONFH in-sample': 12.54, 'rROD in-sample': 20.43, 'rONFH post-publication (x0.42)': 5.27, 'rROD post-publication (x0.42)': 8.58, 'disappeared (Rosa 2022 OOS)': 0.0} vol 11.8
+100000 {'rONFH in-sample': 6.27, 'rROD in-sample': 10.21, 'rONFH post-publication (x0.42)': 2.63, 'rROD post-publication (x0.42)': 4.29, 'disappeared (Rosa 2022 OOS)': 0.0} vol 5.9
+
+Account needed for 1x notional: 148902 CZK; for 0.5x: 297804
