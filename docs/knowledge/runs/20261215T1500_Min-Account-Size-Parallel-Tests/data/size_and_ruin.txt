@@ -1,0 +1,59 @@
+Part 1: notional of one contract and leverage (notional / account)
+  FSXE Micro-EURO STOXX 50 (EUR 1 x 6075): 148,777 CZK | 2000:  74.4x  5000:  29.8x  11408:  13.0x  20000:   7.4x  50000:   3.0x  100000:   1.5x
+  NES E-nano S&P 500 (USD 0.50 x 7652.86): 87,300 CZK | 2000:  43.7x  5000:  17.5x  11408:   7.7x  20000:   4.4x  50000:   1.7x  100000:   0.9x
+  N2K E-nano Russell 2000 (USD 0.50 x 2995.08): 34,166 CZK | 2000:  17.1x  5000:   6.8x  11408:   3.0x  20000:   1.7x  50000:   0.7x  100000:   0.3x
+  NDOW E-nano Dow (USD 0.05 x 53417.10): 60,936 CZK | 2000:  30.5x  5000:  12.2x  11408:   5.3x  20000:   3.0x  50000:   1.2x  100000:   0.6x
+  MES Micro E-mini S&P 500 (USD 5 x 7652.86): 873,000 CZK | 2000: 436.5x  5000: 174.6x  11408:  76.5x  20000:  43.7x  50000:  17.5x  100000:   8.7x
+
+Part 2: one contract held a year, P(equity falls below 50 %) / P(equity reaches 0)
+  (Student-t df 4 daily, drift 0; ruin ignores margin calls, which come earlier)
+  vol 18% leverage  0.5x: below 50 %   0.0%  to zero   0.0%
+  vol 18% leverage  1.0x: below 50 %   0.1%  to zero   0.0%
+  vol 18% leverage  1.5x: below 50 %   2.8%  to zero   0.0%
+  vol 18% leverage  2.0x: below 50 %  12.4%  to zero   0.1%
+  vol 18% leverage  3.0x: below 50 %  30.6%  to zero   2.2%
+  vol 18% leverage  7.0x: below 50 %  66.5%  to zero  40.3%
+  vol 18% leverage 17.0x: below 50 %  84.5%  to zero  72.0%
+  vol 25% leverage  0.5x: below 50 %   0.0%  to zero   0.0%
+  vol 25% leverage  1.0x: below 50 %   0.8%  to zero   0.0%
+  vol 25% leverage  1.5x: below 50 %  11.1%  to zero   0.0%
+  vol 25% leverage  2.0x: below 50 %  26.1%  to zero   0.6%
+  vol 25% leverage  3.0x: below 50 %  46.9%  to zero  11.7%
+  vol 25% leverage  7.0x: below 50 %  76.4%  to zero  55.6%
+  vol 25% leverage 17.0x: below 50 %  88.2%  to zero  79.3%
+
+Part 3: futures cost drag a year, 12 round trips of one contract
+    2000 CZK: FSXE 19.10% (Eurex data free) | E-nano 29.77% (incl. CME L1 USD 1.55/month; exchange fees not included)
+    5000 CZK: FSXE  7.64% (Eurex data free) | E-nano 11.91% (incl. CME L1 USD 1.55/month; exchange fees not included)
+   11408 CZK: FSXE  3.35% (Eurex data free) | E-nano  5.22% (incl. CME L1 USD 1.55/month; exchange fees not included)
+   20000 CZK: FSXE  1.91% (Eurex data free) | E-nano  2.98% (incl. CME L1 USD 1.55/month; exchange fees not included)
+   50000 CZK: FSXE  0.76% (Eurex data free) | E-nano  1.19% (incl. CME L1 USD 1.55/month; exchange fees not included)
+  100000 CZK: FSXE  0.38% (Eurex data free) | E-nano  0.60% (incl. CME L1 USD 1.55/month; exchange fees not included)
+  FSXE round trip 31.8 CZK; E-nano round trip >= 14.3 CZK; CME data 424 CZK/yr
+
+Part 4a: minimum track record length (years) for P(true SR > 0) = 95 %, normal IID
+  annual SR 0.2 (daily):   67.6 years
+  annual SR 0.2 (monthly):   67.8 years
+  annual SR 0.3 (daily):   30.1 years
+  annual SR 0.3 (monthly):   30.3 years
+  annual SR 0.5 (daily):   10.8 years
+  annual SR 0.5 (monthly):   11.0 years
+  annual SR 1.0 (daily):    2.7 years
+  annual SR 1.0 (monthly):    2.9 years
+
+Part 4b: K zero-skill strategies run in parallel for T years
+  T=1 y, K=2: expected best annual Sharpe by luck 0.52; P(at least one 'significant' at 5 %)  9.8%
+  T=1 y, K=4: expected best annual Sharpe by luck 1.05; P(at least one 'significant' at 5 %) 18.5%
+  T=1 y, K=6: expected best annual Sharpe by luck 1.30; P(at least one 'significant' at 5 %) 26.5%
+  T=2 y, K=2: expected best annual Sharpe by luck 0.37; P(at least one 'significant' at 5 %)  9.8%
+  T=2 y, K=4: expected best annual Sharpe by luck 0.74; P(at least one 'significant' at 5 %) 18.5%
+  T=2 y, K=6: expected best annual Sharpe by luck 0.92; P(at least one 'significant' at 5 %) 26.5%
+  T=3 y, K=2: expected best annual Sharpe by luck 0.30; P(at least one 'significant' at 5 %)  9.8%
+  T=3 y, K=4: expected best annual Sharpe by luck 0.61; P(at least one 'significant' at 5 %) 18.5%
+  T=3 y, K=6: expected best annual Sharpe by luck 0.75; P(at least one 'significant' at 5 %) 26.5%
+
+Part 4c: fills needed to estimate mean cost per fill within +/- h (95 %)
+  ETF Xetra hours, sd 2 bps, +/-0.5 bps: 62 fills
+  ETF incl. open/close, sd 5 bps, +/-1 bps: 97 fills
+  crypto maker/taker mix, sd 10 bps, +/-5 bps: 16 fills
+  micro future, sd 1 bp (1 tick ~0.8 bp), +/-0.5 bps: 16 fills
