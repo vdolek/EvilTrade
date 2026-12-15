@@ -246,7 +246,7 @@ The 21:00 review records them in `DECISIONS.md`; until then this section is the 
 - **Data budget:** free data first. Paid data only as a one-off purchase of about
   **USD 100** at most, and only when a run shows why it is needed; the run proposes it, the
   user buys it. Never commit licensed raw data to the public repository.
-- **CFDs:** excluded until the user decides otherwise.
+- **CFDs:** excluded (user, 2026-12-15 21:34: broker as counterparty, overnight financing, no tax exemption; exchange futures at IBKR cover the same markets at the new account sizes). Exception only if a run finds a strong strategy in a market with no exchange-traded future; it then goes back to the user.
 - **Realism (4.5) still applies.** The user wants the research to find a way to earn long
   term, but "nothing found beats buy and hold" remains a valid answer, stated plainly.
 
