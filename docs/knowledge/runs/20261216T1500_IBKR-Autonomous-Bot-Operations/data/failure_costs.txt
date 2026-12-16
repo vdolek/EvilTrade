@@ -1,0 +1,19 @@
+1) Market data subscription cost per year (non-professional, L1)
+   Eurex Core L1 (fee waived)        0.0 CZK/yr  0.000% of 250,000  0.000% of 500,000  0.000% of 1,000,000
+   CME L1                          423.9 CZK/yr  0.170% of 250,000  0.085% of 500,000  0.042% of 1,000,000
+   CME L1 + OPRA L1                834.1 CZK/yr  0.334% of 250,000  0.167% of 500,000  0.083% of 1,000,000
+
+2) Contracts needed for a 1x position in FSXE (notional ~149 000 CZK)
+   account   250,000 CZK -> 1.7 contracts (round down to stay <= 1x: 1)
+   account   500,000 CZK -> 3.4 contracts (round down to stay <= 1x: 3)
+   account 1,000,000 CZK -> 6.7 contracts (round down to stay <= 1x: 6)
+
+3) Duplicate-order failure: a 1x book accidentally doubled to 2x for one adverse move
+   adverse move 2%: extra loss 2% of equity (total 4% instead of 2%)
+   adverse move 5%: extra loss 5% of equity (total 10% instead of 5%)
+   adverse move 10%: extra loss 10% of equity (total 20% instead of 10%)
+
+4) Drawdown stop checked only at discrete times: realised drawdown can overshoot 20 %
+   at 81 % of peak, gap of 3% at 1x -> stop executes at 21.4% drawdown
+   at 81 % of peak, gap of 5% at 1x -> stop executes at 23.1% drawdown
+   at 81 % of peak, gap of 10% at 1x -> stop executes at 27.1% drawdown
