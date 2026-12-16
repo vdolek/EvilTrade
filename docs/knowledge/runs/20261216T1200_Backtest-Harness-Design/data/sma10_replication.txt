@@ -1,0 +1,19 @@
+Data: 1926-07-31 to 2026-10-31 (1204 monthly returns)
+Fill rule: same_close (month-end signal from month-end level, as the source run); the signal is known only at that close, so this is optimistic by the end-of-month execution gap (run 20261213T1800 measures it).
+
+1) Replication of run 20261211T0900 (before tax, no drawdown stop)
+   1927-2025: 99 years; mean yearly excess -1.35 pp; tracking error 12.1 pp; share of years rule trails 45 %; t -1.11
+   1927-2006: 80 years; mean yearly excess -1.13 pp; tracking error 12.2 pp; share of years rule trails 41 %; t -0.83
+   2007-2025: 19 years; mean yearly excess -2.29 pp; tracking error 12.3 pp; share of years rule trails 63 %; t -0.81
+   2009-2025: 17 years; mean yearly excess -4.80 pp; tracking error 7.7 pp; share of years rule trails 65 %; t -2.56
+   Source run printed: 1927-2025 mean -1.35 pp, TE 12.1 pp, trails 47 %, t -1.11
+
+2) With Czech tax (15 % of each positive year, no carry-forward), from 1926-07
+   buy and hold, taxed yearly (worst case, no 3-year test): CAGR 8.27 %, vol 18.3 %, max DD 83.7 %, Sharpe 0.35, round trips/yr 0.00, stopped at None
+   SMA10, taxed yearly: CAGR 7.94 %, vol 12.5 %, max DD 43.4 %, Sharpe 0.42, round trips/yr 0.73, stopped at None
+   SMA10, taxed, 20 % drawdown stop: CAGR 3.28 %, vol 3.7 %, max DD 23.8 %, Sharpe 0.01, round trips/yr 0.00, stopped at 1929-10-31
+   buy and hold held > 3 years (exempt): CAGR 10.34 %
+
+3) Statistics on the hold-out 2010-01 to end (after tax, no stop)
+   monthly T = 202, Sharpe (ann.) 0.58, PSR(0) 0.989, DSR with N = 28 trials 0.620
+   paper-to-live haircut of the full-sample result: base CAGR 5.32 %, pessimistic 4.07 %

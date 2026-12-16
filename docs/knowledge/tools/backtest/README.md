@@ -1,0 +1,37 @@
+# Backtest harness (`tools/backtest/`)
+
+Minimal, tested harness for own historical tests (PROTOCOL 4.7). Design, evidence and limits:
+[runs/20261216T1200_Backtest-Harness-Design](../../runs/20261216T1200_Backtest-Harness-Design/README.md).
+Python 3 with pandas and numpy; no other dependency. Any result is evidence type `own` (low).
+
+```
+python3 -m unittest docs/knowledge/tools/backtest/test_harness.py      # 15 tests
+python3 -I docs/knowledge/tools/backtest/examples/sma10_us_replication.py <F-F_Research_Data_Factors.csv>
+```
+
+## Rules a run must follow when using it
+
+1. **Pre-register** rule, parameters, sample, hold-out start or walk-forward scheme and the
+   success criterion in the start commit, before running anything (PROTOCOL 4.7).
+2. **Signal interface:** `signal(history) -> target weight`, where `history` holds bars up to
+   and including the decision bar. Default fill `next_open`; `next_close` for rules that need
+   the whole next bar; `same_close` only with `allow_same_bar_close=True` and a sentence in the
+   README on why the signal is known before that close.
+3. **Venue:** start from `VENUES`, restate every value with its source and date, override what
+   the run verified. Set `lot_value` (one contract in account currency) for futures. A run with
+   `VENUES["zero"]` reports no result.
+4. **Limits:** `leverage_cap=1.0` and `dd_stop=0.20` are the user's limits; any other value is
+   a sensitivity case and says so. A drawdown stop without a pre-registered re-entry rule stays
+   flat for good, which is what the live rule does until the user restarts it.
+5. **Tax:** yearly 15 % on a positive mark-to-market result, no loss carry-forward. For a
+   comparison with the benchmark also run `tools/benchmark.py` (grid, break-even in bps per
+   round trip, `--project`).
+6. **Trials:** every rule, parameter set and sample goes into `docs/knowledge/trials.md`
+   before the results are read; `walk_forward_select` returns the number of trials it used.
+   Report PSR and DSR with `trial_count(trials.md)`. Rows marked "harness validation" (a
+   replication of an already registered rule) are not counted again.
+7. **Haircut:** report the net result and `live_haircut()` (base and pessimistic) next to each
+   other; the haircut case is the one compared with the benchmark.
+8. **Data:** do not commit licensed raw data; commit a download script and sha256. State
+   gaps, survivorship (point-in-time universe for crypto and stocks), roll rule of continuous
+   futures, time zone and bar timestamp convention (bar labelled by its close).

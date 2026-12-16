@@ -1,0 +1,13 @@
+Why the harness shows a different "share of years the rule trails" than run 20261211T0900
+while mean yearly excess, tracking error and t-statistic agree exactly (sma10_replication.txt):
+
+With switch cost 0 both codes give the same count of trailing years:
+  source run code  : 1927-2025 44 of 99, 2007-2025 11 of 19
+  harness          : 1927-2025 44 of 99, 2007-2025 11 of 19
+With 10 bps per switch: source 47 of 99 (47 %), harness 45 % (1927-2025); 2007-2025 58 % vs 63 %.
+Cause: the source code books the switch cost in the month after the decision; the harness books it
+at the decision bar's close, where a month-end fill pays it. Switches at a December close move a
+0.1 % cost between calendar years and flip years that were otherwise exactly level with buy and
+hold (30 of the 99 years are fully invested, excess exactly 0 before costs). Over the whole
+sample the money is identical. Verdict: replication succeeds; the count statistic is sensitive
+to cost timing and should be read with that in mind.

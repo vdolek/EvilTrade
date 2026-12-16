@@ -1,0 +1,6 @@
+DSR reproduction of Bailey and Lopez de Prado (2014) numerical example; inputs N=100, V=1/2 (annual), T=1250, skew -3, kurt 10 inferred and confirmed by the printed outputs
+N=100 skew=-3 kurt=10: SR0 per period 0.1132, DSR 0.9004
+N=46 skew=-3 kurt=10: SR0 per period 0.1004, DSR 0.9505
+N=88 skew=0 kurt=3: SR0 per period 0.1111, DSR 0.9505
+N=89 skew=0 kurt=3: SR0 per period 0.1113, DSR 0.9498
+paper prints: 90% (N=100), 0.9505 (N=46), 95% reached after N=88 for normal returns

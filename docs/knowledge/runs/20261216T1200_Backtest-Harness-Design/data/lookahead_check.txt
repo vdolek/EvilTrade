@@ -1,0 +1,4 @@
+Own look-ahead check (run 20261216T1200): random walk, 5000 bars, seed 7; rule "long if close[t] > close[t-1]" decided on bar t; annualised Sharpe of the harness with fill next_open and same_close, and of a vectorised version that (wrongly) uses the same bar's return.
+next_open -0.132
+same_close -0.129
+lookahead oracle 10.87
