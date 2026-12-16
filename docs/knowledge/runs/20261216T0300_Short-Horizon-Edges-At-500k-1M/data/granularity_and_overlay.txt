@@ -1,0 +1,17 @@
+One FSXE contract = 6008.3 x EUR 1 x 24.49 = 147,143 CZK
+Account   250,000: max contracts at <=1x = 1, exposure = 0.59x; contracts per month for one daily round trip = 42 (IBKR lowest tier is <= 1,000)
+Account   500,000: max contracts at <=1x = 3, exposure = 0.88x; contracts per month for one daily round trip = 126 (IBKR lowest tier is <= 1,000)
+Account 1,000,000: max contracts at <=1x = 6, exposure = 0.88x; contracts per month for one daily round trip = 252 (IBKR lowest tier is <= 1,000)
+Cost per side: commission 0.67 bp + half tick 0.42 bp = 1.08 bp; per round trip 2.16 bp
+benchmark.py inputs: --fee-pct 0.0000666 --half-spread-pct 0.0000416 (proportional: no account-size effect)
+
+# Long-or-flat overlay on a core 1x FSXE position (stays within the 1x cap):
+# Baltussen et al. (2021) Table 6 Panel A, equity index futures 1974-2020, before costs:
+long-flat last half hour = (LS 6.86 + AL 0.44)/2 = 3.65 %/yr; gain over always holding = 3.21 %/yr (in-sample, gross)
+round trips ~125/yr x 2.16 bp = 2.70 %/yr
+  optimistic, no decay: gross overlay 3.21 %/yr, net of trading cost +0.51 %/yr -> strategy gross for --project = 7 % + 3.21 = 10.21 %
+  base, 58 % post-publication haircut (McLean-Pontiff): gross overlay 1.35 %/yr, net of trading cost -1.36 %/yr -> strategy gross for --project = 7 % + 1.35 = 8.35 %
+  pessimistic, edge gone (Rosa 2022 OOS): gross overlay 0.00 %/yr, net of trading cost -2.70 %/yr -> strategy gross for --project = 7 % + 0.00 = 7.00 %
+benchmark.py break-even (7 % scenario, 125 round trips, futures taxed yearly, no exemption): 10.76 % gross,
+i.e. the overlay must add 3.76 points a year = 3.0 bps gross per round trip; in-sample it adds 2.6 bps.
+in-sample gross per round trip = 2.57 bps; needed = 3.01 bps
