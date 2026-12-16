@@ -1,0 +1,3 @@
+BTCUSDT-1m-2023-03.csv: rows=44560 expected=44640 missing=80 gaps=1 duplicates=0 zero_volume=72 bad_ohlc=0 first=2023-03-01 00:00 UTC last=2023-03-31 23:59 UTC
+  gap of 80 minutes after 2023-03-24 12:39 UTC
+BTCUSDT-1m-2026-11.csv: rows=43200 expected=43200 missing=0 gaps=0 duplicates=0 zero_volume=0 bad_ohlc=0 first=2026-11-01 00:00 UTC last=2026-11-30 23:59 UTC
