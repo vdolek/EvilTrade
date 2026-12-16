@@ -1,7 +1,7 @@
 # Short-horizon edges at 250 000 to 1 000 000 CZK
 
 - Run: 20261216T0300_Short-Horizon-Edges-At-500k-1M
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Strategies
 - Questions: Inbox P1 (direction change 2, "which strategies of any horizon"), Q-106, Q-107   Decisions: D1, D3
@@ -259,3 +259,13 @@ Leads not accessed:
 - Chague et al. full text, https://repositorio.fgv.br/bitstreams/0f00dd78-6909-4f91-84d5-aef8803e6436/download (returned HTML).
 - Kuo and Lin (2013) working paper, https://repository.hku.hk/bitstream/10722/184789/1/content.pdf (proxy 502).
 - CME Micro E-mini contract specifications (cmegroup.com, connection refused).
+
+## Review note (2026-12-16, review 20261216T2100)
+
+The overlay projection (#16, `data/project_longflat_overlay.txt`) treats the held future as earning
+the index return. Run 20261216T1800 shows that an IBKR futures account earns almost no interest on
+its cash below a NAV of USD 100 000 while the future's price deducts it, so at 250 000 CZK the held
+future trails the index by up to 4 to 5 points a year unless idle cash sits in a money-market ETF.
+The overlay's 10-year results are therefore optimistic; with the cash effect they are 1.36 / 1.50 /
+1.72 million CZK at 1 000 000 CZK (run 20261216T1800 #5). The conclusion (no short-horizon rule beats
+buy and hold at 1x) is unchanged and strengthened. All checked claims confirmed.

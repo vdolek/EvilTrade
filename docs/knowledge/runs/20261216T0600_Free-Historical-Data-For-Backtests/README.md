@@ -1,7 +1,7 @@
 # Free historical data for backtests
 
 - Run: 20261216T0600_Free-Historical-Data-For-Backtests
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Backtesting and data
 - Questions: Inbox P1 (2026-12-15, historical intraday data), Q-107   Decisions: D6

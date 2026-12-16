@@ -1,7 +1,7 @@
 # Devil's advocate: self-run futures trend-following bot at 500 000 to 1 000 000 CZK
 
 - Run: 20261216T0900_DA-Self-Run-Futures-Trend-Bot
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Strategies
 - Questions: Inbox P1 (direction change 2, "which strategies of any horizon"), Q-031   Decisions: D1, D2, D3
@@ -316,3 +316,12 @@ Leads not accessed: Babu, Levine, Ooi, Pedersen, Stamelos, "Trends Everywhere", 
 specifications (403); Eurex micro factsheet PDF (503); Barclay CTA Index and Systematic
 Traders full history (empty response); SG Trend Index history (Société Générale page without
 data).
+
+## Review note (2026-12-16, review 20261216T2100)
+
+- #8: the IBKR interest page re-opened at 21:10 Prague shows EUR 2.074 % and CZK 1.834 % (BM − 0.5 %
+  and BM − 2 %), not 1.917 % and 1.753 %; the rates follow a daily benchmark. The structure (nothing
+  on the first EUR 10 000 / 250 000 CZK) is confirmed. Run 20261216T1800 adds that accounts below a
+  NAV of USD 100 000 receive only a proportional rate, so the cash part of the 1x trend book is lower
+  than assumed at 250 000 to 500 000 CZK (its #6 gives the corrected projection). Result: partly
+  confirmed; the conclusion (the target does not survive) is unchanged and strengthened.

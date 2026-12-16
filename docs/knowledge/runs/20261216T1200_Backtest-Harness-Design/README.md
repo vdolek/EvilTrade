@@ -1,7 +1,7 @@
 # Backtest harness design
 
 - Run: 20261216T1200_Backtest-Harness-Design
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Backtesting and data
 - Questions: Inbox P1 (backtest harness, direction change 2), Q-016, Q-117   Decisions: D6

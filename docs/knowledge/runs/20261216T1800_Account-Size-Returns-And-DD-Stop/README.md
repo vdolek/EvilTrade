@@ -1,7 +1,7 @@
 # Account size, return estimates and the 20 % drawdown stop
 
 - Run: 20261216T1800_Account-Size-Returns-And-DD-Stop
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Risk management
 - Questions: Inbox P1 (return estimates per account size, direction change 2), Q-018, Q-092, Q-031   Decisions: D1, D6
