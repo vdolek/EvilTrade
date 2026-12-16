@@ -1,0 +1,4 @@
+ALL_1x   max DD (total return, monthly)   -6.7%; first month at or below -20 %: None; months at or below -20 %: 0
+EQCM_1x  max DD (total return, monthly)  -30.9%; first month at or below -20 %: 201202; months at or below -20 %: 39
+EQ       max DD (total return, monthly)  -78.4%; first month at or below -20 %: 199105; months at or below -20 %: 201
+DEV_MKT  max DD (total return, monthly)  -53.6%; first month at or below -20 %: 199009; months at or below -20 %: 69

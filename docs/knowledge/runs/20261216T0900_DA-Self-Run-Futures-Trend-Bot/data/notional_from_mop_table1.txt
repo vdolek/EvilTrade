@@ -1,0 +1,6 @@
+All instruments                    n=55  mean sigma=19.64%  gross notional mean(40%/sigma)= 3.84x  min= 0.75x  max=26.14x
+Commodity futures                  n=24  mean sigma=29.91%  gross notional mean(40%/sigma)= 1.42x  min= 0.75x  max= 2.33x
+Equity index futures               n= 9  mean sigma=19.68%  gross notional mean(40%/sigma)= 2.07x  min= 1.63x  max= 2.59x
+Bond futures                       n=13  mean sigma= 6.86%  gross notional mean(40%/sigma)= 9.52x  min= 2.16x  max=26.14x
+Currency forwards                  n= 9  mean sigma=10.70%  gross notional mean(40%/sigma)= 3.88x  min= 3.24x  max= 6.36x
+Equity + commodity only            n=33  mean sigma=27.12%  gross notional mean(40%/sigma)= 1.60x  min= 0.75x  max= 2.59x

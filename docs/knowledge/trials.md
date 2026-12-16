@@ -10,3 +10,5 @@ Trials before 2026-12-15: **26** candidate rules, reconstructed in
 
 | Date | Run | Rule | Parameters | Market and sample (in-sample / out-of-sample) | Costs assumed | Sharpe (IS / OOS) | Kept or dropped |
 |------|-----|------|------------|------------------------------------------------|---------------|-------------------|-----------------|
+| 2026-12-16 | 20261216T0900_DA-Self-Run-Futures-Trend-Bot | AQR TSMOM factor (MOP 2012, 12-month signal, 1-month hold) scaled to 1x gross notional (÷3.84) | none tuned; scale from MOP Table 1 volatilities | 58 futures/forwards, 1990-07 to 2009-12 / 2010-01 to 2026-05 (published factor data) | none (gross); costs added in benchmark.py at 2.16 bps per round trip | 1.39 / 0.40 | dropped (return far below equities at 1x) |
+| 2026-12-16 | 20261216T0900_DA-Self-Run-Futures-Trend-Bot | 50/50 mix of AQR TSMOM equity and commodity sub-factors scaled to 1x (÷1.745) | none tuned | equity index and commodity futures, 1990-07 to 2009-12 / 2010-01 to 2026-05 | none (gross) | 1.14 / 0.17 | dropped |

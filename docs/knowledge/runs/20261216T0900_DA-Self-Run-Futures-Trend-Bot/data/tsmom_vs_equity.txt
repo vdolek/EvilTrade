@@ -1,0 +1,86 @@
+Monthly excess returns over cash (RF). ALL_1x = ALL / 3.84; EQCM = 0.5*(EQ+CM); EQCM_1x = EQCM / 1.745
+Columns: arithmetic mean p.a., geometric p.a., volatility p.a., Sharpe, max drawdown (of the excess-return index)
+
+1990-07 to 2026-05 (full overlap): 431 months; mean RF (French) 2.62% p.a.
+  DEV_MKT  arith   6.79%  geo   5.78%  vol 15.08%  Sharpe  0.45  maxDD  -54.7%
+  US_MKT   arith   9.19%  geo   8.32%  vol 15.22%  Sharpe  0.60  maxDD  -54.2%
+  ALL      arith  11.36%  geo  11.12%  vol 12.53%  Sharpe  0.91  maxDD  -27.9%
+  ALL_1x   arith   2.96%  geo   2.95%  vol  3.26%  Sharpe  0.91  maxDD   -7.3%
+  EQ       arith  13.23%  geo  10.03%  vol 26.85%  Sharpe  0.49  maxDD  -80.5%
+  CM       arith   9.39%  geo   8.59%  vol 15.09%  Sharpe  0.62  maxDD  -46.3%
+  FI       arith  17.04%  geo  13.77%  vol 28.70%  Sharpe  0.59  maxDD  -56.1%
+  FX       arith   8.61%  geo   7.32%  vol 17.55%  Sharpe  0.49  maxDD  -47.1%
+  EQCM     arith  11.31%  geo  10.48%  vol 16.21%  Sharpe  0.70  maxDD  -52.9%
+  EQCM_1x  arith   6.48%  geo   6.22%  vol  9.29%  Sharpe  0.70  maxDD  -33.8%
+  corr(ALL, DEV_MKT) = -0.18;  corr(EQCM, DEV_MKT) = 0.04
+
+1990-07 to 2009-12 (MOP sample end): 234 months; mean RF (French) 3.67% p.a.
+  DEV_MKT  arith   3.84%  geo   2.66%  vol 15.40%  Sharpe  0.25  maxDD  -54.7%
+  US_MKT   arith   5.73%  geo   4.63%  vol 15.35%  Sharpe  0.37  maxDD  -54.2%
+  ALL      arith  16.51%  geo  17.02%  vol 11.89%  Sharpe  1.39  maxDD  -15.1%
+  ALL_1x   arith   4.30%  geo   4.34%  vol  3.10%  Sharpe  1.39  maxDD   -4.1%
+  EQ       arith  22.40%  geo  20.52%  vol 27.12%  Sharpe  0.83  maxDD  -36.5%
+  CM       arith  14.85%  geo  14.79%  vol 14.06%  Sharpe  1.06  maxDD  -19.6%
+  FI       arith  20.23%  geo  17.53%  vol 28.29%  Sharpe  0.71  maxDD  -54.9%
+  FX       arith  12.96%  geo  12.17%  vol 17.00%  Sharpe  0.76  maxDD  -28.5%
+  EQCM     arith  18.62%  geo  18.76%  vol 16.35%  Sharpe  1.14  maxDD  -25.7%
+  EQCM_1x  arith  10.67%  geo  10.74%  vol  9.37%  Sharpe  1.14  maxDD  -15.5%
+  corr(ALL, DEV_MKT) = -0.16;  corr(EQCM, DEV_MKT) = -0.09
+
+2010-01 to 2026-05 (after MOP sample): 197 months; mean RF (French) 1.38% p.a.
+  DEV_MKT  arith  10.29%  geo   9.61%  vol 14.67%  Sharpe  0.70  maxDD  -25.9%
+  US_MKT   arith  13.30%  geo  12.88%  vol 15.01%  Sharpe  0.89  maxDD  -25.3%
+  ALL      arith   5.25%  geo   4.50%  vol 13.06%  Sharpe  0.40  maxDD  -27.9%
+  ALL_1x   arith   1.37%  geo   1.32%  vol  3.40%  Sharpe  0.40  maxDD   -7.3%
+  EQ       arith   2.34%  geo  -1.24%  vol 26.25%  Sharpe  0.09  maxDD  -80.5%
+  CM       arith   2.92%  geo   1.65%  vol 16.06%  Sharpe  0.18  maxDD  -46.3%
+  FI       arith  13.25%  geo   9.46%  vol 29.21%  Sharpe  0.45  maxDD  -56.1%
+  FX       arith   3.44%  geo   1.84%  vol 18.11%  Sharpe  0.19  maxDD  -47.1%
+  EQCM     arith   2.63%  geo   1.39%  vol 15.73%  Sharpe  0.17  maxDD  -52.9%
+  EQCM_1x  arith   1.51%  geo   1.10%  vol  9.01%  Sharpe  0.17  maxDD  -33.8%
+  corr(ALL, DEV_MKT) = -0.19;  corr(EQCM, DEV_MKT) = 0.24
+
+2012-06 to 2026-05 (after JFE publication): 168 months; mean RF (French) 1.60% p.a.
+  DEV_MKT  arith  11.27%  geo  10.81%  vol 13.84%  Sharpe  0.81  maxDD  -25.9%
+  US_MKT   arith  13.80%  geo  13.51%  vol 14.60%  Sharpe  0.95  maxDD  -25.3%
+  ALL      arith   4.38%  geo   3.60%  vol 13.02%  Sharpe  0.34  maxDD  -27.9%
+  ALL_1x   arith   1.14%  geo   1.09%  vol  3.39%  Sharpe  0.34  maxDD   -7.3%
+  EQ       arith   4.17%  geo   0.46%  vol 26.66%  Sharpe  0.16  maxDD  -80.5%
+  CM       arith   2.64%  geo   1.49%  vol 15.45%  Sharpe  0.17  maxDD  -46.3%
+  FI       arith   8.60%  geo   4.38%  vol 29.59%  Sharpe  0.29  maxDD  -56.1%
+  FX       arith   3.47%  geo   1.84%  vol 18.34%  Sharpe  0.19  maxDD  -47.1%
+  EQCM     arith   3.40%  geo   2.24%  vol 15.37%  Sharpe  0.22  maxDD  -52.9%
+  EQCM_1x  arith   1.95%  geo   1.57%  vol  8.81%  Sharpe  0.22  maxDD  -33.8%
+  corr(ALL, DEV_MKT) = -0.27;  corr(EQCM, DEV_MKT) = 0.18
+
+2016-01 to 2026-05 (last ~10 years): 125 months; mean RF (French) 2.15% p.a.
+  DEV_MKT  arith  10.86%  geo  10.19%  vol 14.91%  Sharpe  0.73  maxDD  -25.9%
+  US_MKT   arith  13.41%  geo  12.86%  vol 15.86%  Sharpe  0.85  maxDD  -25.3%
+  ALL      arith   1.74%  geo   0.94%  vol 12.75%  Sharpe  0.14  maxDD  -27.9%
+  ALL_1x   arith   0.45%  geo   0.40%  vol  3.32%  Sharpe  0.14  maxDD   -7.3%
+  EQ       arith  -0.69%  geo  -4.53%  vol 27.32%  Sharpe -0.03  maxDD  -80.5%
+  CM       arith   0.47%  geo  -0.65%  vol 15.19%  Sharpe  0.03  maxDD  -46.3%
+  FI       arith   7.87%  geo   3.43%  vol 30.30%  Sharpe  0.26  maxDD  -56.1%
+  FX       arith  -0.53%  geo  -2.09%  vol 17.82%  Sharpe -0.03  maxDD  -47.1%
+  EQCM     arith  -0.11%  geo  -1.30%  vol 15.41%  Sharpe -0.01  maxDD  -52.7%
+  EQCM_1x  arith  -0.06%  geo  -0.45%  vol  8.83%  Sharpe -0.01  maxDD  -33.8%
+  corr(ALL, DEV_MKT) = -0.31;  corr(EQCM, DEV_MKT) = 0.14
+
+Calendar-year compounded excess returns (DEV_MKT, ALL, ALL_1x, EQCM_1x), 2010-2025:
+  2010: DEV   14.0%  TSMOM   12.6%  TSMOM_1x   3.3%  EQCM_1x   1.8%
+  2011: DEV   -6.9%  TSMOM   -0.1%  TSMOM_1x   0.1%  EQCM_1x  -9.2%
+  2012: DEV   16.9%  TSMOM   -0.2%  TSMOM_1x   0.1%  EQCM_1x  -4.0%
+  2013: DEV   28.7%  TSMOM   18.2%  TSMOM_1x   4.5%  EQCM_1x  25.2%
+  2014: DEV    3.3%  TSMOM   19.1%  TSMOM_1x   4.8%  EQCM_1x   6.7%
+  2015: DEV   -0.4%  TSMOM   18.1%  TSMOM_1x   4.8%  EQCM_1x   6.0%
+  2016: DEV    7.9%  TSMOM  -11.1%  TSMOM_1x  -2.9%  EQCM_1x -13.8%
+  2017: DEV   23.3%  TSMOM    6.6%  TSMOM_1x   1.7%  EQCM_1x  15.4%
+  2018: DEV  -11.2%  TSMOM   -9.0%  TSMOM_1x  -2.4%  EQCM_1x  -4.5%
+  2019: DEV   24.0%  TSMOM    3.2%  TSMOM_1x   1.1%  EQCM_1x  -5.9%
+  2020: DEV   16.8%  TSMOM   -6.7%  TSMOM_1x  -1.6%  EQCM_1x -22.4%
+  2021: DEV   19.4%  TSMOM   -4.6%  TSMOM_1x  -0.9%  EQCM_1x  16.8%
+  2022: DEV  -18.8%  TSMOM   24.7%  TSMOM_1x   6.2%  EQCM_1x  -7.7%
+  2023: DEV   16.7%  TSMOM   -8.1%  TSMOM_1x  -2.1%  EQCM_1x  -3.8%
+  2024: DEV   11.1%  TSMOM    3.5%  TSMOM_1x   1.0%  EQCM_1x   9.1%
+  2025: DEV   17.2%  TSMOM    1.8%  TSMOM_1x   0.5%  EQCM_1x  11.1%
+Years 2010-2025 in which unscaled TSMOM (≈3.8x notional) beat developed equities (excess): 5 of 16
