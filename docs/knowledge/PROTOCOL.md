@@ -191,6 +191,12 @@ when there are reasons; raising it above the cap is not allowed):
 "Together with" a row means a different source that independently supports the same
 statement; name those rows in the Confidence cell, e.g. `high (with #5, #10)`.
 
+**Confidence ranges in summaries.** Where one line summarises several claims (a run row or a
+conclusion in INDEX.md, a key decision in DECISIONS.md), give either one level or the range
+across the claims it summarises, always in the order **lowest / highest**, e.g. `low / high`
+or `medium / high`; never `high / low`. A single level means all claims share it. INDEX.md
+carries a short legend that explains this format and links here.
+
 ### 4.4 Checklist for any claim that a strategy is profitable
 
 Answer each point in the README. "Not reported" is an acceptable answer and lowers confidence.
@@ -391,7 +397,8 @@ Scope: **everything not yet reviewed**, not only today.
    share of checked claims confirmed today and in total in the review README; it is the
    pipeline's main quality metric.
 5. Update `INDEX.md`: conclusions per pillar with confidence and links to runs, flagged
-   contradictions, benchmark section, coverage table, table of runs, "Last updated". Keep it a
+   contradictions, benchmark section, coverage table, table of runs, "Last updated". Write
+   confidence ranges as lowest / highest (4.3) and keep the legend at the top. Keep it a
    summary: one or two lines per conclusion, detail stays in the runs. Mark conclusions whose
    fee or law evidence is older than 90 days as "stale, re-verify".
 6. Update `open-questions.md`: move Inbox lines into the table (deduplicate, give an ID,
