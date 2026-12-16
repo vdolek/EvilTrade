@@ -1,0 +1,5 @@
+ACWI net TR in CZK, 2001-01 to 2026-11: geometric 5.08%/yr, vol 14.01%
+max drawdown (monthly) -56.9%
+1x | 1y: hit 12.7%, stop/no-stop median 1.000 mean 1.012 (n=300) | 3y: hit 22.5%, stop/no-stop median 1.000 mean 1.031 (n=276) | 5y: hit 34.1%, stop/no-stop median 1.000 mean 1.028 (n=252) | 10y: hit 48.4%, stop/no-stop median 1.000 mean 0.913 (n=192)
+2x | 1y: hit 39.7%, stop/no-stop median 1.000 mean 1.044 (n=300) | 3y: hit 86.6%, stop/no-stop median 0.821 mean 1.008 (n=276) | 5y: hit 100.0%, stop/no-stop median 0.658 mean 0.959 (n=252) | 10y: hit 100.0%, stop/no-stop median 0.483 mean 0.739 (n=192)
+3x | 1y: hit 60.3%, stop/no-stop median 1.000 mean 1.155 (n=300) | 3y: hit 95.7%, stop/no-stop median 0.744 mean 1.318 (n=276) | 5y: hit 100.0%, stop/no-stop median 0.610 mean 1.318 (n=252) | 10y: hit 100.0%, stop/no-stop median 0.426 mean 1.390 (n=192)

@@ -1,0 +1,41 @@
+
+## US total market (French), full sample: 1926-07-01 to 2026-10-30, daily
+  L  | share of windows hitting -20 % within 1y / 3y / 5y | stop-and-flat vs no stop, 5y: median, mean ratio, share where stop better | 10y: median, mean
+  1x |  24.6%  59.8%  81.6% | 0.851 0.883 16.6% | 0.592 0.660  (windows 1y/5y/10y: 1192/1144/1084)
+  2x |  54.9%  87.7%  96.9% | 0.674 1.351 30.7% | 0.390 0.873  (windows 1y/5y/10y: 1192/1144/1084)
+  3x |  80.5%  99.2% 100.0% | 0.547 4.224 30.4% | 0.313 2.447  (windows 1y/5y/10y: 1192/1144/1084)
+
+## US total market (French), 1990-07 onward: 1990-07-02 to 2026-10-30, daily
+  L  | share of windows hitting -20 % within 1y / 3y / 5y | stop-and-flat vs no stop, 5y: median, mean ratio, share where stop better | 10y: median, mean
+  1x |  24.1%  57.2%  78.5% | 0.831 0.818 14.9% | 0.598 0.658  (windows 1y/5y/10y: 424/376/316)
+  2x |  48.1%  76.2%  90.4% | 0.713 0.903 31.6% | 0.557 0.840  (windows 1y/5y/10y: 424/376/316)
+  3x |  79.5%  98.2% 100.0% | 0.427 1.077 29.0% | 0.476 1.429  (windows 1y/5y/10y: 424/376/316)
+
+## Developed markets (French), monthly: 1990-07-01 to 2026-10-01, monthly
+  L  | share of windows hitting -20 % within 1y / 3y / 5y | stop-and-flat vs no stop, 5y: median, mean ratio, share where stop better | 10y: median, mean
+  1x |  15.3%  45.6%  66.3% | 0.992 0.870 14.9% | 0.629 0.711  (windows 1y/5y/10y: 425/377/317)
+  2x |  37.4%  77.3%  93.9% | 0.616 0.852 27.6% | 0.495 0.650  (windows 1y/5y/10y: 425/377/317)
+  3x |  52.0%  89.8%  99.7% | 0.503 1.103 30.5% | 0.536 0.890  (windows 1y/5y/10y: 425/377/317)
+
+## US total market, monthly compounding of the daily data, 1990-07 onward: 1990-07-01 to 2026-10-01, monthly
+  L  | share of windows hitting -20 % within 1y / 3y / 5y | stop-and-flat vs no stop, 5y: median, mean ratio, share where stop better | 10y: median, mean
+  1x |  13.4%  37.7%  57.8% | 1.000 0.900 17.2% | 0.714 0.766  (windows 1y/5y/10y: 425/377/317)
+
+## AQR TSMOM all markets scaled to 1x (/3.84), monthly: 1990-07-01 to 2026-05-01, monthly
+  L  | share of windows hitting -20 % within 1y / 3y / 5y | stop-and-flat vs no stop, 5y: median, mean ratio, share where stop better | 10y: median, mean
+  1x |   0.0%   0.0%   0.0% | 1.000 1.000  0.0% | 1.000 1.000  (windows 1y/5y/10y: 420/372/312)
+  2x |   0.0%   0.0%   0.0% | 1.000 1.000  0.0% | 1.000 1.000  (windows 1y/5y/10y: 420/372/312)
+  3x |   0.0%   0.0%   0.0% | 1.000 1.000  0.0% | 1.000 1.000  (windows 1y/5y/10y: 420/372/312)
+
+## AQR TSMOM equity+commodity 50/50 scaled to 1x (/1.745), monthly: 1990-07-01 to 2026-05-01, monthly
+  L  | share of windows hitting -20 % within 1y / 3y / 5y | stop-and-flat vs no stop, 5y: median, mean ratio, share where stop better | 10y: median, mean
+  1x |   0.7%   8.8%  22.6% | 1.000 0.993  9.4% | 1.000 0.948  (windows 1y/5y/10y: 420/372/312)
+  2x |  12.9%  43.7%  54.6% | 1.000 1.020 32.0% | 1.000 1.033  (windows 1y/5y/10y: 420/372/312)
+  3x |  34.3%  73.5%  96.5% | 0.781 0.893 34.1% | 0.600 0.681  (windows 1y/5y/10y: 420/372/312)
+
+## AQR TSMOM all markets at published leverage (about 3.8x), monthly: 1990-07-01 to 2026-05-01, monthly
+  L  | share of windows hitting -20 % within 1y / 3y / 5y | stop-and-flat vs no stop, 5y: median, mean ratio, share where stop better | 10y: median, mean
+  1x |   0.7%   8.3%  20.7% | 1.000 0.975  2.2% | 1.000 0.966  (windows 1y/5y/10y: 420/372/312)
+TSMOM_ALL_1x: 1990-07-01..2026-05-01 geometric total 5.67%/yr, vol 3.37%
+TSMOM_EQCM_1x: 1990-07-01..2026-05-01 geometric total 9.02%/yr, vol 9.38%
+DEV_MKT: 1990-07-01..2026-10-01 geometric total 8.46%/yr, vol 14.99%

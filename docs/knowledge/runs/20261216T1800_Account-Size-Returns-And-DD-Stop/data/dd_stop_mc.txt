@@ -1,0 +1,21 @@
+Probability of a 20 % drawdown from peak within 1y / 3y / 5y (pessimistic | base | optimistic)
+- Buy and hold global equity (benchmark, held in the bot account) (vol 15.0%; BENCHMARK.md grid; ACWI 10-y std 14.78 %):
+     17%  59%  80% |  13%  49%  71% |  10%  40%  60%
+- 1x index future (Micro-EURO STOXX 50) held, rolled (vol 18.0%; index scenarios; EURO STOXX 50 vol assumed 18 %):
+     31%  77%  93% |  27%  71%  89% |  23%  64%  83%
+- 1x index future + last-half-hour long/flat overlay (vol 18.0%; run 20261216T0300 (unreviewed)):
+     27%  71%  89% |  25%  68%  86% |  22%  64%  83%
+- Momentum factor UCITS ETF tilt (vol 16.0%; BENCHMARK.md row 2026-12-15):
+     20%  62%  82% |  18%  57%  78% |  16%  54%  75%
+- Diversified trend book, 1x notional (vol 3.4%; run 20261216T0900 (unreviewed); vol from dd_stop_history.txt):
+      0%   0%   0% |   0%   0%   0% |   0%   0%   0%
+- Equity+commodity trend, 1x notional (vol 9.4%; own: cash + 1.1 % (after 2010) / + 2.5 % / full-sample 9.0 %):
+      1%  17%  32% |   1%  12%  23% |   0%   3%   7%
+- BTC long-or-cash trend rule (vol 45.0%; BENCHMARK.md row 2026-12-15):
+     98% 100% 100% |  97% 100% 100% |  95% 100% 100%
+
+Check against history at 15 % and 7 %:  13% 49% 71% ; at 17 % (US daily 1926-2026 realised about 17-18 %) and 9.6 %: 19% 58% 79%
+Leverage sensitivity, global equity base case (7 %, 15 %), naive scaling of drift and vol:
+  1x: 13% 49% 71%
+  2x: 69% 98% 100%
+  3x: 95% 100% 100%
