@@ -184,3 +184,4 @@ the tables above. Format:
 
 Older lines without decision and priority are valid; the review fills those in. At most 5 lines
 per run, only questions that could change a decision or the bot design (PROTOCOL 6).
+- 2026-12-17 | 20261217T0000_Daily-Plan | Strategies | D1, D3, D6 | P2 | Final synthesis once Q-127 and Q-136 are reviewed: given all reviewed runs, is there any design (any horizon, any size from 250 000 to 1 000 000 CZK, leverage only with the user's OK) that beats buy and hold in return after costs and Czech tax, which low-correlation complements are worth reporting, and what direction should be proposed to the user (U-13 a, proposed by review 20261216T2100)?
