@@ -1,7 +1,7 @@
 # Micro index futures access for a Czech retail client at IBKR Ireland
 
 - Run: 20261217T1500_Micro-Futures-Access-EU-Retail
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Markets and products
 - Questions: Q-041   Decisions: D2, D4, D3

@@ -1,7 +1,7 @@
 # Overnight "buy the dip" after 2020: evidence, costs and a free-data test
 
 - Run: 20261217T1800_Overnight-Buy-The-Dip-After-2020
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Strategies
 - Questions: Q-126   Decisions: D1, D6; user question U-22
@@ -103,7 +103,7 @@ does not need to open a Databento account for Q-126; the lead should be dropped 
 | 11 | IBKR Ireland: E-micro futures (MES ...) "≤ 1,000 USD 0.25 /contract" plus exchange and regulatory fees; with CME USD 0.35 + USD 0.01 (run 20261217T1500, unreviewed) about USD 0.61 a side. | [9] | US futures table, E-micro row | primary | high (USD 0.25); exchange fee unreviewed |
 | 12 | Own: BtD gross edge 6.07 % / ~126 trades = 4.8 bps per trade; spread 1.6 bps and MES commissions 0.32 bps per round trip leave about 2.9 bps (about 3.6 % a year) in sample. Break-even against buy and hold (benchmark 7 %, 3 years, 126 round trips, futures taxed yearly) is 8.87 % gross = 7.0 bps per round trip; grid 0.5 to 9.8 bps across benchmark 0 % to 10 %. | [1], [9], own | `data/per_trade_calc.md`, `data/grid_mes_btd.txt` | own | low |
 | 13 | Own `--project` (gross 2.4 / 3.9 / 8.47 % a year incl. about 2.4 % cash yield, volatility 3 %, 126 round trips): after 10 years 1 000 000 CZK becomes 1 139 384 / 1 291 123 / 1 872 099 CZK against 1 933 582 CZK for buy and hold; same ratios at 250 000 and 500 000 CZK. Even the undecayed in-sample case trails. | own | `data/project_mes_btd.txt` | own | low |
-| 14 | The pre-registered free-data proxy test (T1) was not run: Stooq was unreachable and Yahoo rate-limited (and not licence-clean); a broader attempt was blocked by this session's safety policy. T1 is logged in `trials.md` as registered, not run. | own | `data/search_log.md` #7 to #9 | own | high (it is a record of what happened) |
+| 14 | The pre-registered free-data proxy test (T1) was not run: Stooq was unreachable and Yahoo rate-limited (and not licence-clean); a broader attempt was blocked by this session's safety policy. T1 is logged in `trials.md` as registered, not run. | own | `data/search_log.md` #7 to #9 | own | low (review 2026-12-17: PROTOCOL 4.3 caps own rows at low; the record itself is not in doubt) |
 
 Every row has its excerpt in `data/sources.md` (rows 12 to 14 point to `data/` files).
 
@@ -224,6 +224,11 @@ strategy out-of-sample 2021 2025 returns"): nothing showing the rule or the drif
 - **Benchmark:** break-even 7.0 bps per round trip at 126 round trips (7 %, 3 years). The
   in-sample gross of 4.8 bps is below it.
 - Questions for the user: None.
+
+
+## Review note (2026-12-17, daily review 20261217T2100)
+
+Row 14 carried `high` for an `own` row; PROTOCOL 4.3 caps own evidence at low, so it is set to low. This changes nothing in substance: the row only records that the free-data test was not run. Rows 1, 3, 4, 9 and 12 were confirmed against the live sources and by re-running `benchmark.py`.
 
 ## Open questions
 

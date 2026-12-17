@@ -1,7 +1,7 @@
 # Business-income reclassification risk of an autonomous trading bot (CZ natural person)
 
 - Run: 20261217T0900_Bot-Trading-Business-Income-Risk-CZ
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: CZ regulation and taxes
 - Questions: Q-021   Decisions: D7, D1

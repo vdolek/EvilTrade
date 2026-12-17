@@ -1,7 +1,7 @@
 # Restart rule after the 20 % drawdown stop
 
 - Run: 20261217T0300_Restart-Rule-After-DD-Stop
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Risk management
 - Questions: Q-136 (P1, user), Q-018, Q-092   Decisions: D6, D1; user question U-19

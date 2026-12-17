@@ -1,7 +1,7 @@
 # Money-market ETF as the cash of an IBKR futures account
 
 - Run: 20261217T1200_MMF-ETF-As-IBKR-Futures-Collateral
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Platforms and fees
 - Questions: Q-129, Q-108 (collateral part)   Decisions: D4, D7, D1
@@ -225,6 +225,11 @@ sources describe the IB LLC structure and are undated; own rows are low.
   `min(cash, IM + buffer)` at the IBKR rule plus the rest at €STR − 0.015 %, and the future's
   financing at about €STR.
 - Questions for the user: none.
+
+
+## Review note (2026-12-17, daily review 20261217T2100)
+
+Row 3: the structure was confirmed on the live IBKR Ireland interest page ("No interest will be paid on excess funds in the commodities segment", NAV-proportional below USD 100 000, first EUR 10 000 unpaid), but the EUR rate shown tonight is 2.058 % (BM − 0.5 %), not 2.074 %; CZK shows 1.876 % above 250 000 CZK (BM − 2 %). The benchmark moves daily; a 0.02-point change does not alter rows 12 and 13 or any conclusion. Rows 1, 4, 5, 12 and 13 confirmed (row 13 reproduced exactly with `--position-fraction` equal to the exposure).
 
 ## Open questions
 

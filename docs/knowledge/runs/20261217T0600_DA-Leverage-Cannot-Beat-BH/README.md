@@ -1,7 +1,7 @@
 # Devil's advocate: can a strategy levered 2x to 3x beat buy and hold at equal risk?
 
 - Run: 20261217T0600_DA-Leverage-Cannot-Beat-BH
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Risk management
 - Questions: Q-127 (P1, user), Q-018   Decisions: D1, D3, D6

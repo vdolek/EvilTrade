@@ -1,7 +1,7 @@
 # Who beats the market persistently, and does a small private trader have an edge?
 
 - Run: 20261217T1100_Who-Beats-The-Market-Small-Trader-Edge
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Strategies
 - Questions: ad-hoc user question (project chat, 2026-12-17 10:59 Prague): "Why can't we beat buy and hold when some people beat it long-term? What do they know that we don't?"   Decisions: D1, D3
@@ -80,7 +80,7 @@ remain untested for this user.
 |---|-------|--------|--------------------|---------------|------------|
 | 1 | Before costs active investing is a zero-sum game (any winner's alpha is another active investor's loss); after costs it is negative-sum. Bootstrap tests on US funds 1984 to 2006: few funds earn enough to cover their costs; true skill appears only in the extreme tails before fees. | [1] | Abstract; introduction p. 1915 | peer-reviewed | high (with #2, #3) |
 | 2 | Controlling for false discoveries, 75 % of US equity funds have zero alpha net of expenses; a significant share of skilled funds existed before 1996, "almost none by 2006". | [2] | Abstract | peer-reviewed | high (with #1, #3) |
-| 3 | Persistence: only 4.5 % of above-median US large-cap funds of 2021 stayed above median every year to 2025, below the 6.25 % expected by chance; apart from small-cap funds, none of the 2021 top-quartile funds stayed top-quartile through 2025. Funds in the worst quartile are merged or closed most often (23 % vs 10 % for the top quartile within five years), which inflates the visible winners' share. | [3] | Summary, Report highlights (YE 2025) | primary (index provider statistics) | high (with #1, #2) |
+| 3 | Persistence: only 4.5 % of above-median US large-cap funds of 2021 stayed above median every year to 2025, below the 6.25 % expected by chance; apart from small-cap funds, none of the 2021 top-quartile funds stayed top-quartile through 2025. Funds in the worst quartile are merged or closed most often (23 % vs 10 % for the top quartile within five years), which inflates the visible winners' share. | [3] | Summary, Report highlights (YE 2025) | primary (index provider statistics) | medium (review 2026-12-17: source not accessible for re-check) |
 | 4 | Europe 2025: 71 % of euro-denominated active global equity funds underperformed the S&P World; 97 % of UK small-cap funds underperformed their benchmark; majority underperformance in 18 of 21 equity categories. | [4] | 2025 Highlights | primary | medium (one year only) |
 | 5 | Mutual-fund managers do have skill (average fund extracts about USD 3.2 million a year from markets; differences persist up to 10 years), but investors move money to skilled funds until net alpha is about zero (3 bps a month equal-weighted, −1 bps value-weighted, neither significant). Skill is paid out as fund size and fees. | [5] | Abstract; introduction pp. 2-4 | working-paper (accepted JFE 2015 version not opened) | medium (with #2) |
 | 6 | Among HFT firms, relative latency drives performance: the five fastest and especially the single fastest firm earn far higher revenues; the 90th-percentile HFT has a Sharpe ratio of 11.1 vs 1.61 at the median; revenue concentration did not fall over five years despite entry. Fast firms are not more accurate per trade, they catch more opportunities. | [6] | Abstract; pp. 6, 9, 18 | working-paper (JFQA 2019 version not opened) | medium (with #7) |
@@ -237,6 +237,11 @@ those with independent agreement medium; #1 to #3 high together.
 - Benchmark comparison: not run (no strategy assessed).
 - Questions for the user: None from this run (the direction question is for the review and the
   conversation already under way).
+
+
+## Review note (2026-12-17, daily review 20261217T2100)
+
+Row 3 (SPIVA U.S. Persistence Scorecard YE 2025) could not be re-opened by the review: spglobal.com answered every request with "Security Controls Triggered" (curl and headless Chromium). The quote archive excerpt is kept, but under PROTOCOL 7 step 3 the row is lowered from high to medium. Rows 1 and 2 were re-opened and confirmed; the conclusion (fund outperformance persists no better than chance) does not depend on row 3 alone.
 
 ## Open questions
 
