@@ -1,0 +1,31 @@
+XEON expected net yield 2.428 % (ESTR 2.443 + 0.085 - TER 0.10)
+   250000 CZK eq EUR 10,196 contracts 1 notional EUR 6,008 (0.59x) IM EUR 579 (5.7 % of equity)
+    A all cash at IBKR: interest EUR 0 = 0.00 % of equity
+    B buffer 10 %: cash EUR 1,180 (12 %), MMF EUR 9,016 (88 %): MMF 219 + IBKR 0 - costs 5 = 2.10 % of equity; gain vs A +2.10 pts
+       after tax share 0% on MMF yield (0 = held >3 y): 2.10 %
+       after tax share 15% on MMF yield (0 = held >3 y): 1.77 %
+   250000 CZK eq EUR 10,196 contracts 1 notional EUR 6,008 (0.59x) IM EUR 579 (5.7 % of equity)
+    A all cash at IBKR: interest EUR 0 = 0.00 % of equity
+    B buffer 20 %: cash EUR 1,781 (17 %), MMF EUR 8,415 (83 %): MMF 204 + IBKR 0 - costs 5 = 1.95 % of equity; gain vs A +1.95 pts
+       after tax share 0% on MMF yield (0 = held >3 y): 1.95 %
+       after tax share 15% on MMF yield (0 = held >3 y): 1.65 %
+   500000 CZK eq EUR 20,392 contracts 3 notional EUR 18,025 (0.88x) IM EUR 1,737 (8.5 % of equity)
+    A all cash at IBKR: interest EUR 39 = 0.19 % of equity
+    B buffer 10 %: cash EUR 3,540 (17 %), MMF EUR 16,852 (83 %): MMF 409 + IBKR 0 - costs 6 = 1.98 % of equity; gain vs A +1.79 pts
+       after tax share 0% on MMF yield (0 = held >3 y): 1.98 %
+       after tax share 15% on MMF yield (0 = held >3 y): 1.68 %
+   500000 CZK eq EUR 20,392 contracts 3 notional EUR 18,025 (0.88x) IM EUR 1,737 (8.5 % of equity)
+    A all cash at IBKR: interest EUR 39 = 0.19 % of equity
+    B buffer 20 %: cash EUR 5,342 (26 %), MMF EUR 15,049 (74 %): MMF 365 + IBKR 0 - costs 5 = 1.77 % of equity; gain vs A +1.57 pts
+       after tax share 0% on MMF yield (0 = held >3 y): 1.77 %
+       after tax share 15% on MMF yield (0 = held >3 y): 1.50 %
+  1000000 CZK eq EUR 40,783 contracts 6 notional EUR 36,050 (0.88x) IM EUR 3,475 (8.5 % of equity)
+    A all cash at IBKR: interest EUR 247 = 0.61 % of equity
+    B buffer 10 %: cash EUR 7,080 (17 %), MMF EUR 33,703 (83 %): MMF 818 + IBKR 0 - costs 8 = 1.99 % of equity; gain vs A +1.38 pts
+       after tax share 0% on MMF yield (0 = held >3 y): 1.99 %
+       after tax share 15% on MMF yield (0 = held >3 y): 1.69 %
+  1000000 CZK eq EUR 40,783 contracts 6 notional EUR 36,050 (0.88x) IM EUR 3,475 (8.5 % of equity)
+    A all cash at IBKR: interest EUR 247 = 0.61 % of equity
+    B buffer 20 %: cash EUR 10,685 (26 %), MMF EUR 30,098 (74 %): MMF 731 + IBKR 0 - costs 7 = 1.77 % of equity; gain vs A +1.17 pts
+       after tax share 0% on MMF yield (0 = held >3 y): 1.77 %
+       after tax share 15% on MMF yield (0 = held >3 y): 1.51 %
