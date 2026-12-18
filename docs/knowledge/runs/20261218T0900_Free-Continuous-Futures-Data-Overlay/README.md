@@ -1,7 +1,7 @@
 # Free continuous futures data for the trend overlay
 
 - Run: 20261218T0900_Free-Continuous-Futures-Data-Overlay
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Backtesting and data
 - Questions: Q-138, Q-147   Decisions: D6, D1

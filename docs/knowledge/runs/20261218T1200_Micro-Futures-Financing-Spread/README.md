@@ -1,7 +1,7 @@
 # Financing spread of micro equity-index futures over €STR / SOFR
 
 - Run: 20261218T1200_Micro-Futures-Financing-Spread
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Platforms and fees
 - Questions: Q-149   Decisions: D1, D4

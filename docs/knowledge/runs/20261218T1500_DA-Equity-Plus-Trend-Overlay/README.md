@@ -1,7 +1,7 @@
 # Devil's advocate: does equity plus a small trend overlay of micro futures beat buy and hold?
 
 - Run: 20261218T1500_DA-Equity-Plus-Trend-Overlay
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Strategies
 - Questions: Q-147 (P1)   Decisions: D1, D3, D6
@@ -339,3 +339,7 @@ record and dated today.
 Leads not accessed: Babu et al., "You can't always trend when you want" (no primary copy); CME
 Micro 10-Year Yield futures specification (cmegroup.com blocked the request); Eurex micro factsheet
 PDF (redirect); SSRN 3386035 (Cloudflare).
+
+## Review note (2026-12-18, review 20261218T2100)
+
+`data/overlay_test.py` re-run on freshly fetched inputs reproduces every number except the deflated Sharpe ratios, which move slightly (hold-out 0.057 / 0.435 instead of 0.064 / 0.444) because `trials.md` grew to 53 trials after this run; `data/after_tax.py` reproduces `after_tax.txt` identically. Row 13: the US 10-year leg might be buildable with CME Micro 10-Year Yield futures (a lead this run listed as not accessed; cmegroup.com also blocked the review); the Bund leg stays unbuildable below about 1 000 000 CZK and the verdict does not depend on it (the overlay misses the break-even before any granularity problem). Recorded as Q-169.

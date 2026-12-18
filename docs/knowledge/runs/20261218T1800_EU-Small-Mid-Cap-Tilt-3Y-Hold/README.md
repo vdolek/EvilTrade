@@ -1,7 +1,7 @@
 # European small and mid cap tilt held over 3 years: does it beat VWCE?
 
 - Run: 20261218T1800_EU-Small-Mid-Cap-Tilt-3Y-Hold
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Strategies
 - Questions: Q-155   Decisions: D1, D3, D2

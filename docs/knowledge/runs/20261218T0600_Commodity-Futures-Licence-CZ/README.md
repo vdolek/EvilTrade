@@ -1,7 +1,7 @@
 # Licence for own-account trading of commodity futures by a Czech natural person
 
 - Run: 20261218T0600_Commodity-Futures-Licence-CZ
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: CZ regulation and taxes
 - Questions: Q-150   Decisions: D7, D2, D1
@@ -98,7 +98,7 @@ use; the § 7 tax risk for the commodity leg rises from "low" to "low, with a sp
 | 8 | CNB (2009): an activity that formally matches an investment service is one "pouze v případě, že je vykonávána podnikatelsky", defined as "soustavná činnost provozovaná samostatně jakoukoli osobou vlastním jménem a na vlastní odpovědnost za účelem dosažení zisku" (based on the old Commercial Code § 2). | [7] | Úřední sdělení of 18 Sep 2009, Věstník 12/2009, section III.1 | primary-old | medium |
 | 9 | Same communication: a dealer that trades on own account "v rámci správy vlastního majetku" provides the service if the activity "naplní znaky podnikání"; typical examples include "nákup a prodej v závislosti na očekávaném vývoji trhu (tzv. „časová arbitráž“)". This is the strongest text against the hypothesis. | [7] | section III.1.A.3, p. 4 | primary-old | medium |
 | 10 | No repeal of the 18 Sep 2009 communication was found in the CNB repeal notices of 2017 and 7 Apr 2025, nor is it in the current list of conduct communications; its current status is unknown. | [8] | Věstník 13/2017, 4/2025; CNB list page | primary | low (absence of evidence) |
-| 11 | NSS (2014): "Podnikatelské poskytování je jedním ze znaků investiční služby i v právní úpravě po 1. 7. 2008"; profit purpose is one of its features. A later NSS judgment (2017) cites the CNB 2009 communication on own-account trading in its legal framework. | [9], [10] | NSS 9 Afs 42/2013 para 77; NSS 6 Afs 169/2016 para 36 (passages) | abstract (passage) | medium |
+| 11 | NSS (2014): "Podnikatelské poskytování je jedním ze znaků investiční služby i v právní úpravě po 1. 7. 2008"; profit purpose is one of its features. A later NSS judgment (2017) cites the CNB 2009 communication on own-account trading in its legal framework. | [9], [10] | NSS 9 Afs 42/2013 para 77; NSS 6 Afs 169/2016 para 36 (passages) | abstract (passage) | low (review 2026-12-18: source not accessible tonight) |
 | 12 | Counter-view in litigation: an appellant argued own-account trading is a main investment service "i v situaci, kdy se nejedná o poskytování služby třetím osobám, ale o správu vlastního majetku"; the Supreme Court's answer could not be read (appeal dismissed). In a criminal case the defendant's objection that own-account trading "není vždy investiční službou" did not succeed (appeal rejected as inadmissible); the case concerned associations trading other people's money. | [12], [11] | NS 27 Cdo 3482/2017 para 15 (party argument); NS 5 Tdo 992/2019 (passages) | abstract (passage) | low |
 | 13 | CNB enforcement found concerns public-facing activity: offering to buy shares from the public "naplňuje znaky hlavní investiční služby obchodování na vlastní účet" and needs a licence. No CNB decision or warning against a private person trading only his own money was found. | [18] | CNB warning 15 Sep 2017 | primary-old | medium (warning); low (absence) |
 | 14 | The 2017 Czech transposition copied MiFID II Art. 2 letter by letter and notes that MiFID II "výjimky výrazně zúžil"; the explanatory report says nothing about natural persons or commodity derivatives. | [6] | MF CR explanatory report 2017, note to point 44 (§ 4b), p. 29 | primary-old | medium |
@@ -331,3 +331,7 @@ Leads not accessed:
 - Full texts of NSS 9 Afs 42/2013, NS 27 Cdo 3482/2017, NS 5 Tdo 992/2019 (DirectCase quota;
   nssoud.cz / nsoud.cz search pages not scriptable).
 - Delegated Regulation (EU) 2021/1833 (ancillary activity criteria), not opened.
+
+## Review note (2026-12-18, review 20261218T2100)
+
+Row 11 (NSS 9 Afs 42/2013 para 77) could not be re-opened tonight (DirectCase quota exhausted); its confidence is lowered from medium to low (PROTOCOL 7.3). The conclusion does not rest on it: rows 1, 4, 9 and 14 were re-opened (zakonyprolidi ZPKT, CNB Věstník 12/2009 PDF, MF explanatory report 2017) and confirmed word for word.

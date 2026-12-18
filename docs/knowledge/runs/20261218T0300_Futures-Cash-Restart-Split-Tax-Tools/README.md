@@ -1,7 +1,7 @@
 # Futures cash model, restart rule R2 and split-account tax in the tools
 
 - Run: 20261218T0300_Futures-Cash-Restart-Split-Tax-Tools
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Backtesting and data
 - Questions: Q-128 (user-approved U-21), Q-146, Q-148   Decisions: D1, D6
@@ -252,3 +252,7 @@ Code changed in `tools/` (PROTOCOL 2 allows research runs to add or fix `tools/b
 (new), `tools/backtest/cz_tax.py` (new), `tools/backtest/test_accounts.py` (new, 16 tests),
 `tools/backtest/harness.py` (restart, futures carry and cash model, initial weight),
 `tools/backtest/README.md`, `tools/benchmark.py` (futures mode, selftest, the fix in #14).
+
+## Review note (2026-12-18, review 20261218T2100)
+
+IBKR Ireland's rate page re-opened at about 21:30 Prague (headless browser, currency selector): the structure quoted in rows 1 and 2 is confirmed, but the benchmark-linked rates have moved to EUR 2.111 % (BM − 0.5 %) and CZK 1.908 % (BM − 2 %). They move daily; no result of this run changes. `data/reproject.py` and `benchmark.py --selftest` reproduced identically; 46 unit tests in `tools/backtest/` pass.
