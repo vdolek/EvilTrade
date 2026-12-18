@@ -1,0 +1,133 @@
+columns BM: ['SMALL LoBM', 'ME1 BM2', 'SMALL HiBM', 'BIG LoBM', 'ME2 BM2', 'BIG HiBM']
+columns OP: ['SMALL LoOP', 'ME1 OP2', 'SMALL HiOP', 'BIG LoOP', 'ME2 OP2', 'BIG HiOP']
+columns MO: ['SMALL LoPRIOR', 'ME1 PRIOR2', 'SMALL HiPRIOR', 'BIG LoPRIOR', 'ME2 PRIOR2', 'BIG HiPRIOR']
+sample 199011 to 202610 432 months
+
+=== Full: 199011 to 202610 (432 months) ===
+series                    CAGR    vol   maxDD Sharpe
+V1 small value           10.59  17.77   -61.5   0.51
+V2 small profitab.       11.03  18.15   -62.3   0.53
+V3 50/50 (primary)       10.89  17.75   -61.9   0.53
+V4 small winners         16.75  17.71   -55.0   0.82
+Small 1/3 each BM         7.55  17.66   -61.8   0.36
+Europe market             8.02  16.80   -59.0   0.39
+Developed market          8.90  14.73   -53.6   0.48
+-- difference against Developed market (log, per year; t of monthly diff; tracking error; rolling 5y wins)
+   V1 small value          +1.54 pp  t=+0.88  TE=10.44  5y wins 191/373
+   V2 small profitab.      +1.94 pp  t=+1.17  TE= 9.93  5y wins 274/373
+   V3 50/50 (primary)      +1.81 pp  t=+1.11  TE= 9.81  5y wins 217/373
+   V4 small winners        +6.96 pp  t=+3.95  TE=10.59  5y wins 348/373
+   Small 1/3 each BM       -1.24 pp  t=-0.80  TE= 9.33  5y wins 135/373
+-- difference against Europe market (log, per year; t of monthly diff; tracking error; rolling 5y wins)
+   V1 small value          +2.34 pp  t=+1.86  TE= 7.54  5y wins 251/373
+   V2 small profitab.      +2.75 pp  t=+2.28  TE= 7.22  5y wins 290/373
+   V3 50/50 (primary)      +2.62 pp  t=+2.29  TE= 6.85  5y wins 295/373
+   V4 small winners        +7.77 pp  t=+5.36  TE= 8.70  5y wins 371/373
+   Small 1/3 each BM       -0.44 pp  t=-0.40  TE= 6.61  5y wins 208/373
+
+=== In-sample 1990-07..2009-12: 199011 to 200912 (230 months) ===
+series                    CAGR    vol   maxDD Sharpe
+V1 small value           12.68  16.88   -61.5   0.58
+V2 small profitab.       11.78  17.56   -62.3   0.52
+V3 50/50 (primary)       12.31  17.00   -61.9   0.56
+V4 small winners         18.31  17.46   -55.0   0.85
+Small 1/3 each BM         7.63  17.12   -61.8   0.31
+Europe market             8.63  16.61   -59.0   0.37
+Developed market          7.26  14.92   -53.6   0.31
+-- difference against Developed market (log, per year; t of monthly diff; tracking error; rolling 5y wins)
+   V1 small value          +4.93 pp  t=+1.97  TE=10.92  5y wins 138/171
+   V2 small profitab.      +4.13 pp  t=+1.68  TE=10.77  5y wins 159/171
+   V3 50/50 (primary)      +4.60 pp  t=+1.92  TE=10.50  5y wins 147/171
+   V4 small winners        +9.81 pp  t=+3.57  TE=12.02  5y wins 171/171
+   Small 1/3 each BM       +0.34 pp  t=+0.15  TE=10.14  5y wins 90/171
+-- difference against Europe market (log, per year; t of monthly diff; tracking error; rolling 5y wins)
+   V1 small value          +3.65 pp  t=+1.90  TE= 8.43  5y wins 125/171
+   V2 small profitab.      +2.86 pp  t=+1.57  TE= 7.96  5y wins 139/171
+   V3 50/50 (primary)      +3.33 pp  t=+1.89  TE= 7.72  5y wins 135/171
+   V4 small winners        +8.54 pp  t=+3.75  TE= 9.95  5y wins 171/171
+   Small 1/3 each BM       -0.93 pp  t=-0.55  TE= 7.44  5y wins 78/171
+
+=== Hold-out 2010-01..: 201001 to 202610 (202 months) ===
+series                    CAGR    vol   maxDD Sharpe
+V1 small value            8.25  18.75   -36.0   0.44
+V2 small profitab.       10.18  18.85   -41.3   0.54
+V3 50/50 (primary)        9.29  18.60   -35.0   0.50
+V4 small winners         15.00  18.04   -33.3   0.79
+Small 1/3 each BM         7.46  18.29   -39.2   0.41
+Europe market             7.33  17.04   -31.1   0.42
+Developed market         10.79  14.54   -25.5   0.68
+-- difference against Developed market (log, per year; t of monthly diff; tracking error; rolling 5y wins)
+   V1 small value          -2.32 pp  t=-0.97  TE= 9.76  5y wins 30/143
+   V2 small profitab.      -0.55 pp  t=-0.26  TE= 8.85  5y wins 65/143
+   V3 50/50 (primary)      -1.36 pp  t=-0.63  TE= 8.91  5y wins 37/143
+   V4 small winners        +3.73 pp  t=+1.77  TE= 8.62  5y wins 125/143
+   Small 1/3 each BM       -3.05 pp  t=-1.51  TE= 8.32  5y wins 22/143
+-- difference against Europe market (log, per year; t of monthly diff; tracking error; rolling 5y wins)
+   V1 small value          +0.85 pp  t=+0.55  TE= 6.37  5y wins 97/143
+   V2 small profitab.      +2.62 pp  t=+1.71  TE= 6.29  5y wins 92/143
+   V3 50/50 (primary)      +1.81 pp  t=+1.30  TE= 5.72  5y wins 109/143
+   V4 small winners        +6.90 pp  t=+4.04  TE= 7.01  5y wins 141/143
+   Small 1/3 each BM       +0.12 pp  t=+0.09  TE= 5.52  5y wins 90/143
+
+=== Hold-out sub 2010-2016: 201001 to 201612 (84 months) ===
+series                    CAGR    vol   maxDD Sharpe
+V1 small value            5.02  19.38   -36.0   0.35
+V2 small profitab.       12.10  17.55   -24.8   0.74
+V3 50/50 (primary)        8.63  18.29   -29.9   0.54
+V4 small winners         15.67  17.98   -27.1   0.90
+Small 1/3 each BM         6.93  17.86   -30.0   0.46
+Europe market             4.22  17.84   -27.4   0.32
+Developed market          8.58  13.91   -20.4   0.66
+-- difference against Developed market (log, per year; t of monthly diff; tracking error; rolling 5y wins)
+   V1 small value          -3.33 pp  t=-0.92  TE= 9.54  5y wins 1/25
+   V2 small profitab.      +3.19 pp  t=+1.10  TE= 7.71  5y wins 25/25
+   V3 50/50 (primary)      +0.05 pp  t=+0.02  TE= 8.27  5y wins 11/25
+   V4 small winners        +6.33 pp  t=+2.06  TE= 8.11  5y wins 25/25
+   Small 1/3 each BM       -1.53 pp  t=-0.51  TE= 7.93  5y wins 1/25
+-- difference against Europe market (log, per year; t of monthly diff; tracking error; rolling 5y wins)
+   V1 small value          +0.77 pp  t=+0.33  TE= 6.22  5y wins 5/25
+   V2 small profitab.      +7.29 pp  t=+3.38  TE= 5.71  5y wins 25/25
+   V3 50/50 (primary)      +4.15 pp  t=+2.03  TE= 5.40  5y wins 25/25
+   V4 small winners       +10.42 pp  t=+4.40  TE= 6.27  5y wins 25/25
+   Small 1/3 each BM       +2.57 pp  t=+1.28  TE= 5.31  5y wins 24/25
+
+=== Hold-out sub 2017..: 201701 to 202610 (118 months) ===
+series                    CAGR    vol   maxDD Sharpe
+V1 small value           10.61  18.36   -35.9   0.51
+V2 small profitab.        8.84  19.79   -41.3   0.41
+V3 50/50 (primary)        9.76  18.89   -35.0   0.46
+V4 small winners         14.52  18.15   -33.3   0.71
+Small 1/3 each BM         7.84  18.67   -39.2   0.37
+Europe market             9.61  16.50   -31.1   0.49
+Developed market         12.40  15.01   -25.5   0.70
+-- difference against Developed market (log, per year; t of monthly diff; tracking error; rolling 5y wins)
+   V1 small value          -1.60 pp  t=-0.50  TE= 9.95  5y wins 13/59
+   V2 small profitab.      -3.22 pp  t=-1.06  TE= 9.53  5y wins 1/59
+   V3 50/50 (primary)      -2.37 pp  t=-0.80  TE= 9.36  5y wins 2/59
+   V4 small winners        +1.87 pp  t=+0.66  TE= 8.95  5y wins 41/59
+   Small 1/3 each BM       -4.14 pp  t=-1.51  TE= 8.60  5y wins 0/59
+-- difference against Europe market (log, per year; t of monthly diff; tracking error; rolling 5y wins)
+   V1 small value          +0.91 pp  t=+0.44  TE= 6.51  5y wins 49/59
+   V2 small profitab.      -0.71 pp  t=-0.34  TE= 6.52  5y wins 8/59
+   V3 50/50 (primary)      +0.14 pp  t=+0.07  TE= 5.92  5y wins 25/59
+   V4 small winners        +4.38 pp  t=+1.85  TE= 7.43  5y wins 57/59
+   Small 1/3 each BM       -1.63 pp  t=-0.90  TE= 5.64  5y wins 7/59
+
+Calendar-year returns, hold-out (V3, Developed, Europe), %
+2010   14.52   14.10    6.42 
+2011  -18.38   -6.90  -13.07 
+2012   27.10   16.94   20.81 
+2013   41.69   28.69   27.98 
+2014   -8.07    3.28   -6.33 
+2015    7.53   -0.34   -0.52 
+2016    7.30    8.11    0.17 
+2017   35.58   24.30   28.99 
+2018  -17.84   -9.57  -14.26 
+2019   24.89   26.57   23.95 
+2020   12.73   17.34    9.68 
+2021   19.69   19.44   16.77 
+2022  -19.49  -17.65  -17.21 
+2023   16.28   22.42   18.31 
+2024   -1.05   16.88    0.84 
+2025   34.73   22.12   34.81 
+2026    6.65    9.98    5.44 (partial)

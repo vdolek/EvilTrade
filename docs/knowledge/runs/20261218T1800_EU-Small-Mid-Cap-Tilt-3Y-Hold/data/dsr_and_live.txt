@@ -1,0 +1,21 @@
+trials (register + this run's 4): 50; variance of the 4 monthly SRs: 0.00552
+expected max SR (monthly) under the null: 0.1692
+V1 small value         monthly IR -0.0482 (annual -0.17), skew -0.15, kurt 3.23, T=202, PSR(0)=0.246, DSR=0.001
+V2 small profitab.     monthly IR +0.0058 (annual +0.02), skew -0.24, kurt 3.22, T=202, PSR(0)=0.533, DSR=0.010
+V3 50/50 (primary)     monthly IR -0.0225 (annual -0.08), skew -0.20, kurt 3.40, T=202, PSR(0)=0.375, DSR=0.003
+V4 small winners       monthly IR +0.1442 (annual +0.50), skew +0.10, kurt 2.72, T=202, PSR(0)=0.980, DSR=0.361
+
+ZPRX (EUR, net) converted to USD vs French Developed and Europe market (USD), %
+2016 ZPRX    1.06  Developed    8.11  Europe    0.17
+2017 ZPRX   28.74  Developed   24.30  Europe   28.99
+2018 ZPRX  -22.05  Developed   -9.57  Europe  -14.26
+2019 ZPRX   24.36  Developed   26.57  Europe   23.95
+2020 ZPRX    5.12  Developed   17.34  Europe    9.68
+2021 ZPRX   18.73  Developed   19.44  Europe   16.77
+2022 ZPRX  -18.99  Developed  -17.65  Europe  -17.21
+2023 ZPRX   20.15  Developed   22.42  Europe   18.31
+2024 ZPRX   -1.56  Developed   16.88  Europe    0.84
+2025 ZPRX   42.07  Developed   22.12  Europe   34.81
+zprx: 2016-2025 CAGR 7.92 %
+dev: 2016-2025 CAGR 11.98 %
+eur: 2016-2025 CAGR 8.88 %
