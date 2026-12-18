@@ -1,0 +1,16 @@
+drag in points a year
+spread scenario                                                   A        B        C        D
+EU front 2017-2023 mean (Eurex TESX, own)              10      0.08     0.03     0.19     0.10
+EU front 2024-2026 mean (Eurex TESX, own)              65      0.53     0.21     1.31     0.65
+EU quarterly roll 2024-2026 mean (Eurex TESX, own)     83      0.68     0.27     1.67     0.83
+US front Dec 2026 (ES/MES, own, base)                  38      0.31     0.12     0.76     0.38
+US 2021-2023 average (D.E. Shaw)                       30      0.24     0.10     0.60     0.30
+US Dec 2024 peak (D.E. Shaw)                          140      1.13     0.45     2.80     1.40
+
+A split account 500k (0.49x base futures + 0.32x trend net long) -> exposure 0.81
+B full ETF base, trend overlay only (0.32x net long) -> exposure 0.32
+C run 0600 model (spread on 2x trend notional) -> exposure 2.0
+D held index future 1x instead of the ETF -> exposure 1.0
+
+Run 20261217T0600 L4b hold-out edge vs spread (its rows): 0 -> +2.02, 0.30 -> +1.36, 0.60 -> +0.70;
+slope -2.20 points per 1 % spread; zero crossing at 0.92 % spread

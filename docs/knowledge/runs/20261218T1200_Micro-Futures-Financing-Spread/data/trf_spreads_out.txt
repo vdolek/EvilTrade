@@ -1,0 +1,120 @@
+
+== TESX: daily front quarterly (8-100 days left), bps/yr over EuroSTR
+year days mean median p10 p90
+2016 20 -111.2 28.2 19.0 70.5
+2017 255 30.7 16.0 -5.0 111.0
+2018 249 9.7 4.5 -21.5 70.0
+2019 249 18.6 10.0 -20.5 82.0
+2020 255 -0.6 -3.0 -29.0 28.0
+2021 256 -6.5 -7.5 -35.5 38.0
+2022 257 -7.6 -17.5 -39.0 57.5
+2023 255 22.1 14.5 -10.0 73.5
+2024 250 61.4 47.0 18.0 152.5
+2025 253 66.5 60.0 24.0 168.0
+2026 247 68.2 60.0 36.0 116.0
+
+== TESX: quarterly roll spread (contract at ~91 days to maturity), bps/yr over funding rate
+2016-12-16 -> 2017-03-21  dtm  91  spread    19.5  funding -0.356%
+2017-03-17 -> 2017-06-20  dtm  91  spread   105.0  funding -0.354%
+2017-06-16 -> 2017-09-19  dtm  91  spread    26.5  funding -0.361%
+2017-09-15 -> 2017-12-19  dtm  91  spread     2.0  funding -0.359%
+2017-12-15 -> 2018-03-20  dtm  91  spread    18.5  funding -0.362%
+2018-03-16 -> 2018-06-19  dtm  91  spread    55.0  funding -0.366%
+2018-06-22 -> 2018-09-25  dtm  91  spread     0.5  funding -0.365%
+2018-09-25 -> 2018-12-27  dtm  91  spread    -1.5  funding -0.366%
+2018-12-14 -> 2019-03-19  dtm  91  spread    -2.5  funding -0.361%
+2019-03-22 -> 2019-06-25  dtm  91  spread    72.5  funding -0.371%
+2019-06-21 -> 2019-09-24  dtm  91  spread    10.0  funding -0.374%
+2019-09-20 -> 2019-12-24  dtm  91  spread     5.0  funding -0.456%
+2019-12-20 -> 2020-03-24  dtm  91  spread    63.0  funding -0.455%
+2020-03-20 -> 2020-06-23  dtm  91  spread    77.0  funding -0.441%
+2020-06-19 -> 2020-09-22  dtm  91  spread    -3.0  funding -0.459%
+2020-09-18 -> 2020-12-22  dtm  91  spread    -6.5  funding -0.468%
+2020-12-18 -> 2021-03-23  dtm  91  spread   -17.0  funding -0.471%
+2021-03-19 -> 2021-06-22  dtm  91  spread    36.0  funding -0.481%
+2021-06-18 -> 2021-09-21  dtm  91  spread   -12.0  funding -0.478%
+2021-09-17 -> 2021-12-21  dtm  91  spread     6.0  funding -0.482%
+2021-12-17 -> 2022-03-22  dtm  91  spread    10.0  funding -0.577%
+2022-03-18 -> 2022-06-21  dtm  91  spread    55.0  funding -0.578%
+2022-06-17 -> 2022-09-20  dtm  91  spread   -40.0  funding -0.582%
+2022-09-16 -> 2022-12-20  dtm  91  spread   -21.5  funding  0.660%
+2022-12-16 -> 2023-03-21  dtm  91  spread    -3.5  funding  1.403%
+2023-03-17 -> 2023-06-20  dtm  91  spread    76.5  funding  2.399%
+2023-06-16 -> 2023-09-19  dtm  91  spread     7.5  funding  3.147%
+2023-09-15 -> 2023-12-19  dtm  91  spread    30.0  funding  3.653%
+2023-12-15 -> 2024-03-19  dtm  91  spread    46.5  funding  3.907%
+2024-03-22 -> 2024-06-25  dtm  91  spread   152.5  funding  3.907%
+2024-06-21 -> 2024-09-24  dtm  91  spread    55.0  funding  3.663%
+2024-09-20 -> 2024-12-24  dtm  91  spread    50.0  funding  3.414%
+2024-12-20 -> 2025-03-25  dtm  91  spread    95.5  funding  2.919%
+2025-03-21 -> 2025-06-24  dtm  91  spread   168.0  funding  2.417%
+2025-06-20 -> 2025-09-23  dtm  91  spread    35.0  funding  1.917%
+2025-09-19 -> 2025-12-23  dtm  91  spread    50.0  funding  1.926%
+2025-12-19 -> 2026-03-24  dtm  91  spread    68.5  funding  1.931%
+2026-03-20 -> 2026-06-23  dtm  91  spread   116.0  funding  1.934%
+2026-06-19 -> 2026-09-22  dtm  91  spread    92.0  funding  2.180%
+2026-09-18 -> 2026-12-22  dtm  91  spread    65.0  funding  2.440%
+2026-12-17 -> 2027-03-23  dtm  92  spread    53.0  funding  2.443%
+year  n  mean  min  max
+2016 1   19.5   19.5   19.5
+2017 4   38.0    2.0  105.0
+2018 4   12.9   -2.5   55.0
+2019 4   37.6    5.0   72.5
+2020 4   12.6  -17.0   77.0
+2021 4   10.0  -12.0   36.0
+2022 4   -2.5  -40.0   55.0
+2023 4   40.1    7.5   76.5
+2024 4   88.2   50.0  152.5
+2025 4   80.4   35.0  168.0
+2026 4   81.5   53.0  116.0
+ALL n=41 mean 39.4 median 35.0 min -40.0 max 168.0
+last 8 quarters mean 80.9
+-- TESX: one-year December contract (~365 days)
+2016-12-15 -> 2017-12-19  dtm 365  spread    42.5  funding -0.351%
+2017-12-21 -> 2018-12-27  dtm 365  spread    41.0  funding -0.355%
+2018-12-20 -> 2019-12-24  dtm 365  spread    32.0  funding -0.367%
+2019-12-19 -> 2020-12-22  dtm 365  spread    42.0  funding -0.455%
+2020-12-17 -> 2021-12-21  dtm 365  spread    21.5  funding -0.472%
+2021-12-16 -> 2022-12-20  dtm 365  spread    27.0  funding -0.577%
+2022-12-15 -> 2023-12-19  dtm 365  spread    17.5  funding  1.402%
+2023-12-21 -> 2024-12-24  dtm 363  spread    59.5  funding  3.901%
+2024-12-19 -> 2025-12-23  dtm 365  spread    89.5  funding  2.917%
+2025-12-18 -> 2026-12-22  dtm 365  spread    80.5  funding  1.932%
+2026-12-17 -> 2027-12-21  dtm 365  spread    79.0  funding  2.443%
+
+== TXXP: quarterly roll spread (contract at ~91 days to maturity), bps/yr over funding rate
+2024-09-30 -> 2024-12-24  dtm  83  spread    50.0  funding  3.415%
+2024-12-20 -> 2025-03-25  dtm  91  spread    77.0  funding  2.919%
+2025-03-21 -> 2025-06-24  dtm  91  spread   149.0  funding  2.417%
+2025-06-20 -> 2025-09-23  dtm  91  spread    26.0  funding  1.917%
+2025-09-19 -> 2025-12-23  dtm  91  spread    25.0  funding  1.926%
+2025-12-19 -> 2026-03-24  dtm  91  spread    89.5  funding  1.931%
+2026-03-20 -> 2026-06-23  dtm  91  spread    68.0  funding  1.934%
+2026-06-19 -> 2026-09-22  dtm  91  spread    66.0  funding  2.180%
+2026-09-18 -> 2026-12-22  dtm  91  spread    78.0  funding  2.440%
+2026-12-17 -> 2027-03-23  dtm  92  spread    59.5  funding  2.443%
+year  n  mean  min  max
+2024 2   63.5   50.0   77.0
+2025 4   72.4   25.0  149.0
+2026 4   67.9   59.5   78.0
+ALL n=10 mean 68.8 median 67.0 min 25.0 max 149.0
+last 8 quarters mean 70.1
+-- TXXP: one-year December contract (~365 days)
+2024-12-19 -> 2025-12-23  dtm 365  spread    62.5  funding  2.917%
+2025-12-18 -> 2026-12-22  dtm 365  spread    68.5  funding  1.932%
+2026-12-17 -> 2027-12-21  dtm 365  spread    79.0  funding  2.443%
+
+== TMWO: quarterly roll spread (contract at ~91 days to maturity), bps/yr over funding rate
+2024-09-20 -> 2024-12-23  dtm  91  spread    24.0  funding  4.820%
+2025-09-19 -> 2025-12-22  dtm  91  spread    16.0  funding  4.140%
+2026-09-18 -> 2026-12-21  dtm  91  spread    36.0  funding  3.850%
+year  n  mean  min  max
+2024 1   24.0   24.0   24.0
+2025 1   16.0   16.0   16.0
+2026 1   36.0   36.0   36.0
+ALL n=3 mean 25.3 median 24.0 min 16.0 max 36.0
+last 8 quarters mean 25.3
+-- TMWO: one-year December contract (~365 days)
+2024-12-20 -> 2025-12-22  dtm 364  spread    39.0  funding  4.300%
+2025-12-19 -> 2026-12-21  dtm 364  spread    36.0  funding  3.660%
+2026-12-17 -> 2027-12-20  dtm 367  spread    40.0  funding  4.180%

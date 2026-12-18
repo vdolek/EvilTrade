@@ -1,0 +1,11 @@
+# Raw Eurex and Yahoo data are not committed (licence). Checksums of the files used (downloaded 2026-12-18):
+cc3df2d095b78168ac5d943a4141fcd4e9dcc97c40296a943c562f352183283c  TRF_Conversion_Parameters_History.zip  (https://www.eurex.com/resource/blob/2799706/7c91b697b9ab4f9d3aeab6eb40a0398a/data/TRF_Conversion_Parameters_History.zip)
+15033732339bcd96cdec1001c42b9c64b05cf5ae06c0eccb879464b615264bca  TRF_PARAM_COMPL_20261217.csv  (https://www.eurex.com/resource/blob/5840704/72e258c7cfb3216f2c303e975f2e9a21/data/TRF_PARAM_COMPL_20261217.csv)
+# Yahoo Finance chart API, 1-minute, range=5d, fetched 2026-12-18 about 12:15 CET: ESH27.CME, MESH27.CME, ESM27.CME, ^GSPC; SPY dividends (range=2y, events=div); SR3Z26.CME, SR3H27.CME daily.
+8b20c357a4b25e8aa66812f60f6205de910edb46f079d39177effa11c63c6745  1m_%5EGSPC.json
+79a8ad2124872c474852d2d27cd392ba7061bd99da637d5476defb757df5ecc9  1m_ESH27.CME.json
+7367a125f0636d657640534dabf21f35b590c4cb7a2150dd42a360281e0068ba  1m_ESM27.CME.json
+61d6a114100ce0552cb3e733d6bff33cf2595f1b0e0d27192df0e40f26298995  1m_MESH27.CME.json
+33464f4cc7545bd552429bcd9da97922153e5ed973f1f51296f557c4fadfc0d7  SR3H27.CME.json
+3f5cd9ea4d6681b727f4a5dd235285fec25144721bd1d8c852b53425f2e979a4  SR3Z26.CME.json
+61f3b06d751a1d0c6b44a77628b698d7ee88890bc637db715d55d83d50c68a46  spy_div.json
