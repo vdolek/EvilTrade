@@ -7,6 +7,8 @@ Python 3 with pandas and numpy; no other dependency. Any result is evidence type
 ```
 python3 -m unittest docs/knowledge/tools/backtest/test_harness.py      # 15 tests
 python3 -m unittest docs/knowledge/tools/backtest/test_accounts.py     # 16 tests (cash model, restart, tax)
+python3 -m unittest docs/knowledge/tools/backtest/test_futures_data.py # 15 tests (rolls, carry, bond from yield)
+python3 -I docs/knowledge/tools/backtest/futures_data.py fetch ~/.cache/eviltrade   # free overlay data + sha256 manifest
 python3 -I docs/knowledge/tools/backtest/examples/sma10_us_replication.py <F-F_Research_Data_Factors.csv>
 ```
 
@@ -47,3 +49,11 @@ python3 -I docs/knowledge/tools/backtest/examples/sma10_us_replication.py <F-F_R
 8. **Data:** do not commit licensed raw data; commit a download script and sha256. State
    gaps, survivorship (point-in-time universe for crypto and stocks), roll rule of continuous
    futures, time zone and bar timestamp convention (bar labelled by its close).
+9. **Futures data (Q-138, run 20261218T0900):** `futures_data.py` lists free sources with their
+   licence (`SOURCES`, `commit_raw`), downloads them to a cache outside the repository with a
+   sha256 manifest, and builds unfunded futures excess returns: `held_contract_returns` +
+   `crude_last_trade_dates` (real NYMEX crude from EIA, ends 2024-04-05), `synthetic_future_excess`
+   (cost of carry: equity, FX, gold) and `bond_future_excess_from_yield` (constant-maturity par
+   bond from yields). Feed the harness with `excess_to_tr_index()` and `funded=False,
+   price_is_total_return=True`. Spot is not a usable proxy for crude; gold has only a monthly
+   average (see that run's README).

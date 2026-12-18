@@ -1,0 +1,155 @@
+{
+ "eia_cl1": {
+  "url": "https://www.eia.gov/dnav/pet/hist_xls/RCLC1d.xls",
+  "licence": "US government, public domain; acknowledge EIA",
+  "commit_raw": true,
+  "file": "eia_cl1.xls",
+  "bytes": 494592,
+  "sha256": "df9e9e02b58511bf1818f4467ad522bc3718591872fbe1923f9610c6b20cbdae",
+  "fetched_utc": "2026-12-18T08:18:59+00:00"
+ },
+ "eia_cl2": {
+  "url": "https://www.eia.gov/dnav/pet/hist_xls/RCLC2d.xls",
+  "licence": "US government, public domain; acknowledge EIA",
+  "commit_raw": true,
+  "file": "eia_cl2.xls",
+  "bytes": 468480,
+  "sha256": "d53726bd02c509cbf2ce424feba2925eadabb5f9a551f34de1acf9da26fe4544",
+  "fetched_utc": "2026-12-18T08:18:59+00:00"
+ },
+ "eia_cl3": {
+  "url": "https://www.eia.gov/dnav/pet/hist_xls/RCLC3d.xls",
+  "licence": "US government, public domain; acknowledge EIA",
+  "commit_raw": true,
+  "file": "eia_cl3.xls",
+  "bytes": 496640,
+  "sha256": "f42de68a7d1204860accbdadbe924fa451df1884a30bd4756d70147c4cbd2a02",
+  "fetched_utc": "2026-12-18 (manual curl, see search_log)"
+ },
+ "eia_wti_spot": {
+  "url": "https://www.eia.gov/dnav/pet/hist_xls/RWTCd.xls",
+  "licence": "US government, public domain; acknowledge EIA",
+  "commit_raw": true,
+  "file": "eia_wti_spot.xls",
+  "bytes": 473088,
+  "sha256": "dcf3dd2090147993a77c7149187ec496d74c7b0b67a7924d5feaa47890ad15e8",
+  "fetched_utc": "2026-12-18T08:18:59+00:00"
+ },
+ "us10y": {
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
+  "licence": "Board data public domain; cite the Board",
+  "commit_raw": true,
+  "file": "us10y.csv",
+  "bytes": 269771,
+  "sha256": "2b686c4acc9a4f69a78eb50ee516441a24a680bdb8ff541a8a5741804c8ff323",
+  "fetched_utc": "2026-12-18T08:20:43+00:00"
+ },
+ "us3m": {
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTB3",
+  "licence": "Board data public domain; cite the Board",
+  "commit_raw": true,
+  "file": "us3m.csv",
+  "bytes": 302057,
+  "sha256": "0d3524022755ba1081c3805d6f819f30f0780cafdf59eb29754be6489d1065c8",
+  "fetched_utc": "2026-12-18T08:22:27+00:00"
+ },
+ "eurusd_fed": {
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU",
+  "licence": "Board data public domain; cite the Board",
+  "commit_raw": true,
+  "file": "eurusd_fed.csv",
+  "bytes": 129547,
+  "sha256": "c178d1fa43d2a7bf26d41326b1ec15f23d8232d42dbd9895299c77bd3c5df66a",
+  "fetched_utc": "2026-12-18T08:24:12+00:00"
+ },
+ "eurusd_ecb": {
+  "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?format=csvdata",
+  "licence": "ESCB reuse policy: free, quote source, do not modify",
+  "commit_raw": false,
+  "file": "eurusd_ecb.csv",
+  "bytes": 1496472,
+  "sha256": "1016570484d2cc129368970eda40754122b184d97045a46b0403d791c182187a",
+  "fetched_utc": "2026-12-18T08:24:15+00:00"
+ },
+ "euribor3m": {
+  "url": "https://data-api.ecb.europa.eu/service/data/FM/M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA?format=csvdata",
+  "licence": "ESCB reuse policy: free, quote source, do not modify",
+  "commit_raw": false,
+  "file": "euribor3m.csv",
+  "bytes": 146570,
+  "sha256": "fb8551f1dced6d08ee26f39981ac51cf5bbe65436ef88e8bf85cec7daa0ae4fe",
+  "fetched_utc": "2026-12-18T08:24:18+00:00"
+ },
+ "estr": {
+  "url": "https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?format=csvdata",
+  "licence": "ESCB reuse policy: free, quote source, do not modify",
+  "commit_raw": false,
+  "file": "estr.csv",
+  "bytes": 574055,
+  "sha256": "a4a5cc72c979eda26c6e37821b4f725f885f5887d4a30b1348ca2cf2f07dd055",
+  "fetched_utc": "2026-12-18T08:24:20+00:00"
+ },
+ "swinkels_bonds": {
+  "url": "https://ndownloader.figshare.com/files/38737083",
+  "licence": "CC BY",
+  "commit_raw": true,
+  "file": "swinkels_bonds.ods",
+  "bytes": 913425,
+  "sha256": "90a634328d14dec82bfcbbac83625105c49ff93e9ea2771762c2294d42435847",
+  "fetched_utc": "2026-12-18 (manual curl, see search_log)"
+ },
+ "bund10y_d": {
+  "url": "https://api.statistiken.bundesbank.de/rest/data/BBSIS/D.I.ZAR.ZI.EUR.S1311.B.A604.R10XX.R.A.A._Z._Z.A?format=csv&lang=en",
+  "licence": "ESCB reuse policy: free, quote source, do not modify",
+  "commit_raw": false,
+  "file": "bund10y_d.csv",
+  "bytes": 232775,
+  "sha256": "b25267653691058056a3a0220d6b775e24e1bf96300a21c2c4aea780f99b4a83",
+  "fetched_utc": "2026-12-18T08:24:21+00:00"
+ },
+ "bund10y_m": {
+  "url": "https://api.statistiken.bundesbank.de/rest/data/BBSIS/M.I.ZAR.ZI.EUR.S1311.B.A604.R10XX.R.A.A._Z._Z.A?format=csv&lang=en",
+  "licence": "ESCB reuse policy: free, quote source, do not modify",
+  "commit_raw": false,
+  "file": "bund10y_m.csv",
+  "bytes": 9585,
+  "sha256": "1e88ce37be6f2f74037dc95aaffb378955593900969e198295e547624ffdc955",
+  "fetched_utc": "2026-12-18T08:24:22+00:00"
+ },
+ "usddem": {
+  "url": "https://api.statistiken.bundesbank.de/rest/data/BBEX3/D.USD.DEM.AA.AC.000?format=csv&lang=en",
+  "licence": "ESCB reuse policy: free, quote source, do not modify",
+  "commit_raw": false,
+  "file": "usddem.csv",
+  "bytes": 422806,
+  "sha256": "c3b9d5773d04e752d1b265ff2f8a929097262c5039f57766bb6f293d5cc418de",
+  "fetched_utc": "2026-12-18T08:24:24+00:00"
+ },
+ "ff_us_daily": {
+  "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip",
+  "licence": "use as academics would; NO redistribution",
+  "commit_raw": false,
+  "file": "ff_us_daily.zip",
+  "bytes": 178487,
+  "sha256": "22ddbe90cb8a14084074524f6c5c2b7d64f79ae31c7575143cefc0e68e0199fa",
+  "fetched_utc": "2026-12-18T08:24:24+00:00"
+ },
+ "ff_europe_daily": {
+  "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/Europe_3_Factors_Daily_CSV.zip",
+  "licence": "use as academics would; NO redistribution",
+  "commit_raw": false,
+  "file": "ff_europe_daily.zip",
+  "bytes": 64969,
+  "sha256": "23542b0392a94b3307081d4f087a8d018cec410c5d623c8939990fb02edfe414",
+  "fetched_utc": "2026-12-18T08:24:24+00:00"
+ },
+ "wb_cmo_monthly": {
+  "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+  "licence": "CC BY 4.0 plus World Bank dataset terms",
+  "commit_raw": true,
+  "file": "wb_cmo_monthly.xlsx",
+  "bytes": 588632,
+  "sha256": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14",
+  "fetched_utc": "2026-12-18T08:24:24+00:00"
+ }
+}

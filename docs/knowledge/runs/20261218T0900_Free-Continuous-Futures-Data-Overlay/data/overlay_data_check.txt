@@ -1,0 +1,300 @@
+{
+ "quality_crude": {
+  "cl1": {
+   "first": "1983-04-04",
+   "last": "2024-04-05",
+   "obs": 10183,
+   "weekdays_missing": 517,
+   "longest_gap_weekdays": 3,
+   "longest_unchanged_run": 1,
+   "abs_change_over_spike": 20,
+   "min": -37.63,
+   "max": 145.29
+  },
+  "cl2": {
+   "first": "1985-01-02",
+   "last": "2024-04-05",
+   "obs": 9594,
+   "weekdays_missing": 649,
+   "longest_gap_weekdays": 4,
+   "longest_unchanged_run": 1,
+   "abs_change_over_spike": 9,
+   "min": 10.54,
+   "max": 145.86
+  },
+  "wti_spot": {
+   "first": "1986-01-02",
+   "last": "2026-12-15",
+   "obs": 9566,
+   "weekdays_missing": 1118,
+   "longest_gap_weekdays": 9,
+   "longest_unchanged_run": 2,
+   "abs_change_over_spike": 30,
+   "min": -36.98,
+   "max": 145.31
+  }
+ },
+ "crude_roll_days": {
+  "calendar_rolls": 471,
+  "detected_rolls": 471,
+  "same_day": 101,
+  "within_1_obs": 147,
+  "off_by_more": 324,
+  "no_detection_in_month": 0,
+  "note": "detector uses c1,c2,c3 prices only; misses happen when spreads are tiny",
+  "calendar_day_is_best_in_pm3_window": "149 of 462",
+  "months_with_c1c2_spread_over_1.5pct": 139,
+  "of_which_same_day": 41,
+  "of_which_within_1_obs": 52,
+  "roll_days_changed_by_us_federal_holidays": 56,
+  "cagr_diff_holiday_vs_weekend_calendar_1990_2024m03_pp": -0.1
+ },
+ "crude_1990_2024m03": {
+  "held_c2_roll_adjusted": {
+   "cagr_pct": 2.54,
+   "vol_pct": 35.69,
+   "n": 411
+  },
+  "held_c2_with_4bp_roll_cost": {
+   "cagr_pct": 2.05,
+   "vol_pct": 35.68,
+   "n": 411
+  },
+  "wti_spot_price": {
+   "cagr_pct": 4.01,
+   "vol_pct": 36.8,
+   "n": 411
+  },
+  "naive_unadjusted_c2_splice": {
+   "cagr_pct": 4.0,
+   "vol_pct": 33.41,
+   "n": 411
+  },
+  "monthly_corr_held_vs_spot": 0.954,
+  "monthly_te_held_vs_spot_pct": 11.02,
+  "sign_agreement_12m_trend": 0.865
+ },
+ "crude_2020_04_20": {
+  "c1": -37.63,
+  "held_c2_return_pct": -18.38
+ },
+ "quality_rates": {
+  "us10y": {
+   "first": "1962-01-02",
+   "last": "2026-12-16",
+   "obs": 16224,
+   "weekdays_missing": 723,
+   "longest_gap_weekdays": 2,
+   "longest_unchanged_run": 10,
+   "abs_change_over_spike": 11,
+   "min": 0.52,
+   "max": 15.84
+  },
+  "us3m": {
+   "first": "1954-01-04",
+   "last": "2026-12-16",
+   "obs": 18230,
+   "weekdays_missing": 803,
+   "longest_gap_weekdays": 2,
+   "longest_unchanged_run": 16,
+   "abs_change_over_spike": 786,
+   "min": -0.05,
+   "max": 17.14
+  }
+ },
+ "us10y_total_return": {
+  "monthly_1962_2018": {
+   "cagr_pct": 6.26,
+   "vol_pct": 7.82,
+   "n": 683
+  },
+  "daily_compounded_1962_2018": {
+   "cagr_pct": 6.22,
+   "vol_pct": 7.83,
+   "n": 683
+  },
+  "swinkels_table1_1962_2018_avg_pct": "6.76 (arithmetic annualised mean, see sources.md)",
+  "monthly_arith_mean_x12_1962_2018_pct": 6.39,
+  "monthly_1990_2026": {
+   "cagr_pct": 4.73,
+   "vol_pct": 7.39,
+   "n": 443
+  }
+ },
+ "us10y_excess_over_tbill_1990_2026": {
+  "cagr_pct": 1.9,
+  "vol_pct": 7.34,
+  "n": 443
+ },
+ "us10y_formula_check_arith_mean_pct_pa": {
+  "1962_2018": {
+   "exact_repricing": 6.48,
+   "this_module": 6.38,
+   "swinkels_sheet": 6.76
+  },
+  "1990_2022": {
+   "exact_repricing": 5.27,
+   "this_module": 5.23,
+   "swinkels_sheet": 5.55
+  }
+ },
+ "us10y_formula_check_te_vs_exact_pp": {
+  "this_module": 0.049,
+  "swinkels_sheet": 0.233
+ },
+ "quality_bund": {
+  "daily": {
+   "first": "1997-08-07",
+   "last": "2026-12-17",
+   "obs": 7455,
+   "weekdays_missing": 206,
+   "longest_gap_weekdays": 3,
+   "longest_unchanged_run": 5,
+   "abs_change_over_spike": 354,
+   "min": -0.85,
+   "max": 5.79
+  },
+  "monthly_first_last": [
+   "1972-09-30",
+   "2026-11-30",
+   651
+  ]
+ },
+ "bund10y_total_return_monthly_1990_2026": {
+  "cagr_pct": 4.34,
+  "vol_pct": 5.98,
+  "n": 443
+ },
+ "bund10y_daily_vs_monthly_1998_2026m11": {
+  "daily_compounded": {
+   "cagr_pct": 3.06,
+   "vol_pct": 6.01,
+   "n": 347
+  },
+  "monthly": {
+   "cagr_pct": 3.05,
+   "vol_pct": 6.02,
+   "n": 347
+  },
+  "corr_monthly": 0.9999
+ },
+ "bund_nonpositive_yield_days": 810,
+ "bund_near_zero_yield_days_abs_lt_0p05": 56,
+ "quality_fx": {
+  "eurusd_fed": {
+   "first": "1999-01-04",
+   "last": "2026-12-11",
+   "obs": 7007,
+   "weekdays_missing": 283,
+   "longest_gap_weekdays": 2,
+   "longest_unchanged_run": 1,
+   "abs_change_over_spike": 0,
+   "min": 0.827,
+   "max": 1.601
+  },
+  "eurusd_ecb": {
+   "first": "1999-01-04",
+   "last": "2026-12-17",
+   "obs": 7160,
+   "weekdays_missing": 134,
+   "longest_gap_weekdays": 2,
+   "longest_unchanged_run": 1,
+   "abs_change_over_spike": 0,
+   "min": 0.8252,
+   "max": 1.599
+  },
+  "usddem": {
+   "first": "1989-01-02",
+   "last": "1998-12-30",
+   "obs": 2505,
+   "weekdays_missing": 103,
+   "longest_gap_weekdays": 3,
+   "longest_unchanged_run": 1,
+   "abs_change_over_spike": 0,
+   "min": 1.362,
+   "max": 2.0402
+  },
+  "euribor3m_first_last": [
+   "1994-01-31",
+   "2026-11-30",
+   395
+  ]
+ },
+ "eurusd_fed_vs_ecb": {
+  "days": 6916,
+  "median_abs_diff_bp": 17.9,
+  "p99_abs_diff_bp": 113.3,
+  "daily_return_corr": 0.6328,
+  "note": "noon New York vs 14:15 CET: a timing difference, not an error"
+ },
+ "eur_future_synthetic_1994_2026": {
+  "spot_only": {
+   "cagr_pct": -0.09,
+   "vol_pct": 9.12,
+   "n": 394
+  },
+  "spot_plus_carry": {
+   "cagr_pct": -0.33,
+   "vol_pct": 9.15,
+   "n": 394
+  },
+  "mean_carry_pct_pa": -0.24
+ },
+ "quality_equity": {
+  "us_first_last": [
+   "1926-07-01",
+   "2026-10-30",
+   26360
+  ],
+  "eu_first_last": [
+   "1990-07-02",
+   "2026-10-30",
+   9480
+  ],
+  "eu_missing_values": 0
+ },
+ "equity_excess_1990m07_2026m10": {
+  "us_mkt_rf": {
+   "cagr_pct": 8.16,
+   "vol_pct": 15.13,
+   "n": 436
+  },
+  "europe_mkt_rf_usd": {
+   "cagr_pct": 4.83,
+   "vol_pct": 16.96,
+   "n": 436
+  }
+ },
+ "europe_local_proxy_1994_2026m10": {
+  "usd_excess": {
+   "cagr_pct": 5.22,
+   "vol_pct": 17.04,
+   "n": 393
+  },
+  "local_approx": {
+   "cagr_pct": 5.48,
+   "vol_pct": 14.87,
+   "n": 393
+  },
+  "corr_usd_vs_local": 0.846
+ },
+ "gold_wb_monthly_average": {
+  "first_last": [
+   "1960-01-31",
+   "2026-11-30"
+  ],
+  "1990_2026": {
+   "cagr_pct": 6.24,
+   "vol_pct": 12.56,
+   "n": 443
+  },
+  "lag1_autocorr_returns": 0.185,
+  "note": "averages of daily prices: expect lag-1 autocorrelation near 0.25 and volatility about 0.82x of end-of-month (Working 1960 result, not verified in this run); use only for monthly or slower signals with a one-month execution lag"
+ },
+ "averaging_effect_wti": {
+  "wb_avg_vol_pct": 33.54,
+  "eia_month_end_vol_pct": 36.74,
+  "wb_avg_lag1_autocorr": 0.249,
+  "eia_month_end_lag1_autocorr": 0.143
+ }
+}
