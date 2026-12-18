@@ -1,0 +1,26 @@
+check: tool 969,936 vs re-code 969,936
+geometry (buffer 10 %): e = 0.511, c = 0.489; benchmark 10y: 250,000: 483,396, 500,000: 966,791, 1,000,000: 1,933,582
+
+## Break-even overlay excess (share of equity a year, net of the overlay's own costs)
+    250,000: spread on c leg 0 %: +1.75%   0.30 %: +1.90%   0.65 %: +2.07%   | 1x overlay (V2), 0.30 %: +0.95%
+    500,000: spread on c leg 0 %: +1.75%   0.30 %: +1.90%   0.65 %: +2.07%   | 1x overlay (V2), 0.30 %: +0.95%
+  1,000,000: spread on c leg 0 %: +1.75%   0.30 %: +1.90%   0.65 %: +2.07%   | 1x overlay (V2), 0.30 %: +0.95%
+
+## 10-year finals, constant overlay excess, index 7 %, c-leg spread 0.30 % (and 0 %)
+  V1 base (hold-out mean)            +1.81%:     480,431 (485,302) |     960,862 (970,603) |   1,922,190 (1,941,679)
+  V1 pessimistic costs               +1.36%:     465,790 (470,511) |     931,581 (941,021) |   1,863,605 (1,882,493)
+  V1 spread 0                        +1.92%:     484,080 (488,988) |     968,160 (977,976) |   1,936,792 (1,956,431)
+  V1 2016 onward                     +0.20%:     430,104 (434,457) |     860,208 (868,914) |   1,720,807 (1,738,224)
+  V3 with crude+gold (to 2024-03)    +2.43%:     501,368 (506,452) |   1,002,735 (1,012,905) |   2,005,968 (2,026,314)
+  V2 (1x notional, own geometry)     +0.91%:     482,163 (484,441) |     964,327 (968,882) |   1,928,653 (1,937,763)
+  buy and hold                              :     483,396 |     966,791 |   1,933,582
+
+## 10-year finals on the actual hold-out yearly V1 base path (tax asymmetry), index 7 %, spread 0.30 %
+  2010-2019: mean overlay +2.50%  500k final 971,324  vs 966,791  (+0.5%)
+  2011-2020: mean overlay +1.26%  500k final 854,210  vs 966,791  (-11.6%)
+  2012-2021: mean overlay +1.63%  500k final 875,798  vs 966,791  (-9.4%)
+  2013-2022: mean overlay +3.14%  500k final 986,610  vs 966,791  (+2.0%)
+  2014-2023: mean overlay +0.31%  500k final 813,573  vs 966,791  (-15.8%)
+  2015-2024: mean overlay -0.50%  500k final 771,738  vs 966,791  (-20.2%)
+  2016-2025: mean overlay -0.57%  500k final 774,727  vs 966,791  (-19.9%)
+  windows at or above buy and hold: 2 of 7
