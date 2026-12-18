@@ -15,6 +15,12 @@ Examples:
     python3 benchmark.py --project --strategy-returns -0.02 0.03 0.08 --round-trips 50 \
         --horizons 1 3 5 10 --accounts 3000 20000 --volatility 0.20   # return over time
     python3 benchmark.py --selftest
+    # futures account (Q-128, U-21): --strategy-returns are then INDEX total returns, and the
+    # gross return per account size = exposure x (index - rf - spread) + the cash yield the
+    # broker pays (futures_account.FuturesCashModel: flat / ibkr / split)
+    python3 benchmark.py --project --futures-exposure 1.0 --contract-czk 147172 \
+        --cash-model split --strategy-returns 0.04 0.07 0.10 --round-trips 4 \
+        --active-small-sales-exemption 0 --accounts 250000 500000 1000000
 """
 
 import argparse
@@ -22,6 +28,10 @@ import json
 import random
 import sys
 from dataclasses import asdict, dataclass
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent / "backtest"))
+import futures_account as fa  # noqa: E402  (standard library only)
 
 ACCOUNT_SIZES_CZK = [2_000, 5_000, 50_000, 100_000, 250_000, 500_000, 1_000_000]  # 250k+ added 2026-12-15 (user)
 GRID_BENCHMARK_RETURNS = [0.0, 0.04, 0.07, 0.10]  # scenarios, not forecasts
@@ -106,7 +116,9 @@ def active(initial: float, years: int, gross_return, round_trips: int, p: Params
         costs += p.fixed_cost_yearly
         value = start * (1 + r) - costs
         gross_sales = round_trips * position
-        exempt = gross_sales <= p.active_small_sales_exemption
+        # with no exemption (derivatives) the yearly result is taxed even without round trips
+        # (fixed 2026-12-18, run 20261218T0300: 0 round trips used to count as exempt)
+        exempt = p.active_small_sales_exemption > 0 and gross_sales <= p.active_small_sales_exemption
         tax = 0.0 if exempt else p.tax_rate * max(value - start, 0.0)
         value -= tax
         total_cost += costs
@@ -215,6 +227,19 @@ def projection(accounts: list, horizons: list, strategy_returns: list, round_tri
     return rows
 
 
+def futures_gross_returns(account: float, index_returns: list, target_exposure: float,
+                          cash: "fa.FuturesCashModel", rf: float, financing_spread: float = 0.0,
+                          contract_czk: float = 0.0, overlay_excess: float = 0.0) -> tuple:
+    """Gross yearly returns of a futures account for each assumed index total return
+    (Q-128, user approval U-21): exposure x (index - rf - spread) + overlay + cash yield.
+    With `contract_czk` the exposure is rounded down to whole contracts for this account.
+    Returns (list of gross returns, exposure used)."""
+    exp = (fa.whole_contract_exposure(account, target_exposure, contract_czk)
+           if contract_czk else target_exposure)
+    return ([fa.futures_gross_return(account, r, exp, rf, cash, financing_spread, overlay_excess)
+             for r in index_returns], exp)
+
+
 def _cagr(final: float, initial: float, years: int) -> float:
     return (final / initial) ** (1 / years) - 1 if final > 0 else -1.0
 
@@ -294,6 +319,21 @@ def selftest() -> None:
     assert (break_even_gross_return(2_000, 1, 12, fc) - break_even_gross_return(2_000, 1, 12, p)
             > break_even_gross_return(100_000, 1, 12, fc)
             - break_even_gross_return(100_000, 1, 12, p))
+    # Futures cash model (Q-128) reproduces run 20261217T1200 (cash_model.txt): EURCZK 24.520,
+    # USDCZK 22.904, IBKR EUR 2.074 % (BM 2.574), ESTR 2.443, FSXE 6008.30, margin 579.146.
+    cm = dict(account_per_eur=24.520, usd_per_eur=24.520 / 22.904,
+              margin_rate=579.146 / 6008.30, bm_over_rf=0.02574 - 0.02443)
+    for acc, n, a_exp, b10 in ((250_000, 1, 0.0000, 0.0210), (500_000, 3, 0.0019, 0.0198),
+                               (1_000_000, 6, 0.0061, 0.0199)):
+        e = n * 6008.30 * 24.520 / acc
+        a = fa.FuturesCashModel("ibkr", **cm).yearly_yield(acc, e, 0.02443)
+        b = fa.FuturesCashModel("split", buffer=0.10, **cm).yearly_yield(acc, e, 0.02443)
+        assert abs(a - a_exp) < 0.0002 and abs(b - b10) < 0.0002, (acc, a, b)
+    g, _ = futures_gross_returns(250_000, [0.07], 0.59, fa.FuturesCashModel("ibkr", **cm), 0.02443)
+    assert abs(g[0] - 0.02689) < 0.0001, g
+    flat = fa.FuturesCashModel("flat")
+    g, _ = futures_gross_returns(500_000, [0.07], 1.0, flat, 0.02443)
+    assert abs(g[0] - 0.07) < 1e-12, g   # flat cash at rf, no spread: the index return
     print("selftest ok")
 
 
@@ -325,6 +365,25 @@ def main() -> None:
                     help="assumed gross yearly returns of the strategy for --project")
     ap.add_argument("--horizons", type=int, nargs="+", default=[1, 3, 5, 10],
                     help="horizons in years for --project")
+    ap.add_argument("--futures-exposure", type=float, default=None,
+                    help="futures account (Q-128): --strategy-returns become index total "
+                         "returns; gross per account = exposure x (index - rf - spread) + cash yield")
+    ap.add_argument("--cash-model", choices=("flat", "ibkr", "split"), default="split")
+    ap.add_argument("--rf", type=float, default=fa.ESTR, help="overnight rate (ESTR) per year")
+    ap.add_argument("--financing-spread", type=float, default=0.0,
+                    help="financing priced into the future above rf, per year (Q-149)")
+    ap.add_argument("--overlay-excess", type=float, default=0.0,
+                    help="extra yearly return of the futures account, share of equity")
+    ap.add_argument("--contract-czk", type=float, default=0.0,
+                    help="value of one contract in CZK; rounds exposure down to whole contracts")
+    ap.add_argument("--margin-rate", type=float, default=fa.FSXE_INITIAL_MARGIN / fa.FSXE_POINTS)
+    ap.add_argument("--buffer", type=float, default=0.10, help="split: cash buffer, share of notional")
+    ap.add_argument("--eur-czk", type=float, default=fa.EURCZK)
+    ap.add_argument("--usd-per-eur", type=float, default=fa.EURUSD)
+    ap.add_argument("--bm-over-rf", type=float, default=fa.IBKR_EUR_BM - fa.ESTR)
+    ap.add_argument("--match-benchmark", action="store_true",
+                    help="futures mode: the benchmark earns the same index return as each row "
+                         "(otherwise --benchmark-gross-return for every row, as runs before 2026-12-18)")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--selftest", action="store_true")
     a = ap.parse_args()
@@ -332,9 +391,39 @@ def main() -> None:
         selftest()
         return
     p = Params(**{name: getattr(a, name) for name in asdict(d)})
-    if a.project:
+    if a.project and a.futures_exposure is not None:
+        cash = fa.FuturesCashModel(a.cash_model, account_per_eur=a.eur_czk,
+                                   usd_per_eur=a.usd_per_eur, margin_rate=a.margin_rate,
+                                   buffer=a.buffer, bm_over_rf=a.bm_over_rf)
+        rows = []
+        for acc in a.accounts:
+            gross, exp = futures_gross_returns(acc, a.strategy_returns, a.futures_exposure, cash,
+                                               a.rf, a.financing_spread, a.contract_czk,
+                                               a.overlay_excess)
+            # --position-fraction counts per unit of notional: traded value = fraction x exposure
+            for idx_r, g in zip(a.strategy_returns, gross):
+                q = (Params(**{**asdict(p), "benchmark_gross_return": idx_r})
+                     if a.match_benchmark else p)
+                sub = projection([acc], a.horizons, [g], a.round_trips, q,
+                                 a.position_fraction * abs(exp), a.volatility, a.simulations)
+                for r in sub:
+                    r["futures_exposure"] = round(exp, 4)
+                    r["index_return"] = idx_r
+                rows += sub
+        if not a.json:
+            print("Futures account:", {"exposure_target": a.futures_exposure,
+                                       "cash_model": a.cash_model, "rf": a.rf,
+                                       "financing_spread": a.financing_spread,
+                                       "overlay_excess": a.overlay_excess,
+                                       "contract_czk": a.contract_czk, "margin_rate": a.margin_rate,
+                                       "buffer": a.buffer, "eur_czk": a.eur_czk,
+                                       "usd_per_eur": a.usd_per_eur, "bm_over_rf": a.bm_over_rf,
+                                       "match_benchmark": a.match_benchmark})
+            print("gross/yr below = per-account gross from the index return (index return, exposure)")
+    elif a.project:
         rows = projection(a.accounts, a.horizons, a.strategy_returns, a.round_trips, p,
                           a.position_fraction, a.volatility, a.simulations)
+    if a.project:
         if a.json:
             json.dump({"params": asdict(p), "rows": rows}, sys.stdout, indent=2)
             print()
@@ -357,6 +446,8 @@ def main() -> None:
                 vals += ["%.0f" % r["active_final_p10_czk"], "%.0f" % r["active_final_p50_czk"],
                          "%.0f" % r["active_final_p90_czk"],
                          "%.0f%%" % (r["share_paths_above_benchmark"] * 100)]
+            if "index_return" in r:
+                vals[2] += " (idx %.1f%%, %.2fx)" % (r["index_return"] * 100, r["futures_exposure"])
             print(fmt.format(*vals))
         return
     if a.grid:

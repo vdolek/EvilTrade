@@ -202,3 +202,6 @@ the tables above. Format:
 
 Older lines without decision and priority are valid; the review fills those in. At most 5 lines
 per run, only questions that could change a decision or the bot design (PROTOCOL 6).
+- 2026-12-18 | 20261218T0300_Futures-Cash-Restart-Split-Tax-Tools | Platforms and fees | D1, D4 | P2 | Can an IBKR Ireland account fund futures margin with a margin loan against a held ETF (securities-segment debit swept to the commodities segment), at what EUR debit rate, and does that beat cutting the ETF share in a split equity-plus-overlay account (run 20261218T0300 #13)?
+- 2026-12-18 | 20261218T0300_Futures-Cash-Restart-Split-Tax-Tools | Backtesting and data | D6 | P3 | How did IBKR treat EUR cash in the negative-rate years 2015–2022 (negative credit interest above a threshold?), so that the cash model can be used in backtests of those years?
+- 2026-12-18 | 20261218T0300_Futures-Cash-Restart-Split-Tax-Tools | Strategies | D1 | P2 | For Q-147: with real per-market margins (bond and FX futures far below FSXE's 9.6 %), how large is the ETF share of a 4- to 8-market overlay account, and how much of the +1.9-point break-even does that remove?

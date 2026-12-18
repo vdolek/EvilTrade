@@ -1,0 +1,51 @@
+
+## Full period US daily in-sample: 1926-07-01 to 2009-12-31
+  variant | CAGR | vol | max DD | stops | restarts | time out | end wealth vs no stop
+    BH   |  9.01% |
+    R0   |  3.80% |  3.22% | -35.7% | 1 | 0 | 95.5% | 0.014
+    R2   |  8.80% | 12.58% | -51.4% | 23 | 23 | 16.5% | 0.849
+    R2-1 |  3.57% |  3.90% | -44.9% | 2 | 1 | 95.4% | 0.011
+
+## Full period US daily hold-out: 2010-01-04 to 2026-10-30
+  variant | CAGR | vol | max DD | stops | restarts | time out | end wealth vs no stop
+    BH   | 14.11% |
+    R0   |  1.77% |  6.67% | -20.3% | 1 | 0 | 89.6% | 0.146
+    R2   | 10.67% | 15.56% | -27.5% | 4 | 4 |  7.4% | 0.598
+    R2-1 |  6.32% | 10.79% | -21.2% | 2 | 1 | 48.5% | 0.305
+
+## Full period US daily whole sample: 1926-07-01 to 2026-10-30
+  variant | CAGR | vol | max DD | stops | restarts | time out | end wealth vs no stop
+    BH   |  9.81% |
+    R0   |  3.43% |  2.95% | -35.7% | 1 | 0 | 96.2% | 0.002
+    R2   |  9.10% | 13.11% | -51.4% | 27 | 27 | 15.1% | 0.508
+    R2-1 |  3.23% |  3.58% | -44.9% | 2 | 1 | 96.1% | 0.002
+
+## Full period Developed markets monthly: 1990-07-31 to 2026-10-31
+  variant | CAGR | vol | max DD | stops | restarts | time out | end wealth vs no stop
+    BH   |  8.46% |
+    R0   |  2.01% |  2.65% | -20.3% | 1 | 0 | 99.5% | 0.108
+    R2   |  7.30% | 12.92% | -37.1% | 7 | 7 | 11.0% | 0.676
+    R2-1 |  3.30% |  7.31% | -21.1% | 2 | 1 | 72.5% | 0.170
+
+## Full period MSCI ACWI net in CZK monthly (cash 2.44 %/yr): 2001-01-31 to 2026-11-30
+  variant | CAGR | vol | max DD | stops | restarts | time out | end wealth vs no stop
+    BH   |  5.08% |
+    R0   |  1.31% |  3.59% | -25.5% | 1 | 0 | 97.4% | 0.388
+    R2   |  7.91% | 11.63% | -25.5% | 2 | 2 | 11.9% | 1.989
+    R2-1 |  1.65% |  6.33% | -25.5% | 2 | 1 | 79.7% | 0.423
+
+## 10-year windows Developed markets monthly: variant | median, p10, mean ratio vs no stop | share >= 1 | share with stop | mean stops | worst loss from start | n
+    R0   | 0.628 0.443 0.711 | 17.0% | 98.1% | 0.98 | -32.5% | n=317
+    R2   | 0.991 0.777 0.965 | 40.7% | 98.1% | 1.92 | -43.9% | n=317
+    R2-1 | 0.713 0.532 0.740 | 11.4% | 98.1% | 1.80 | -43.9% | n=317
+
+## 10-year windows MSCI ACWI net in CZK monthly: variant | median, p10, mean ratio vs no stop | share >= 1 | share with stop | mean stops | worst loss from start | n
+    R0   | 1.000 0.611 0.912 | 22.4% | 48.4% | 0.48 | -29.5% | n=192
+    R2   | 1.000 1.000 1.197 | 54.2% | 48.4% | 0.58 | -30.9% | n=192
+    R2-1 | 1.000 1.000 1.166 | 53.6% | 48.4% | 0.58 | -30.9% | n=192
+
+## 10-year windows US daily hold-out: variant | median, p10, mean ratio vs no stop | share >= 1 | share with stop | mean stops | worst loss from start | n
+    R2-1 | 0.500 0.367 0.495 |  0.0% | 100.0% | 2.00 | -21.2% | n=82
+
+## 10-year windows US daily in-sample: variant | median, p10, mean ratio vs no stop | share >= 1 | share with stop | mean stops | worst loss from start | n
+    R2-1 | 0.831 0.510 0.809 | 17.9% | 97.7% | 1.74 | -44.7% | n=882

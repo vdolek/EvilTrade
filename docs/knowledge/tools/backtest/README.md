@@ -6,6 +6,7 @@ Python 3 with pandas and numpy; no other dependency. Any result is evidence type
 
 ```
 python3 -m unittest docs/knowledge/tools/backtest/test_harness.py      # 15 tests
+python3 -m unittest docs/knowledge/tools/backtest/test_accounts.py     # 16 tests (cash model, restart, tax)
 python3 -I docs/knowledge/tools/backtest/examples/sma10_us_replication.py <F-F_Research_Data_Factors.csv>
 ```
 
@@ -21,11 +22,22 @@ python3 -I docs/knowledge/tools/backtest/examples/sma10_us_replication.py <F-F_R
    the run verified. Set `lot_value` (one contract in account currency) for futures. A run with
    `VENUES["zero"]` reports no result.
 4. **Limits:** `leverage_cap=1.0` and `dd_stop=0.20` are the user's limits; any other value is
-   a sensitivity case and says so. A drawdown stop without a pre-registered re-entry rule stays
-   flat for good, which is what the live rule does until the user restarts it.
+   a sensitivity case and says so. The user's restart rule (U-23) is
+   `restart=sma_monthend_restart(10), max_restarts=1` on prices with `mark_month_ends()`: one
+   automatic restart at a month-end close above the 10-month average (peak reset), a second
+   stop stays flat ("waits for the user"). `max_restarts=0` (default) never restarts.
+4a. **Futures accounts (Q-128, U-21):** `funded=False, price_is_total_return=True` on a
+   total-return index charges the position the cash rate plus `financing_spread`; pass
+   `cash_model=futures_account.FuturesCashModel("split" | "ibkr")` so the account earns what
+   IBKR Ireland pays (nothing on the first EUR 10 000, NAV-proportional below USD 100 000, no
+   interest on margin cash) instead of the full overnight rate. `benchmark.py --project
+   --futures-exposure X --cash-model split` does the same per account size.
 5. **Tax:** yearly 15 % on a positive mark-to-market result, no loss carry-forward. For a
    comparison with the benchmark also run `tools/benchmark.py` (grid, break-even in bps per
-   round trip, `--project`).
+   round trip, `--project`). An account that holds an ETF leg next to futures uses
+   `cz_tax.py` (Q-148): FIFO lots with the 3-year test, kinds taxed separately, a net loss of a
+   kind ignored, and `split_account_projection()`; an ETF cannot be futures margin at IBKR, so
+   size the cash for margin and buffer first (run 20261218T0300).
 6. **Trials:** every rule, parameter set and sample goes into `docs/knowledge/trials.md`
    before the results are read; `walk_forward_select` returns the number of trials it used.
    Report PSR and DSR with `trial_count(trials.md)`. Rows marked "harness validation" (a

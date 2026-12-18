@@ -13,7 +13,13 @@ What it does by construction
 - Whole contracts: with `lot_value` the position is rounded to whole contracts and never above
   the leverage cap (granularity matters at 250 000 CZK, run 20261216T0300).
 - Risk limits of PROTOCOL 4.6: leverage cap (default 1x) and a drawdown stop from the peak
-  (default 20 %) after which the strategy stays flat.
+  (default 20 %) after which the strategy stays flat, unless a pre-registered restart rule is
+  given (`restart`, `max_restarts`; the user's rule U-23 is `sma_monthend_restart(10)` with
+  `max_restarts=1`: one automatic restart, a second stop waits for the user, i.e. stays flat).
+- Futures accounts (Q-128, U-21): with `funded=False`, `price_is_total_return=True` charges the
+  position the overnight rate plus `financing_spread` (the future's cost of carry), and
+  `cash_model` (futures_account.FuturesCashModel) replaces the flat cash rate with the cash
+  yield IBKR Ireland actually pays (or the margin-plus-ETF split).
 - Czech tax: 15 % of a positive net result per calendar year, no loss carry-forward
   (ITA s. 10; derivatives and active trading, user answer U-14). Mark-to-market at year end
   is used as the taxable amount (exact for futures that roll within the year; for securities it
@@ -114,6 +120,15 @@ class BacktestConfig:
     tax_rate: float = 0.15
     tax: bool = True
     periods_per_year: float | None = None  # inferred from the index if None
+    initial_weight: float = 0.0     # position already held at the first bar (no cost); 0 = start flat
+    # Restart after the drawdown stop (Q-146). `restart(history) -> bool` is checked at every
+    # decision while stopped; True resumes the signal with the peak reset to current equity.
+    restart: Callable[[pd.DataFrame], bool] | None = None
+    max_restarts: int | None = 0    # automatic restarts allowed; None = unlimited; U-23: 1
+    # Futures account (Q-128). Only used with funded=False.
+    price_is_total_return: bool = False  # True: P&L = w x (return - cash rate - financing_spread)
+    financing_spread: float = 0.0   # per year, on the futures notional (Q-149)
+    cash_model: object | None = None  # futures_account.FuturesCashModel; None = flat cash_rate
 
 
 @dataclass
@@ -123,9 +138,11 @@ class BacktestResult:
     costs: pd.Series           # money paid per bar for trading
     taxes: pd.Series           # tax paid per bar (at year ends)
     trades: int
-    stopped_at: object | None
+    stopped_at: object | None      # first stop
     config: BacktestConfig
     stats: dict = field(default_factory=dict)
+    stops: list = field(default_factory=list)      # dates of every stop
+    restarts: list = field(default_factory=list)   # dates of every restart decision
 
 
 def _infer_ppy(index: pd.DatetimeIndex) -> float:
@@ -173,7 +190,10 @@ def run_backtest(prices: pd.DataFrame, signal: Callable[[pd.DataFrame], float],
     pending = None     # target decided at an earlier bar, waiting for its fill
     peak = eq
     stopped_at = None
+    stopped = False
+    stops, restarts = [], []
     trades = 0
+    ppy = cfg.periods_per_year or _infer_ppy(prices.index)
     year_start_eq = eq
     years = prices.index.year
 
@@ -196,13 +216,23 @@ def run_backtest(prices: pd.DataFrame, signal: Callable[[pd.DataFrame], float],
         contracts = dv / cfg.lot_value if cfg.lot_value else 0.0
         return cfg.venue.side_cost(dv, contracts)
 
+    if cfg.initial_weight:
+        w = target_to_weight(cfg.initial_weight, eq)
+        w_hist[0] = w
+
     for t in range(n):
         if t > 0:
             # 1) return of bar t on the position held, with any fill inside this bar
-            gross_cash = rf[t] * (1.0 - (abs(w) if cfg.funded else 0.0))
+            if cfg.funded:
+                gross_cash = rf[t] * (1.0 - abs(w))
+                carry = 0.0
+            else:
+                gross_cash = (cfg.cash_model.bar_yield(eq, abs(w), rf[t], ppy)
+                              if cfg.cash_model is not None else rf[t])
+                carry = (rf[t] + cfg.financing_spread / ppy) if cfg.price_is_total_return else 0.0
             if cfg.fill == "next_open" and pending is not None:
                 gap = opn[t] / close[t - 1] - 1.0
-                eq_open = eq * (1.0 + w * gap + gross_cash)
+                eq_open = eq * (1.0 + w * (gap - carry) + gross_cash)
                 new_w = target_to_weight(pending, eq_open)
                 c = execute(new_w, eq_open)
                 eq_open -= c
@@ -211,7 +241,7 @@ def run_backtest(prices: pd.DataFrame, signal: Callable[[pd.DataFrame], float],
                 pending = None
                 eq = eq_open * (1.0 + w * (close[t] / opn[t] - 1.0))
             else:
-                eq = eq * (1.0 + w * (close[t] / close[t - 1] - 1.0) + gross_cash)
+                eq = eq * (1.0 + w * (close[t] / close[t - 1] - 1.0 - carry) + gross_cash)
                 if cfg.fill == "next_close" and pending is not None:
                     new_w = target_to_weight(pending, eq)
                     c = execute(new_w, eq)
@@ -227,13 +257,23 @@ def run_backtest(prices: pd.DataFrame, signal: Callable[[pd.DataFrame], float],
                     eq -= tx
                     tax_hist[t] = tx
                 year_start_eq = eq
-        # 3) drawdown stop: flatten at the next fill and stay flat
+        # 3) drawdown stop: flatten at the next fill; stay flat unless a restart rule fires
         peak = max(peak, eq)
-        if cfg.dd_stop is not None and stopped_at is None and eq <= peak * (1 - cfg.dd_stop):
-            stopped_at = prices.index[t]
+        if cfg.dd_stop is not None and not stopped and eq <= peak * (1 - cfg.dd_stop):
+            stopped = True
+            stops.append(prices.index[t])
+            if stopped_at is None:
+                stopped_at = prices.index[t]
         # 4) decision at the close of bar t, using bars 0..t only
         if t < n - 1:
-            target = 0.0 if stopped_at is not None else signal(prices.iloc[: t + 1])
+            hist = prices.iloc[: t + 1]
+            if (stopped and stops[-1] != prices.index[t] and cfg.restart is not None
+                    and (cfg.max_restarts is None or len(restarts) < cfg.max_restarts)
+                    and cfg.restart(hist)):
+                stopped = False
+                restarts.append(prices.index[t])
+                peak = eq   # fresh 20 % budget from the restart (run 20261217T0300)
+            target = 0.0 if stopped else signal(hist)
             if cfg.fill == "same_close":
                 new_w = target_to_weight(target, eq)
                 c = execute(new_w, eq)
@@ -247,9 +287,40 @@ def run_backtest(prices: pd.DataFrame, signal: Callable[[pd.DataFrame], float],
 
     idx = prices.index
     res = BacktestResult(pd.Series(equity, idx), pd.Series(w_hist, idx), pd.Series(cost_hist, idx),
-                         pd.Series(tax_hist, idx), trades, stopped_at, cfg)
+                         pd.Series(tax_hist, idx), trades, stopped_at, cfg, stops=stops,
+                         restarts=restarts)
     res.stats = summary_stats(res, cash_rate)
     return res
+
+
+# --------------------------------------------------------------------------------------------
+# Restart rules after the drawdown stop (Q-146)
+# --------------------------------------------------------------------------------------------
+def mark_month_ends(prices: pd.DataFrame) -> pd.DataFrame:
+    """Add a boolean `month_end` column: True on the last bar of each calendar month in the data
+    (and on the last bar). This uses the trading calendar, not prices: a live bot knows on the
+    day that it is the last trading day of the month. Same convention as run 20261217T0300."""
+    per = prices.index.to_period("M")
+    me = np.r_[per[1:] != per[:-1], True]
+    out = prices.copy()
+    out["month_end"] = me
+    return out
+
+
+def sma_monthend_restart(months: int = 10, col: str = "close") -> Callable[[pd.DataFrame], bool]:
+    """R2 restart (run 20261217T0300; the user's choice U-23 with max_restarts=1): True at a
+    month-end bar whose close is above the simple average of the last `months` month-end closes
+    (including the current one). Needs the `month_end` column from mark_month_ends()."""
+    def rule(history: pd.DataFrame) -> bool:
+        if "month_end" not in history:
+            raise ValueError("sma_monthend_restart needs a month_end column (mark_month_ends)")
+        if not bool(history["month_end"].iloc[-1]):
+            return False
+        me = history[col].to_numpy(float)[history["month_end"].to_numpy(bool)]
+        if len(me) < months:
+            return False
+        return bool(me[-1] > me[-months:].mean())
+    return rule
 
 
 # --------------------------------------------------------------------------------------------
@@ -286,6 +357,7 @@ def summary_stats(res: BacktestResult, cash_rate: pd.Series | None = None) -> di
         "cost_drag_per_year": float(res.costs.sum() / eq.mean() / years) if years else float("nan"),
         "tax_paid": float(res.taxes.sum()),
         "stopped_at": str(res.stopped_at.date()) if res.stopped_at is not None else None,
+        "stops": len(res.stops), "restarts": len(res.restarts),
     }
 
 
