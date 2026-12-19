@@ -215,3 +215,5 @@ the tables above. Format:
 
 Older lines without decision and priority are valid; the review fills those in. At most 5 lines
 per run, only questions that could change a decision or the bot design (PROTOCOL 6).
+- 2026-12-19 | 20261219T0300_Stop-Form-Absolute-vs-Relative | Backtesting and data | D6 | P3 | Add the relative kill rule K1 (threshold from the strategy's tracking error, table in that run; fallback to the benchmark) and sleeve-level stop accounting to `tools/backtest/`, so candidate tests report the proposed stop form.
+- 2026-12-19 | 20261219T0300_Stop-Form-Absolute-vs-Relative | Strategies | D1, D6 | P3 | A live relative kill has power only at low tracking error (about 4 % or less): is a low-tracking-error sleeve of the best remaining candidate (e.g. 20–30 % small-cap momentum) a better live design than a full allocation at the same edge per unit of tracking error?
