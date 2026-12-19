@@ -57,3 +57,15 @@ python3 -I docs/knowledge/tools/backtest/examples/sma10_us_replication.py <F-F_R
    bond from yields). Feed the harness with `excess_to_tr_index()` and `funded=False,
    price_is_total_return=True`. Spot is not a usable proxy for crude; gold has only a monthly
    average (see that run's README).
+
+## Honest deflated Sharpe ratio (`dsr_honest.py`, run 20261219T1200)
+
+`python3 -m unittest docs/knowledge/tools/backtest/test_dsr_honest.py` (5 tests). Convention for
+every DSR quoted from now on: (1) metric = the trial's **active** Sharpe ratio against buy and
+hold on the common hold-out (2010-01 onward); (2) annual units, converted to the candidate's
+period by dividing V by periods per year; (3) V = max(empirical cross-trial variance of the
+comparable trials' annual active Sharpe ratios, mean null variance 1/years); (4) N = number of
+strategy families (7 on 2026-12-19), with the raw candidate count from `classify_register()`
+(47) as sensitivity. `harness.trial_count()` is kept unchanged for old runs but overcounts
+(it includes descriptive, not-run and result rows). Details and the current values:
+[runs/20261219T1200_Honest-DSR-Trial-Variance](../../runs/20261219T1200_Honest-DSR-Trial-Variance/README.md).

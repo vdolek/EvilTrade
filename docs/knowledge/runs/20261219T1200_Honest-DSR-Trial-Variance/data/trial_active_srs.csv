@@ -1,0 +1,16 @@
+trial,family,active_sr_annual,years,ppy,skew,kurt,source
+# Hold-out (2010-01 onward) ACTIVE Sharpe ratios (strategy minus buy and hold) as printed by the runs; skew/kurt blank = not printed (normal assumed)
+L1 levered 60/40,F4 levered balanced,0.08,16.83,12,,,runs/20261217T0600_DA-Leverage-Cannot-Beat-BH/data/out_spread0.003_cashpen0.txt line 28
+L2 risk parity,F4 levered balanced,-0.24,16.83,12,,,same line 30
+L3 TSMOM 3x,F3 managed futures standalone,-0.29,16.42,12,,,same line 32
+L4 equity + TSMOM 1x,F5 equity + trend overlay,0.25,16.42,12,,,same line 34
+L4b equity + TSMOM 2x,F5 equity + trend overlay,0.18,16.42,12,,,same line 36
+OV1 5-market overlay 2x,F5 equity + trend overlay,0.19,16.83,12,,,runs/20261218T1500_DA-Equity-Plus-Trend-Overlay/data/overlay_test.txt stats_V1_base holdout_sr_monthly 0.0548 x sqrt(12); trials.md row V1 OOS 0.19
+OV2 5-market overlay 1x,F5 equity + trend overlay,0.19,16.83,12,,,trials.md row V2 OOS 0.19
+OV3 7-market overlay,F5 equity + trend overlay,0.25,14.25,12,,,trials.md row V3 OOS 0.25 (hold-out to 2024-03)
+EU small value,F6 small-cap value/quality tilt,-0.17,16.83,12,-0.15,3.23,runs/20261218T1800_EU-Small-Mid-Cap-Tilt-3Y-Hold/data/dsr_and_live.txt
+EU small profitability,F6 small-cap value/quality tilt,0.02,16.83,12,-0.24,3.22,same
+EU small 50/50,F6 small-cap value/quality tilt,-0.08,16.83,12,-0.20,3.40,same
+EU small winners V4,F7 small-cap momentum,0.4995,16.83,12,0.10,2.72,same (monthly IR 0.1442)
+EU small/mid winners M1,F7 small-cap momentum,0.3963,16.83,12,0.04,2.74,runs/20261219T0600_DA-Small-Cap-Momentum-Beats-BH/data/m1_dsr.txt (monthly SR 0.1144)
+SMA10 US timing,F1 index timing / drawdown control,-0.62,17,1,,,runs/20261216T1200_Backtest-Harness-Design/data/sma10_replication.txt 2009-2025 mean excess -4.80 pp / TE 7.7 pp (yearly)

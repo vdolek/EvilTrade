@@ -1,0 +1,74 @@
+== Register (trials.md)
+trial_count() of harness: 54
+pre_2026_12_15: 26
+candidate: 21
+validation: 2
+descriptive: 4
+not_run: 2
+result_of_registered: 1
+honest candidate trials M = 47
+families: 7, members 47 (check = M)
+   16  F1 index timing / drawdown control (pre-12-15: SMA10, TSMOM12, vol target, P50-SMA10, P50-TSMOM12, S60band, SMA200d x3, P50r; R1-R4, R2c, R2-1)
+   16  F2 regional rotation (16 variants, run 20261213T0600)
+    3  F3 managed futures standalone (TSMOM 1x, 50/50 sub-factors, L3)
+    2  F4 levered balanced (L1, L2)
+    5  F5 equity + trend overlay (L4, L4b, OV1-OV3)
+    3  F6 small-cap value/quality tilt (EU V1-V3)
+    2  F7 small-cap momentum (V4, M1)
+
+== Cross-trial variance of hold-out ACTIVE annual Sharpe ratios
+14 trials with a hold-out active SR; mean +0.047, sd 0.290
+V_emp (all trials) 0.0838/yr  | null 1/years 0.0605/yr  | tau^2 (true dispersion) 0.0234
+6 family means -0.08, -0.29, +0.21, -0.08, +0.45, -0.62; V_emp 0.1165/yr
+legacy choices in annual units: 0.0055/month x12 = 0.066; 0.00978/month x12 = 0.117; 0.5^2 = 0.25; 0.25^2 = 0.0625; 0.1^2 = 0.01; null 1/T(=202 months) x12 = 0.0594
+
+== DSR grid (hold-out active return; V in annual units converted to months)
+candidate                     SR/yr      N=1  N=7 fam     N=14     N=47     N=54
+-- V = null 1/yrs (0.0605/yr); SR0/yr at N=7: 0.341, N=47: 0.554
+L4 equity + TSMOM 1x          +0.25    0.844    0.357    0.237    0.110    0.100
+L4b equity + TSMOM 2x         +0.18    0.766    0.258    0.159    0.066    0.059
+OV1 5-market overlay 2x       +0.19    0.781    0.268    0.166    0.068    0.062
+EU small winners V4           +0.50    0.980    0.742    0.616    0.412    0.391
+EU small/mid winners M1       +0.40    0.947    0.589    0.449    0.260    0.243
+-- V = emp all 14 (0.0838/yr); SR0/yr at N=7: 0.402, N=47: 0.652
+L4 equity + TSMOM 1x          +0.25    0.844    0.270    0.153    0.052    0.046
+L4b equity + TSMOM 2x         +0.18    0.766    0.185    0.096    0.028    0.024
+OV1 5-market overlay 2x       +0.19    0.781    0.194    0.100    0.029    0.025
+EU small winners V4           +0.50    0.980    0.656    0.494    0.265    0.245
+EU small/mid winners M1       +0.40    0.947    0.491    0.331    0.148    0.134
+-- V = emp families (0.1165/yr); SR0/yr at N=7: 0.473, N=47: 0.769
+L4 equity + TSMOM 1x          +0.25    0.844    0.184    0.083    0.018    0.015
+L4b equity + TSMOM 2x         +0.18    0.766    0.118    0.048    0.009    0.007
+OV1 5-market overlay 2x       +0.19    0.781    0.123    0.050    0.009    0.007
+EU small winners V4           +0.50    0.980    0.543    0.350    0.135    0.119
+EU small/mid winners M1       +0.40    0.947    0.376    0.210    0.064    0.055
+-- V = legacy 0.0055/m (0.0660/yr); SR0/yr at N=7: 0.356, N=47: 0.579
+L4 equity + TSMOM 1x          +0.25    0.844    0.334    0.214    0.092    0.084
+L4b equity + TSMOM 2x         +0.18    0.766    0.238    0.141    0.054    0.048
+OV1 5-market overlay 2x       +0.19    0.781    0.248    0.147    0.056    0.050
+EU small winners V4           +0.50    0.980    0.722    0.586    0.373    0.352
+EU small/mid winners M1       +0.40    0.947    0.565    0.418    0.228    0.211
+-- V = legacy 0.5^2 (0.2500/yr); SR0/yr at N=7: 0.693, N=47: 1.126
+L4 equity + TSMOM 1x          +0.25    0.844    0.037    0.006    0.000    0.000
+L4b equity + TSMOM 2x         +0.18    0.766    0.019    0.003    0.000    0.000
+OV1 5-market overlay 2x       +0.19    0.781    0.020    0.003    0.000    0.000
+EU small winners V4           +0.50    0.980    0.213    0.065    0.005    0.004
+EU small/mid winners M1       +0.40    0.947    0.112    0.027    0.001    0.001
+
+== Recommended convention: V = max(emp all, null) = 0.0838/yr, N = 7 families (sensitivity N = 47)
+N=7: SR0 0.402/yr; active SR needed for DSR>=0.95 over 202 months 0.81/yr; years M1 (SR 0.40) would need if its SR held: inf
+N=47: SR0 0.652/yr; active SR needed for DSR>=0.95 over 202 months 1.06/yr; years M1 (SR 0.40) would need if its SR held: inf
+
+== Eq. (9) effective N for M = 47 at average correlation rho
+rho 0.00: N_eff 47.0
+rho 0.30: N_eff 33.2
+rho 0.50: N_eff 24.0
+rho 0.70: N_eff 14.8
+rho 0.85: N_eff 7.9
+
+== JKP-style shrinkage of the hold-out active SR (posterior mean = kappa x estimate)
+L4 equity + TSMOM 1x         SR +0.25 -> kappa 0.28, posterior +0.07/yr
+L4b equity + TSMOM 2x        SR +0.18 -> kappa 0.28, posterior +0.05/yr
+OV1 5-market overlay 2x      SR +0.19 -> kappa 0.28, posterior +0.05/yr
+EU small winners V4          SR +0.50 -> kappa 0.28, posterior +0.14/yr
+EU small/mid winners M1      SR +0.40 -> kappa 0.28, posterior +0.11/yr
