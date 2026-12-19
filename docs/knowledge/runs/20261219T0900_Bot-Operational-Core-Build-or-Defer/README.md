@@ -1,7 +1,7 @@
 # Operational core of a bot: build now, build a thin slice, or defer
 
 - Run: 20261219T0900_Bot-Operational-Core-Build-or-Defer
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Infrastructure
 - Questions: Q-141, Q-140   Decisions: D6, D4

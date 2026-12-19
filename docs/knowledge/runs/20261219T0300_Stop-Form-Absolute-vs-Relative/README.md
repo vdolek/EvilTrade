@@ -1,7 +1,7 @@
 # Stop form: absolute versus relative to buy and hold
 
 - Run: 20261219T0300_Stop-Form-Absolute-vs-Relative
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Risk management
 - Questions: Q-168, Q-145, Q-018   Decisions: D6, D1 (user answers U-19, U-23)

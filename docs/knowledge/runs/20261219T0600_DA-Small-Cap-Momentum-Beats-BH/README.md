@@ -1,7 +1,7 @@
 # Devil's advocate: does a long-only European small and mid cap momentum book beat VWCE?
 
 - Run: 20261219T0600_DA-Small-Cap-Momentum-Beats-BH
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Strategies
 - Questions: Q-170, Q-171   Decisions: D1, D3, D5
@@ -274,3 +274,12 @@ S10. European Central Bank, euro reference rate USD, https://data-api.ecb.europa
 S11. Israel, R., Moskowitz, T.J. (2013), The role of shorting, firm size, and time on market anomalies, Journal of Financial Economics 108(2), 275–301, summary at https://www.aqr.com/Insights/Research/Journal-Article/The-Role-of-Shorting-Firm-Size-and-Time-on-Market-Anomalies, accessed 2026-12-19, abstract only.
 
 Leads not accessed: Schmidt, Schrimpf, von Arx, Wagner, Ziegler (2015), Size and momentum profitability in international stock markets, SFI 15-29 / CEPR DP10804 (SSRN and CEPR 403); Springer FMPM article 10.1007/s11408-017-0288-x (winners-only momentum after costs; login redirect); Daniel and Moskowitz (2016), Momentum crashes, NBER w20439 (403); Frazzini, Israel, Moskowitz (2018), Trading Costs, SSRN 3229719 (403); IBKR KB 4017 third-party fees (HTTP 500); BOFiP list of French companies subject to the FTT (404); Euronext market-quality reports after 2017 (not found).
+
+## Review note (2026-12-19, review 20261219T2100)
+
+All six checked claims confirmed (`m1_test.py` and `cost_scenarios.sh` reproduced identically on
+freshly downloaded French data with identical sha256; Derksen et al. Table 6, Novy-Marx and Velikov
+Table 6 Panel A and the Israel–Moskowitz abstract re-opened). The hold-out DSR of 0.21 in row 3
+uses the variance proxy of four sibling variants; under the single convention adopted from run
+20261219T1200 (active Sharpe ratio, empirical cross-trial variance, 7 families) M1's DSR is 0.49
+(0.15 with N = 47). The verdict does not change.

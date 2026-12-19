@@ -1,7 +1,7 @@
 # Graduated drawdown control versus the 0/1 stop
 
 - Run: 20261219T1500_Graduated-Drawdown-Control
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Risk management
 - Questions: Q-144, Q-168   Decisions: D6, D1

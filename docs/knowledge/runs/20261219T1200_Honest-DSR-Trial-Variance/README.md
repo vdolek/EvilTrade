@@ -1,7 +1,7 @@
 # Honest deflated Sharpe ratio: trial variance, effective N and what trials.md must record
 
 - Run: 20261219T1200_Honest-DSR-Trial-Variance
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Backtesting and data
 - Questions: Q-137, Q-117   Decisions: D6, D1

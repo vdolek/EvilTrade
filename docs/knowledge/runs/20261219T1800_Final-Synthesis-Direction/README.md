@@ -1,7 +1,7 @@
 # Final synthesis: does any design beat buy and hold, and which directions to put to the user
 
 - Run: 20261219T1800_Final-Synthesis-Direction
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Strategies
 - Questions: Q-143, Q-168, Q-031   Decisions: D1, D3, D5, D6 (U-13 a)
