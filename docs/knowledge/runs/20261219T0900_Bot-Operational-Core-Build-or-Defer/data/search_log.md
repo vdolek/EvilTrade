@@ -1,0 +1,29 @@
+# Search log (run 20261219T0900_Bot-Operational-Core-Build-or-Defer)
+
+All 2026-12-19. "Raw" = page or PDF text read with curl / pdftotext; search-engine summaries were
+used only to find URLs.
+
+| # | Query or URL | Result | Used / rejected, why |
+|---|--------------|--------|----------------------|
+| 1 | WebSearch "Interactive Brokers paper trading account requirements funded live account limitations" | IBKR TWS API paper page, IBKR Web API "trading access for individuals", Benzinga, brokerlistings, MathWorks | IBKR pages followed up (#3, #4); Benzinga and brokerlistings rejected (affiliate / review sites, PROTOCOL 4.1) |
+| 2 | WebSearch "Trading 212 public API demo environment documentation rate limits order types beta" | docs.trading212.com pages, third-party SDKs, MCP listings | official docs followed up (#6–#8); SDK READMEs rejected (third-party, not evidence of T212 limits) |
+| 3 | WebSearch "Delegated Regulation (EU) 2017/589 RTS 6 kill functionality pre-trade controls testing algorithms article" | EUR-Lex, legislation.gov.uk, FCA handbook | followed up (#9, #10) |
+| 4 | https://interactivebrokers.com/docs/tws-api/doc/notes-limitations/tws-api-limitations.md (raw) | "Paper Trading" section | used, source [2] |
+| 5 | https://www.interactivebrokers.com/docs/web-api/trading/getting-started/trading-access-for-individuals.md (raw) | funded IBKR Pro account required also for paper | used, source [3] |
+| 6 | https://www.ibkrguides.com/clientportal/aboutpapertradingaccounts.htm (raw HTML) | full limitations list, last updated 22 Oct 2026 | used, source [1] |
+| 7 | https://docs.trading212.com/api/section/general-information/key-concepts (raw HTML) | beta, demo/live URLs, primary-currency limitation, rate-limit headers, 50 pending orders per ticker | used, source [4] |
+| 8 | https://docs.trading212.com/api/equity-orders (404), then /api/orders, /api/orders/placemarketorder, /api/orders/placelimitorder (raw) | non-idempotent order endpoints, rate limits, quantity-only | used, sources [5], [6] |
+| 9 | EUR-Lex: /legal-content/EN/TXT/HTML/?uri=CELEX:32017R0589, /eli/reg_del/2017/589/oj/eng, OJ:L:2017:087:FULL, publications.europa.eu celex xhtml | empty or 2 KB challenge pages (bot protection) | not accessible; DirectCase get_law (EU law) refused: plan quota exhausted |
+| 10 | https://www.legislation.gov.uk/eur/2017/589/article/{5,7,8,12,13,15,16,17}/adopted (raw) | text "as adopted by EU" | used as third-party copy, source [7]; art. 13 (market-abuse surveillance) and 16 (real-time monitoring staff) read but not relevant enough for a row |
+| 11 | WebSearch "IBKR free trial account API access TWS paper simulated" | IBKR campus pages, Benzinga | nothing new beyond [1]–[3]; the IBKR "free trial" route is not documented for API use in what was opened; not used |
+| 12 | WebSearch "López de Prado 10 reasons most machine learning funds fail Sisyphus paradigm production chain" | GARP PDF, SSRN, Quantpedia summary | GARP-hosted PDF opened (raw), source [12]; SSRN page fetched (abstract page, 0.9 MB) only to confirm the original exists; Quantpedia summary rejected (summary) |
+| 13 | **Counter-evidence (does paper trading tell us costs?)** WebSearch "paper trading versus live trading performance gap study retail investors simulated trading behavior" | arXiv 2609.34510, vendor blogs (Alpaca, TradersPost), dev.to, fortunly | arXiv opened (raw), source [11]; vendor and blog pages rejected (marketing / anonymous) |
+| 14 | https://www.usenix.org/system/files/conference/osdi14/osdi14-paper-yuan.pdf (raw) | peer-reviewed failure study | used, source [10]; searched directly because the prior's refutation test asks whether a simulated environment catches the failures that matter |
+| 15 | https://www.sec.gov/files/litigation/admin/2013/34-70694.pdf | first attempt: SEC rate-threshold page; second attempt with a generic research User-Agent: PDF | used, source [9] |
+| 16 | https://www.fca.org.uk/publication/multi-firm-reviews/algorithmic-trading-compliance-wholesale-markets.pdf (raw) | FCA 2018 review, marked historical in Nov 2026 | used, source [8] (primary-old) |
+| 17 | WebSearch "Trading 212 help centre practice account demo how it works real-time prices simulated orders" | help-centre article 360007380937, community forum, promotional blogs | help-centre page returned a 3.5 KB shell without article text (not accessible); forum and blogs rejected |
+| 18 | **Counter-evidence (defer everything?)** WebSearch "premature infrastructure trading system before validated strategy wasted effort systematic trading build order" | Robot Wealth (also republished on IBKR Campus), personal blogs, dev.to, Indie Hackers | Robot Wealth opened (raw) as practitioner perspective only, not a Key findings row; personal blogs rejected (anonymous / single-person anecdote) |
+| 19 | IBKR Campus wp-json post 227108 | non-JSON response | not accessible; the original Robot Wealth page was read instead |
+| 20 | Self-check: re-fetched [1], [5], [4] raw | key sentences found verbatim | confirms rows #1, #2, #6, #5 |
+| 21 | **Self-check counter-evidence** WebSearch "automated trading bot failures broker API disconnect duplicate orders study retail algorithmic traders operational errors" | no formal study; IBKR Campus third-party developer article, dev.to post-mortems, vendor blogs | rejected as evidence (anecdotal / vendor); their common theme (duplicates after lost responses, daily restarts, weekly login, pacing) matches the design and points to adapter-level failures that only a real gateway shows; noted in Analysis |
+| 22 | WebSearch "Trading 212 API orders multi-currency account EUR balance currency conversion fee …" | official docs page api-limitations, help-centre articles, community forum reports | nothing beyond source [4] opened; forum reports (API sells in the main currency) rejected as evidence; the question goes to the Inbox |

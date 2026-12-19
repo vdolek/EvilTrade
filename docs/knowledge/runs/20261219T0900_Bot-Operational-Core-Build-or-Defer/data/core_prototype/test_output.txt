@@ -1,0 +1,16 @@
+test_drawdown_kill_and_one_restart (test_core.TestCore.test_drawdown_kill_and_one_restart) ... ok
+test_external_position_halts (test_core.TestCore.test_external_position_halts) ... ok
+test_futures_notional_counted (test_core.TestCore.test_futures_notional_counted) ... ok
+test_intent_written_before_send (test_core.TestCore.test_intent_written_before_send) ... ok
+test_lost_ack_does_not_duplicate (test_core.TestCore.test_lost_ack_does_not_duplicate) ... ok
+test_max_order_value (test_core.TestCore.test_max_order_value) ... ok
+test_notional_cap_refuses_leverage (test_core.TestCore.test_notional_cap_refuses_leverage) ... ok
+test_order_throttle (test_core.TestCore.test_order_throttle) ... ok
+test_pending_order_counts (test_core.TestCore.test_pending_order_counts) ... ok
+test_rejected_order_retried_next_cycle (test_core.TestCore.test_rejected_order_retried_next_cycle) ... ok
+test_target_position_reaches_target_once (test_core.TestCore.test_target_position_reaches_target_once) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.003s
+
+OK
