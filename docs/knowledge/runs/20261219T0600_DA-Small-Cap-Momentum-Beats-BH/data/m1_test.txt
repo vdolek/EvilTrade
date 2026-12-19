@@ -1,0 +1,85 @@
+sample 199011 to 202610
+
+=== In-sample: 199011..200912 (230 months) ===
+M1 ME2+ME3 winners       CAGR  17.35  vol 18.55  maxDD  -54.7  Sharpe  0.77
+ME2 winners              CAGR  19.01  vol 18.90  maxDD  -54.8  Sharpe  0.83
+ME3 winners              CAGR  15.59  vol 18.81  maxDD  -54.8  Sharpe  0.68
+V4 small winners (2x3)   CAGR  18.31  vol 17.46  maxDD  -55.0  Sharpe  0.85
+Europe market            CAGR   8.63  vol 16.61  maxDD  -59.0  Sharpe  0.37
+Developed market         CAGR   7.26  vol 14.92  maxDD  -53.6  Sharpe  0.31
+  vs Developed: M1 ME2+ME3 winners        +8.99 pp/yr (log) t=+3.09 TE=12.74 IR=+0.71 5y wins 171/171 10y wins 111/111
+  vs Developed: ME2 winners              +10.40 pp/yr (log) t=+3.45 TE=13.20 IR=+0.79 5y wins 171/171 10y wins 111/111
+  vs Developed: ME3 winners               +7.48 pp/yr (log) t=+2.50 TE=13.10 IR=+0.57 5y wins 167/171 10y wins 111/111
+  vs Developed: V4 small winners (2x3)    +9.81 pp/yr (log) t=+3.57 TE=12.02 IR=+0.82 5y wins 171/171 10y wins 111/111
+  vs Europe:    M1  +7.72 pp/yr t=+3.13
+
+=== Hold-out: 201001..202610 (202 months) ===
+M1 ME2+ME3 winners       CAGR  14.12  vol 18.97  maxDD  -35.4  Sharpe  0.72
+ME2 winners              CAGR  15.04  vol 19.26  maxDD  -33.6  Sharpe  0.75
+ME3 winners              CAGR  13.09  vol 19.15  maxDD  -37.3  Sharpe  0.67
+V4 small winners (2x3)   CAGR  15.00  vol 18.04  maxDD  -33.3  Sharpe  0.79
+Europe market            CAGR   7.33  vol 17.04  maxDD  -31.1  Sharpe  0.42
+Developed market         CAGR  10.79  vol 14.54  maxDD  -25.5  Sharpe  0.68
+  vs Developed: M1 ME2+ME3 winners        +2.96 pp/yr (log) t=+1.29 TE= 9.37 IR=+0.32 5y wins 113/143 10y wins 83/83
+  vs Developed: ME2 winners               +3.77 pp/yr (log) t=+1.59 TE= 9.74 IR=+0.39 5y wins 122/143 10y wins 83/83
+  vs Developed: ME3 winners               +2.06 pp/yr (log) t=+0.85 TE= 9.94 IR=+0.21 5y wins 83/143 10y wins 62/83
+  vs Developed: V4 small winners (2x3)    +3.73 pp/yr (log) t=+1.77 TE= 8.62 IR=+0.43 5y wins 125/143 10y wins 83/83
+  vs Europe:    M1  +6.13 pp/yr t=+3.25
+
+=== Hold-out 2010-2016: 201001..201612 (84 months) ===
+M1 ME2+ME3 winners       CAGR  15.16  vol 19.21  maxDD  -28.9  Sharpe  0.83
+ME2 winners              CAGR  16.64  vol 19.05  maxDD  -28.8  Sharpe  0.90
+ME3 winners              CAGR  13.62  vol 19.73  maxDD  -29.4  Sharpe  0.74
+V4 small winners (2x3)   CAGR  15.67  vol 17.98  maxDD  -27.1  Sharpe  0.90
+Europe market            CAGR   4.22  vol 17.84  maxDD  -27.4  Sharpe  0.32
+Developed market         CAGR   8.58  vol 13.91  maxDD  -20.4  Sharpe  0.66
+  vs Developed: M1 ME2+ME3 winners        +5.89 pp/yr (log) t=+1.74 TE= 8.93 IR=+0.66 5y wins 25/25 10y wins 0/0
+  vs Developed: ME2 winners               +7.17 pp/yr (log) t=+2.12 TE= 8.92 IR=+0.80 5y wins 25/25 10y wins 0/0
+  vs Developed: ME3 winners               +4.54 pp/yr (log) t=+1.24 TE= 9.66 IR=+0.47 5y wins 25/25 10y wins 0/0
+  vs Developed: V4 small winners (2x3)    +6.33 pp/yr (log) t=+2.06 TE= 8.11 IR=+0.78 5y wins 25/25 10y wins 0/0
+  vs Europe:    M1  +9.98 pp/yr t=+3.89
+
+=== Hold-out 2017-: 201701..202610 (118 months) ===
+M1 ME2+ME3 winners       CAGR  13.38  vol 18.88  maxDD  -35.4  Sharpe  0.64
+ME2 winners              CAGR  13.92  vol 19.49  maxDD  -33.6  Sharpe  0.65
+ME3 winners              CAGR  12.72  vol 18.81  maxDD  -37.3  Sharpe  0.61
+V4 small winners (2x3)   CAGR  14.52  vol 18.15  maxDD  -33.3  Sharpe  0.71
+Europe market            CAGR   9.61  vol 16.50  maxDD  -31.1  Sharpe  0.49
+Developed market         CAGR  12.40  vol 15.01  maxDD  -25.5  Sharpe  0.70
+  vs Developed: M1 ME2+ME3 winners        +0.87 pp/yr (log) t=+0.28 TE= 9.66 IR=+0.09 5y wins 32/59 10y wins 0/0
+  vs Developed: ME2 winners               +1.35 pp/yr (log) t=+0.41 TE=10.26 IR=+0.13 5y wins 41/59 10y wins 0/0
+  vs Developed: ME3 winners               +0.29 pp/yr (log) t=+0.09 TE=10.15 IR=+0.03 5y wins 3/59 10y wins 0/0
+  vs Developed: V4 small winners (2x3)    +1.87 pp/yr (log) t=+0.66 TE= 8.95 IR=+0.21 5y wins 41/59 10y wins 0/0
+  vs Europe:    M1  +3.38 pp/yr t=+1.28
+
+=== Hold-out 2020-: 202001..202610 (82 months) ===
+M1 ME2+ME3 winners       CAGR  12.65  vol 20.75  maxDD  -35.4  Sharpe  0.55
+ME2 winners              CAGR  14.18  vol 21.30  maxDD  -33.6  Sharpe  0.60
+ME3 winners              CAGR  11.03  vol 20.68  maxDD  -37.3  Sharpe  0.48
+V4 small winners (2x3)   CAGR  13.38  vol 19.96  maxDD  -33.3  Sharpe  0.59
+Europe market            CAGR   8.97  vol 18.18  maxDD  -31.1  Sharpe  0.41
+Developed market         CAGR  12.36  vol 16.42  maxDD  -25.5  Sharpe  0.62
+  vs Developed: M1 ME2+ME3 winners        +0.26 pp/yr (log) t=+0.07 TE=10.18 IR=+0.03 5y wins 4/23 10y wins 0/0
+  vs Developed: ME2 winners               +1.60 pp/yr (log) t=+0.40 TE=10.59 IR=+0.15 5y wins 5/23 10y wins 0/0
+  vs Developed: ME3 winners               -1.20 pp/yr (log) t=-0.29 TE=10.76 IR=-0.11 5y wins 2/23 10y wins 0/0
+  vs Developed: V4 small winners (2x3)    +0.91 pp/yr (log) t=+0.25 TE= 9.34 IR=+0.10 5y wins 6/23 10y wins 0/0
+  vs Europe:    M1  +3.33 pp/yr t=+0.98
+
+Calendar years (hold-out): M1, Developed, difference
+2010   31.94   14.10  +17.84
+2011  -18.03   -6.90  -11.13
+2012   37.14   16.94  +20.19
+2013   54.33   28.69  +25.64
+2014   -7.38    3.28  -10.67
+2015   19.78   -0.34  +20.12
+2016    5.78    8.11   -2.33
+2017   39.00   24.30  +14.70
+2018  -19.51   -9.57   -9.93
+2019   36.12   26.57   +9.56
+2020   36.08   17.34  +18.74
+2021   17.31   19.44   -2.13
+2022  -20.13  -17.65   -2.48
+2023    9.61   22.42  -12.82
+2024    4.19   16.88  -12.68
+2025   40.62   22.12  +18.50
+2026   10.23    9.98   +0.25  (partial)

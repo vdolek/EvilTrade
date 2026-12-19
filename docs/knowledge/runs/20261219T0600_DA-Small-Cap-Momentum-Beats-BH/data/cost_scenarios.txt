@@ -1,0 +1,48 @@
+### OPT account 250000: round trips 2, half-spread 0.0007, fee per side 0.0031
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 19%
+ 250000.0         2    304001.20      6.74%      1.52%             9.57%           478.5              10.05%
+ 250000.0         2    483395.58      6.82%      1.52%             9.58%           478.8              10.16%
+### OPT account 500000: round trips 2, half-spread 0.0007, fee per side 0.0016
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 19%
+ 500000.0         2    608002.41      6.74%      0.92%             8.97%           448.5               9.45%
+ 500000.0         2    966791.17      6.82%      0.92%             8.98%           448.8               9.56%
+### OPT account 1000000: round trips 2, half-spread 0.0007, fee per side 0.00086
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 19%
+1000000.0         2   1216004.81      6.74%      0.62%             8.67%           433.7               9.16%
+1000000.0         2   1933582.33      6.82%      0.62%             8.68%           434.0               9.26%
+### BASE account 250000: round trips 3, half-spread 0.0010, fee per side 0.0041
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 19%
+ 250000.0         3    304001.20      6.74%      3.06%            11.11%           370.4              11.59%
+ 250000.0         3    483395.58      6.82%      3.06%            11.12%           370.6              11.70%
+### BASE account 500000: round trips 3, half-spread 0.0010, fee per side 0.0026
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 19%
+ 500000.0         3    608002.41      6.74%      2.16%            10.21%           340.4              10.69%
+ 500000.0         3    966791.17      6.82%      2.16%            10.22%           340.6              10.80%
+### BASE account 1000000: round trips 3, half-spread 0.0010, fee per side 0.00186
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 19%
+1000000.0         3   1216004.81      6.74%      1.72%             9.77%           325.6              10.25%
+1000000.0         3   1933582.33      6.82%      1.72%             9.77%           325.8              10.36%
+### PESS account 250000: round trips 4, half-spread 0.0025, fee per side 0.0041
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 19%
+ 250000.0         4    304001.20      6.74%      5.28%            13.33%           333.3              13.81%
+ 250000.0         4    483395.58      6.82%      5.28%            13.34%           333.4              13.92%
+### PESS account 500000: round trips 4, half-spread 0.0025, fee per side 0.0026
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 19%
+ 500000.0         4    608002.41      6.74%      4.08%            12.13%           303.3              12.61%
+ 500000.0         4    966791.17      6.82%      4.08%            12.14%           303.4              12.72%
+### PESS account 1000000: round trips 4, half-spread 0.0025, fee per side 0.00186
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 19%
+1000000.0         4   1216004.81      6.74%      3.49%            11.54%           288.5              12.02%
+1000000.0         4   1933582.33      6.82%      3.49%            11.54%           288.6              12.13%
+### ZERO account 250000: round trips 3, half-spread 0, fee per side 0
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 19%
+ 250000.0         3    304001.20      6.74%      0.00%             8.05%           268.4               8.53%
+ 250000.0         3    483395.58      6.82%      0.00%             8.06%           268.6               8.64%
+### ZERO account 500000: round trips 3, half-spread 0, fee per side 0
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 19%
+ 500000.0         3    608002.41      6.74%      0.00%             8.05%           268.4               8.53%
+ 500000.0         3    966791.17      6.82%      0.00%             8.06%           268.6               8.64%
+### ZERO account 1000000: round trips 3, half-spread 0, fee per side 0
+  account  trips/yr  bench final  bench CAGR  cost drag  break-even gross  bps/round trip   b-e mean, vol 19%
+1000000.0         3   1216004.81      6.74%      0.00%             8.05%           268.4               8.53%
+1000000.0         3   1933582.33      6.82%      0.00%             8.06%           268.6               8.64%
