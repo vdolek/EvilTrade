@@ -1,0 +1,3 @@
+gross  7.0 %: blend 1,824,063 CZK vs benchmark 1,933,582 CZK, diff -109,519 CZK (6.19% vs 6.82% a year)
+gross  8.5 %: blend 1,860,222 CZK vs benchmark 1,933,582 CZK, diff -73,360 CZK (6.40% vs 6.82% a year)
+gross 10.5 %: blend 1,915,028 CZK vs benchmark 1,933,582 CZK, diff -18,554 CZK (6.71% vs 6.82% a year)
