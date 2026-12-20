@@ -7,6 +7,7 @@
 - Questions: Q-179, Q-183   Decisions: D6, U-24 (direction B), D1
 - Research question: What can a 12 to 24 month forward paper test of the two closest candidates (EU mid-cap momentum, trend overlay) detect, and which fresh out-of-sample evidence should any new candidate have to pass before live money?
 - Devil's advocate: no
+- Length: about 3 300 words of text without the Sources list, above the soft limit because the power analysis, the fresh-evidence test and the forward protocol answer one question (what evidence direction B can produce); splitting would separate the protocol from the reason it carries little weight.
 
 ## Pre-registration
 Written before the research, in the start commit, and not edited later.
