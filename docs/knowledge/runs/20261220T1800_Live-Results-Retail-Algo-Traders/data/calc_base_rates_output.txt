@@ -1,0 +1,6 @@
+SEBI: algo-flagged individuals' share of individuals' gross loss = 30.4%
+SEBI: gross loss per algo-flagged individual vs per non-algo individual = 2.48x (assumes the FY26 headcount split also holds for the chart period; flag includes broker auto square-off)
+ASIC algorithmic trading: loss-making 62.22%, not loss-making 37.78%, clients 8873
+ASIC copy trading: loss-making 66.53%, not loss-making 33.47%, clients 26243
+ASIC all retail (Appendix 2): loss-making 68.42%, not loss-making 31.58%
+Suhonen: ratio of median live to median backtest Sharpe = 0.26 (haircut 74%; paper reports median per-strategy haircut 73%)
