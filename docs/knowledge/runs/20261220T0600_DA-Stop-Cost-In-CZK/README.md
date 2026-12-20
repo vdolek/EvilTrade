@@ -1,7 +1,7 @@
 # Devil's advocate: what the 20 % stop costs an ETF core in Czech crowns
 
 - Run: 20261220T0600_DA-Stop-Cost-In-CZK
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Risk management
 - Questions: Q-181   Decisions: D6, U-25 (D1 only indirectly)
@@ -303,3 +303,13 @@ Leads not accessed: full texts of Campbell et al. 2010 (Harvard DASH, NBER w1308
 scholar.harvard.edu returned HTML, 403 or a verification page) and Kaminski and Lo 2014 (MIT
 DSpace verification page); Fed H.10 / FRED DEXGEUS / Bundesbank BBEX3 for a pre-1993 European
 currency proxy; MSCI history before 1997 from the app2 endpoint.
+
+## Review note (2026-12-20, review 20261220T2100)
+
+Row #5 measures each drawdown from the peak **inside the episode window** (from 2015-05-01, as in
+the episode block of `czk_stop.txt`), not from the all-time running peak. Recomputed by the review
+from the same MSCI file (sha256 identical): from the all-time peak the 2015–16 trough is −24.37 %
+intramonth (2016-02-11) and −16.98 % at the deepest month-end; 2020 (−25.74 % / −17.37 %) and 2025
+(−19.87 % / −13.96 %) match. The correction makes the intramonth versus month-end gap larger, so the
+conclusion is unchanged. `czk_stop.py` was re-run on freshly downloaded inputs and reproduced
+`czk_stop.txt` exactly.

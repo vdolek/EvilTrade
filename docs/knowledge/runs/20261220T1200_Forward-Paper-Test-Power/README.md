@@ -1,7 +1,7 @@
 # Forward paper test power: what 12 to 24 months of paper trading can detect, and which fresh evidence should replace it
 
 - Run: 20261220T1200_Forward-Paper-Test-Power
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Backtesting and data
 - Questions: Q-179, Q-183   Decisions: D6, U-24 (direction B), D1

@@ -1,7 +1,7 @@
 # Live, net-of-cost results of retail automated traders
 
 - Run: 20261220T1800_Live-Results-Retail-Algo-Traders
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Strategies
 - Questions: Q-033   Decisions: D1, U-24

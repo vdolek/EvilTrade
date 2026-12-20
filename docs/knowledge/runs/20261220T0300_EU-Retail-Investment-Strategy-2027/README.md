@@ -1,7 +1,7 @@
 # EU Retail Investment Strategy: what changes for a Czech retail client from 2027
 
 - Run: 20261220T0300_EU-Retail-Investment-Strategy-2027
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Markets and products
 - Questions: Q-043   Decisions: D2, D1

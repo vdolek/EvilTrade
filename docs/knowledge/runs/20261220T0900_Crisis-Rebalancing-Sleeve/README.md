@@ -1,7 +1,7 @@
 # Crisis-rebalancing sleeve: does "buy when others must sell" beat buy and hold?
 
 - Run: 20261220T0900_Crisis-Rebalancing-Sleeve
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: Strategies
 - Questions: Q-157   Decisions: D1 (passive part), D6, U-11

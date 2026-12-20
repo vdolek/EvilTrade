@@ -1,7 +1,7 @@
 # Fractional ETF units at Trading 212 and the Czech 3-year time test
 
 - Run: 20261220T1500_Fractional-Shares-Time-Test-CZ
-- Status: complete
+- Status: reviewed
 - Model: claude-opus-5-5
 - Pillar: CZ regulation and taxes
 - Questions: Q-076 (also Q-066, Q-060)   Decisions: D7, D1 (passive part), U-12

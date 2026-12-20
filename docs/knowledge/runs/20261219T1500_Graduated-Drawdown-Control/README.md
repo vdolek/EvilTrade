@@ -297,3 +297,12 @@ Leads not accessed: Report of the Presidential Task Force on Market Mechanisms (
 January 1988; SEC Historical Society and Yale EliScholar downloads returned HTML); Black and
 Perold (1992) full text; Estep and Kritzman (1988) on TIPP; Cvitanić and Karatzas (1995) original;
 Lo and Remorov (2017) on stop-loss with transaction costs.
+
+## Review note (2026-12-20, review 20261220T2100)
+
+The CZK result of this run ("R2-1 barely fired on MSCI ACWI net in CZK, median 0.999, never since
+2010") holds only for **month-end checks**. Run
+[20261220T0600_DA-Stop-Cost-In-CZK](../20261220T0600_DA-Stop-Cost-In-CZK/README.md) (reproduced by
+the review) shows that with daily checks on MSCI's daily CZK series the same stop fires in every
+decade since 2001 and keeps a median 0.65 of buy and hold. The CZK caveat in INDEX.md, DECISIONS.md
+and U-25 is replaced; the USD results and the conclusions of this run are unchanged.
