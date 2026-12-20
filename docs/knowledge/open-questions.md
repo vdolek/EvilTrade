@@ -229,3 +229,4 @@ the tables above. Format:
 
 Older lines without decision and priority are valid; the review fills those in. At most 5 lines
 per run, only questions that could change a decision or the bot design (PROTOCOL 6).
+- 2026-12-20 | 20261220T0300_EU-Retail-Investment-Strategy-2027 | Markets and products | D2, D4 | P3 | After Parliament's rejection of the Retail Investment Directive (12 Nov 2026): if a revised directive or a new Commission proposal reinstates an execution-only inducement ban or a stricter appropriateness rule, does it change Trading 212's or IBKR's offer to a Czech client? Re-check only when the procedure 2023/0167(COD) moves.
