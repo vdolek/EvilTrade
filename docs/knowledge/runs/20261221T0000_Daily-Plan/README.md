@@ -1,7 +1,7 @@
 # Daily plan 2026-12-21
 
 - Run: 20261221T0000_Daily-Plan
-- Status: complete
+- Status: complete (superseded: the research phase ended on 2026-12-21 at about 00:08 Prague by the user's decision, U-24 = A and U-27; all scheduled tasks were disabled, so none of the six runs planned here was started. See [CONCLUSION.md](../../CONCLUSION.md).)
 - Model: claude-opus-5-5
 
 ## Pipeline health
