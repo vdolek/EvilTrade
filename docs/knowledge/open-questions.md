@@ -240,3 +240,4 @@ the tables above. Format:
 
 Older lines without decision and priority are valid; the review fills those in. At most 5 lines
 per run, only questions that could change a decision or the bot design (PROTOCOL 6).
+- 2026-12-21 | 20261221T0000_Daily-Plan | Strategies | D1, U-24 | P2 | Calendar effects (turn of the month, pre-holiday, pre-FOMC drift) were never tested: does a pre-registered calendar overlay on an ETF core (micro index future a few days a month) beat buy and hold after costs and Czech tax in post-publication data? Scheduled as the 06:00 devil's-advocate run of 2026-12-21.
