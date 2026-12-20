@@ -1,0 +1,4 @@
+US: BH 10.25% | M90 -0.53 pp | M95 -0.26 pp | S20 -0.68 pp | S10 -0.33 pp
+US hold-out: BH 14.07% | M90 -1.21 pp | M95 -0.60 pp | S20 -1.69 pp | S10 -0.83 pp
+Developed: BH 8.46% | M90 -0.44 pp | M95 -0.21 pp | S20 -0.45 pp | S10 -0.22 pp
+ACWI CZK: BH 5.04% | M90 -0.12 pp | M95 -0.05 pp | S20 -0.19 pp | S10 -0.08 pp

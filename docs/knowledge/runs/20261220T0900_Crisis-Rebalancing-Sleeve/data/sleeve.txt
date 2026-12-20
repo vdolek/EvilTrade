@@ -1,0 +1,115 @@
+# Crisis-rebalancing sleeve (run 20261220T0900), own calculation, monthly, 10 bps per unit traded
+
+## Full period US total market (French), USD: 1926-07 to 2026-10 (1204 months)
+  rule  | CAGR   | minus BH (pp/yr) | max DD (monthly) | avg equity share | deployments | cumulative amount traded (start wealth = 1, not scaled by growth)
+  BH    | 10.25% |  +0.00 |  83.9% | 100.0% |   0 |  1.00
+  S20   |  9.57% |  -0.68 |  83.2% | 90.1% |  15 | 3176.53
+  S10   |  9.92% |  -0.33 |  83.6% | 95.2% |  15 | 2057.03
+  S20-Y |  9.39% |  -0.86 |  82.7% | 86.7% |  15 | 4009.57
+  M80   |  9.15% |  -1.10 |  74.7% | 80.3% |   0 | 1439.61
+
+## Full period US total market (French), USD in-sample: 1926-07 to 2009-12 (1002 months)
+  rule  | CAGR   | minus BH (pp/yr) | max DD (monthly) | avg equity share | deployments | cumulative amount traded (start wealth = 1, not scaled by growth)
+  BH    |  9.49% |  +0.00 |  83.9% | 100.0% |   0 |  1.00
+  S20   |  8.98% |  -0.51 |  83.2% | 90.5% |  13 | 753.80
+  S10   |  9.25% |  -0.24 |  83.6% | 95.4% |  13 | 469.63
+  S20-Y |  8.82% |  -0.67 |  82.7% | 87.2% |  13 | 967.81
+  M80   |  8.66% |  -0.83 |  74.7% | 80.2% |   0 | 376.59
+
+## Full period US total market (French), USD hold-out: 2010-01 to 2026-10 (202 months)
+  rule  | CAGR   | minus BH (pp/yr) | max DD (monthly) | avg equity share | deployments | cumulative amount traded (start wealth = 1, not scaled by growth)
+  BH    | 14.07% |  +0.00 |  24.9% | 100.0% |   0 |  1.00
+  S20   | 12.38% |  -1.69 |  21.6% | 87.0% |   2 |  2.35
+  S10   | 13.24% |  -0.83 |  23.3% | 93.7% |   2 |  1.75
+  S20-Y | 11.95% |  -2.12 |  20.6% | 81.8% |   2 |  3.11
+  M80   | 11.64% |  -2.43 |  20.2% | 80.7% |   0 |  1.80
+
+## Rolling 10-year windows US total market (French), USD: 1085 windows, starts 1926-07 to 2016-11
+  rule vs BH | median ratio | p10 | p90 | share > 1 | median vs M80 | share > M80
+  S20     | 0.912 | 0.850 | 1.087 | 21.6% | 1.041 | 90.7%
+  S10     | 0.956 | 0.924 | 1.043 | 21.8% | 1.080 | 88.0%
+  S20-Y   | 0.903 | 0.799 | 1.101 | 23.0% | 1.027 | 74.5%
+  M80     | 0.889 | 0.791 | 1.066 | 18.9% | 1.000 |  0.0%
+
+## Rolling 10-year windows US total market (French), USD (monthly contributions): 1085 windows, starts 1926-07 to 2016-11
+  rule vs DCA-BH | median ratio | p10 | p90 | share > 1 | median vs M80 | share > M80
+  DCA-S20 | 0.968 | 0.905 | 1.022 | 30.7%
+
+## S20 deployment episodes US total market (French), USD
+  first deployment (20 %) | 30 % reached | trough DD | rebuild (new high) | months deployed
+  1929-10 | 1929-11 | 83.9% | 1945-02 | 184
+  1946-09 | - | 24.5% | 1949-12 | 39
+  1962-06 | - | 23.2% | 1963-05 | 11
+  1970-01 | 1970-06 | 33.4% | 1971-12 | 23
+  1973-11 | 1974-07 | 46.4% | 1976-12 | 37
+  1987-10 | - | 29.8% | 1989-05 | 19
+  2001-02 | 2001-09 | 44.7% | 2006-10 | 68
+  2008-09 | 2008-10 | 50.2% | 2012-02 | 41
+  2020-03 | - | 20.1% | 2020-07 | 4
+  2022-06 | - | 24.9% | 2023-12 | 18
+
+## Full period Developed (French), USD: 1990-07 to 2026-10 (436 months)
+  rule  | CAGR   | minus BH (pp/yr) | max DD (monthly) | avg equity share | deployments | cumulative amount traded (start wealth = 1, not scaled by growth)
+  BH    |  8.46% |  +0.00 |  53.6% | 100.0% |   0 |  1.00
+  S20   |  8.02% |  -0.44 |  49.3% | 88.1% |   7 |  7.41
+  S10   |  8.24% |  -0.22 |  51.5% | 94.1% |   7 |  4.29
+  S20-Y |  8.04% |  -0.42 |  48.6% | 85.9% |   7 | 10.02
+  M80   |  7.55% |  -0.91 |  44.2% | 80.4% |   0 |  4.18
+
+## Rolling 10-year windows Developed (French), USD: 317 windows, starts 1990-07 to 2016-11
+  rule vs BH | median ratio | p10 | p90 | share > 1 | median vs M80 | share > M80
+  S20     | 0.958 | 0.883 | 1.049 | 25.6% | 1.041 | 85.2%
+  S10     | 0.979 | 0.941 | 1.025 | 26.2% | 1.058 | 87.7%
+  S20-Y   | 0.966 | 0.877 | 1.054 | 26.2% | 1.038 | 85.8%
+  M80     | 0.934 | 0.844 | 0.994 |  9.1% | 1.000 |  0.0%
+
+## Rolling 10-year windows Developed (French), USD (monthly contributions): 317 windows, starts 1990-07 to 2016-11
+  rule vs DCA-BH | median ratio | p10 | p90 | share > 1 | median vs M80 | share > M80
+  DCA-S20 | 1.001 | 0.962 | 1.023 | 50.8%
+
+## S20 deployment episodes Developed (French), USD
+  first deployment (20 %) | 30 % reached | trough DD | rebuild (new high) | months deployed
+  1990-09 | - | 20.3% | 1991-10 | 13
+  2001-02 | 2001-09 | 44.6% | 2005-08 | 54
+  2008-09 | 2008-10 | 53.6% | 2013-04 | 55
+  2020-03 | - | 21.8% | 2020-08 | 5
+  2022-06 | - | 25.5% | 2023-12 | 18
+
+## Full period MSCI ACWI net in CZK, CNB repo cash: 2001-01 to 2026-11 (311 months)
+  rule  | CAGR   | minus BH (pp/yr) | max DD (monthly) | avg equity share | deployments | cumulative amount traded (start wealth = 1, not scaled by growth)
+  BH    |  5.04% |  +0.00 |  56.9% | 100.0% |   0 |  1.00
+  S20   |  4.85% |  -0.19 |  53.0% | 92.6% |   2 |  1.23
+  S10   |  4.96% |  -0.08 |  55.0% | 96.4% |   2 |  1.11
+  S20-Y |  4.66% |  -0.38 |  53.0% | 89.7% |   2 |  1.60
+  M80   |  4.76% |  -0.28 |  43.8% | 80.1% |   0 |  1.50
+
+## Rolling 10-year windows MSCI ACWI net in CZK, CNB repo cash: 192 windows, starts 2001-01 to 2016-12
+  rule vs BH | median ratio | p10 | p90 | share > 1 | median vs M80 | share > M80
+  S20     | 0.908 | 0.869 | 1.017 | 19.8% | 1.033 | 91.7%
+  S10     | 0.954 | 0.935 | 1.008 | 21.9% | 1.080 | 87.5%
+  S20-Y   | 0.893 | 0.820 | 1.026 | 22.4% | 1.000 | 43.2%
+  M80     | 0.886 | 0.820 | 1.021 | 12.0% | 1.000 |  0.0%
+
+## Rolling 10-year windows MSCI ACWI net in CZK, CNB repo cash (monthly contributions): 192 windows, starts 2001-01 to 2016-12
+  rule vs DCA-BH | median ratio | p10 | p90 | share > 1 | median vs M80 | share > M80
+  DCA-S20 | 0.954 | 0.917 | 1.013 | 37.5%
+
+## S20 deployment episodes MSCI ACWI net in CZK, CNB repo cash
+  first deployment (20 %) | 30 % reached | trough DD | rebuild (new high) | months deployed
+  2001-09 | 2002-05 | 56.9% | 2014-06 | 153
+
+## After Czech tax MSCI ACWI net in CZK: 2001-01 to 2026-11 (start allocation at the close before the first bar)
+  rule  | pre-tax CAGR | after-tax CAGR (liquidated) | securities tax + interest tax (share of start) | after-tax wealth vs BH
+  BH    |  5.04% |  5.04% | 0.000 + 0.000 | 1.000
+  S20   |  4.85% |  4.82% | 0.000 + 0.013 | 0.947
+  S10   |  4.96% |  4.94% | 0.000 + 0.006 | 0.976
+  S20-Y |  4.66% |  4.62% | 0.000 + 0.021 | 0.902
+  M80   |  4.76% |  4.69% | 0.000 + 0.026 | 0.918
+
+## After Czech tax MSCI ACWI net in CZK, hold-out 2010+: 2010-01 to 2026-11 (start allocation at the close before the first bar)
+  rule  | pre-tax CAGR | after-tax CAGR (liquidated) | securities tax + interest tax (share of start) | after-tax wealth vs BH
+  BH    | 11.19% | 11.18% | 0.000 + 0.000 | 1.000
+  S20   | 10.09% | 10.06% | 0.000 + 0.011 | 0.842
+  S10   | 10.66% | 10.64% | 0.000 + 0.005 | 0.921
+  S20-Y |  9.40% |  9.33% | 0.000 + 0.027 | 0.753
+  M80   |  9.40% |  9.33% | 0.000 + 0.027 | 0.753
