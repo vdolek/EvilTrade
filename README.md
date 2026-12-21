@@ -19,6 +19,7 @@ EvilTrade is a private research project on automated trading.
 docs/knowledge/
   CONCLUSION.md       Final report of the research phase (scientific article)
   CONCLUSION.cs.md    Czech translation of the final report
+  CONCLUSION.pdf, CONCLUSION.cs.pdf   Both versions typeset as PDF/A
   PROTOCOL.md         Rules for the scheduled research runs (single source of truth)
   DECISIONS.md        User constraints, key decisions and their status
   BENCHMARK.md        Standard benchmark and cost model
