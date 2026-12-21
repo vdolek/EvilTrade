@@ -10,7 +10,7 @@ A pair such as `low / high` is the range of confidence across the findings that 
 summarises, always **lowest first**. Levels and their caps are defined in
 [PROTOCOL.md 4.3](PROTOCOL.md#43-confidence-levels).
 
-> **Final conclusion (2026-12-21).** The research phase is closed. After 67 research runs no automated strategy, at any horizon or account size from 2 000 to 1 000 000 CZK, can be expected to beat VWCE buy and hold after costs and Czech tax (D1, medium). The user keeps his own monthly buy and hold; no trading bot will be built for return. Full write-up as a scientific article, with the recommended passive setup and the triggers for reopening the research: **[CONCLUSION.md](CONCLUSION.md)**. The conclusions below are the final reviewed state of knowledge.
+> **Final conclusion (2026-12-21).** The research phase is closed. After 67 research runs no automated strategy, at any horizon or account size from 2 000 to 1 000 000 CZK, can be expected to beat VWCE buy and hold after costs and Czech tax (D1, medium). The user keeps his own monthly buy and hold; no trading bot will be built for return. Full write-up as a scientific article, with the recommended passive setup and the triggers for reopening the research: **[CONCLUSION.md](CONCLUSION.md)** (Czech translation: [CONCLUSION.cs.md](CONCLUSION.cs.md)). The conclusions below are the final reviewed state of knowledge.
 
 Related: [DECISIONS.md](DECISIONS.md) (key decisions and their status) ·
 [BENCHMARK.md](BENCHMARK.md) (standard benchmark and cost model) ·

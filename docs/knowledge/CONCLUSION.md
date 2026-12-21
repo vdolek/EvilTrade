@@ -2,6 +2,8 @@
 
 **Final report of the EvilTrade research phase**
 
+_Czech translation: [CONCLUSION.cs.md](CONCLUSION.cs.md) (added 2026-12-21 at the owner's request; this English version is authoritative)._
+
 - Prepared for: the project owner (a natural person, tax resident in the Czech Republic)
 - Prepared by: the EvilTrade research pipeline (scheduled AI research runs with daily
   verification), synthesised on 2026-12-21
